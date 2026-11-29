@@ -1,5 +1,139 @@
 [
     {
+        "original_link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-11-29 12:26",
+        "title": "Salesforce and Adobe Earnings Viewed as Barometer for Software Shares",
+        "tag": "EARNINGS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Upcoming quarterly results from Salesforce will provide insight into how enterprise software companies are navigating broader artificial intelligence disruptions. An analyst noted that solid performances from Salesforce and Adobe could demonstrate that tech industry strength extends beyond AI.",
+        "market_impact": "Software sentiment driver",
+        "key_facts": [
+            "Analysts view Salesforce and Adobe results as key indicators for software stocks",
+            "The sector is currently grappling with artificial intelligence-related market turmoil"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 145,
+        "analysis": "The upcoming earnings reports are highlighted as a test for how non-hardware software companies perform during shifts in AI spending. Positive results may boost confidence across legacy software equities, though actual quarterly figures remain unknown.",
+        "what_to_watch": "",
+        "content": "<p>The upcoming earnings reports are highlighted as a test for how non-hardware software companies perform during shifts in AI spending. Positive results may boost confidence across legacy software equities, though actual quarterly figures remain unknown.</p>",
+        "tickers": [
+            "CRM",
+            "ADBE"
+        ],
+        "slug": "salesforce-and-adobe-earnings-viewed-as-barometer-for-165274"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-11-29/louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge",
+        "source": "Bloomberg",
+        "published": "2026-11-29 12:12",
+        "title": "Louis Vuitton Prepares Leadership Change in China After Sales Drop",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Louis Vuitton is getting ready to replace its regional head for China after less than two years in the role. The planned executive departure occurs as the luxury brand confronts a sharp downturn in sales across that market.",
+        "market_impact": "Luxury revenue concern",
+        "key_facts": [
+            "The regional head has held the China role for under two years",
+            "The management change coincides with a steep sales decline in the region"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 261,
+        "analysis": "The most significant fact is the steep decline in Chinese sales triggering a leadership change at the luxury house. This points to ongoing operational difficulties in a key region, though the text does not specify the scale of the sales drop or name a successor.",
+        "what_to_watch": "",
+        "content": "<p>The most significant fact is the steep decline in Chinese sales triggering a leadership change at the luxury house. This points to ongoing operational difficulties in a key region, though the text does not specify the scale of the sales drop or name a successor.</p>",
+        "slug": "louis-vuitton-prepares-leadership-change-in-china-after-76c07e"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-11-29/iea-head-says-rosebank-isn-t-a-gamechanger-for-uk-energy",
+        "source": "Bloomberg",
+        "published": "2026-11-29 12:09",
+        "title": "IEA Head Says Developing Rosebank Oil Field Will Not Transform UK Energy",
+        "tag": "COMMODITIES",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "The leader of the International Energy Agency addressed the debate surrounding the UK's controversial Rosebank offshore oil development. He concluded that extracting reserves from the field would not serve as a gamechanger for domestic energy supplies.",
+        "market_impact": "Rosebank debate headwind",
+        "key_facts": [
+            "The Rosebank oil field is located in the United Kingdom and remains controversial",
+            "The agency head explicitly stated the reserves will not be a gamechanger for domestic needs"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 215,
+        "analysis": "The central point is the assessment by the International Energy Agency chief downplaying Rosebank's ability to fundamentally alter the UK's energy picture. This could influence political and regulatory discussions around the field's approval, but the snippet does not indicate whether development plans have been altered.",
+        "what_to_watch": "",
+        "content": "<p>The central point is the assessment by the International Energy Agency chief downplaying Rosebank&#x27;s ability to fundamentally alter the UK&#x27;s energy picture. This could influence political and regulatory discussions around the field&#x27;s approval, but the snippet does not indicate whether development plans have been altered.</p>",
+        "slug": "iea-head-says-developing-rosebank-oil-field-will-not-03ff88"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
+        "source": "Bloomberg",
+        "published": "2026-11-29 09:43",
+        "title": "OPEC+ Reaches Preliminary Deal to Hold First-Quarter Oil Quotas Flat",
+        "tag": "COMMODITIES",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "OPEC+ delegates report an agreement in principle to keep crude output targets unchanged through the first quarter. Concurrently, member nations are negotiating a long-term review that is causing friction within the alliance.",
+        "market_impact": "Stable oil supply",
+        "key_facts": [
+            "The agreement in principle to keep output quotas flat covers the first quarter",
+            "The alliance is currently managing a long-term review that is testing its unity"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 208,
+        "analysis": "The key detail is the group's preliminary accord to maintain existing crude quotas during the first quarter. While holding supplies steady provides near-term clarity, ongoing friction over the long-term review suggests unresolved disputes over future production baselines.",
+        "what_to_watch": "",
+        "content": "<p>The key detail is the group&#x27;s preliminary accord to maintain existing crude quotas during the first quarter. While holding supplies steady provides near-term clarity, ongoing friction over the long-term review suggests unresolved disputes over future production baselines.</p>",
+        "slug": "opec-reaches-preliminary-deal-to-hold-first-quarter-oil-6dd447"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
+        "source": "CNBC",
+        "published": "2026-11-29 06:00",
+        "title": "US Investors Weigh Longevity of Booming Global K-Beauty Trend",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Products featuring ingredients such as snail mucin and salmon DNA have turned K-beauty into an international sensation. United States investors are now evaluating whether the market's rapid viral momentum offers sustainable returns.",
+        "market_impact": "Uncertain consumer demand",
+        "key_facts": [
+            "Key product ingredients include snail mucin and salmon DNA"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 149,
+        "analysis": "The central consideration is whether the viral popularity of specialized beauty products can sustain long-term growth. This trend could influence capital allocation to beauty brands, though the text leaves unresolved whether investor interest will translate into durable profits.",
+        "what_to_watch": "",
+        "content": "<p>The central consideration is whether the viral popularity of specialized beauty products can sustain long-term growth. This trend could influence capital allocation to beauty brands, though the text leaves unresolved whether investor interest will translate into durable profits.</p>",
+        "slug": "us-investors-weigh-longevity-of-booming-global-k-beauty-1600e7"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
+        "source": "CNBC",
+        "published": "2026-11-29 06:00",
+        "title": "Hospitals and Health-Tech Firms Deploy AI for Staff Scheduling",
+        "tag": "TECH",
+        "sentiment": "BULLISH",
+        "ai_summary": "Healthcare providers and technology firms are implementing artificial intelligence to automate worker rotas. The tool is being utilized to lower the administrative burden clinicians face from routine paperwork.",
+        "market_impact": "Operational efficiency gains",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 121,
+        "analysis": "The text highlights that artificial intelligence is being applied to operational workflows like clinician scheduling and paperwork reduction. This suggests health-tech vendors targeting hospital administration could find increased adoption, though specific cost savings or commercial deals are not disclosed.",
+        "what_to_watch": "",
+        "content": "<p>The text highlights that artificial intelligence is being applied to operational workflows like clinician scheduling and paperwork reduction. This suggests health-tech vendors targeting hospital administration could find increased adoption, though specific cost savings or commercial deals are not disclosed.</p>",
+        "slug": "hospitals-and-health-tech-firms-deploy-ai-for-staff-456687"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
         "source": "Bloomberg",
         "published": "2026-11-29 00:00",
@@ -198,6 +332,27 @@
             "TEL"
         ],
         "slug": "evercore-names-hardware-stocks-with-defensive-ai-exposure-82a337"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
+        "source": "CNBC",
+        "published": "2026-11-28 06:00",
+        "title": "Saudi Arabia Reprioritizes Vision 2030 Outlays Toward Cost Discipline",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Saudi Arabia is adjusting its development strategy in response to economic and security headwinds. Economy Minister Faisal Alibrahim stated that policy is shifting toward spending and delivery at the right cost rather than at any cost.",
+        "market_impact": "Fiscal discipline signal",
+        "key_facts": [
+            "The adjustment comes amid both economic and security pressure",
+            "Economic Minister Faisal Alibrahim framed the policy as spending and delivery at the right cost"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 154,
+        "analysis": "The critical takeaway is the formal move by Saudi leadership away from unconstrained project spending. This shift may impact companies contracting on Vision 2030 initiatives, though the text does not outline which specific projects will see cuts.",
+        "what_to_watch": "",
+        "content": "<p>The critical takeaway is the formal move by Saudi leadership away from unconstrained project spending. This shift may impact companies contracting on Vision 2030 initiatives, though the text does not outline which specific projects will see cuts.</p>",
+        "slug": "saudi-arabia-reprioritizes-vision-2030-outlays-toward-cost-89a758"
     },
     {
         "original_link": "https://www.bloomberg.com/news/videos/2026-11-27/masters-in-business-with-holly-macdonald-video",
@@ -412,159 +567,5 @@
         "what_to_watch": "",
         "content": "<p>The upward revision of profit forecasts provides a counter-narrative to the recent selloff. The snippet does not explain how these forecasts reconcile with the current market correction.</p>",
         "slug": "analysts-adjust-s-p-500-profit-forecasts-2ef5aa"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
-        "source": "CNBC",
-        "published": "2026-11-27 10:20",
-        "title": "SpaceX Shares Rise Following Musk Announcement",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "SpaceX stock increased by 4% during premarket trading sessions. This movement followed a statement from Elon Musk regarding a plan to donate company shares to children annually.",
-        "market_impact": "Share price increase",
-        "key_facts": [
-            "Shares rose 4% in premarket"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 128,
-        "analysis": "The most relevant fact is the 4% premarket rise linked to Musk's social media announcement. The snippet does not provide details on the logistics or financial structure of the proposed share donations.",
-        "what_to_watch": "",
-        "content": "<p>The most relevant fact is the 4% premarket rise linked to Musk&#x27;s social media announcement. The snippet does not provide details on the logistics or financial structure of the proposed share donations.</p>",
-        "slug": "spacex-shares-rise-following-musk-announcement-18028c"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/11/27/china-chip-stocks-beijing-market-support.html",
-        "source": "CNBC",
-        "published": "2026-11-27 10:13",
-        "title": "Chinese chip stocks surge on state liquidity support pledges",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Chinese semiconductor shares experienced record daily gains following signals from Beijing. Policymakers have committed to providing liquidity support to the broader market.",
-        "market_impact": "Market rally",
-        "key_facts": [
-            "Gains were described as the biggest one-day increase ever",
-            "The rally followed a rare intraday state media report"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 146,
-        "analysis": "The state media readout signaling policy support is the main driver of the rebound. This suggests improved investor sentiment toward the sector, though the snippet does not specify the scale of the liquidity injection.",
-        "what_to_watch": "",
-        "content": "<p>The state media readout signaling policy support is the main driver of the rebound. This suggests improved investor sentiment toward the sector, though the snippet does not specify the scale of the liquidity injection.</p>",
-        "slug": "chinese-chip-stocks-surge-on-state-liquidity-support-pledges-4b8202"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-11-27/em-asia-stocks-set-for-weekly-gain-as-markets-regain-footing",
-        "source": "Bloomberg",
-        "published": "2026-11-27 03:33",
-        "title": "Emerging-market stocks record best weekly performance since June",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Emerging-market stocks saw their strongest weekly gains since June. Investors increased their exposure to technology shares following a period of market volatility.",
-        "market_impact": "Sector recovery",
-        "key_facts": [
-            "The gains followed a recent selloff",
-            "Global markets experienced a volatile week"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 188,
-        "analysis": "The return of investor interest in technology shares is the primary driver of the weekly gain. This suggests a potential stabilization in the sector, though the snippet does not indicate if this trend will persist.",
-        "what_to_watch": "",
-        "content": "<p>The return of investor interest in technology shares is the primary driver of the weekly gain. This suggests a potential stabilization in the sector, though the snippet does not indicate if this trend will persist.</p>",
-        "slug": "emerging-market-stocks-record-best-weekly-performance-since-372af9"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/newsletters/2026-11-27/nifty-s-sharp-november-rally-gives-india-s-ipo-hopefuls-a-tailwind",
-        "source": "Bloomberg",
-        "published": "2026-11-27 02:30",
-        "title": "Strong November Rally Boosts Indian IPO Market",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "The Nifty index experienced a significant rally in November, creating a favorable environment for companies planning initial public offerings. Firms have already raised $18.6 billion through IPOs throughout the current year.",
-        "market_impact": "Increased market activity",
-        "key_facts": [
-            "Approximately $18.6 billion has been raised via IPOs this year.",
-            "A flurry of new deals is anticipated for the month of December."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 106,
-        "analysis": "The Nifty rally serves as a tailwind for companies looking to go public before the end of the year. The snippet does not identify which specific companies are expected to launch IPOs in December.",
-        "what_to_watch": "December IPO activity",
-        "content": "<p>The Nifty rally serves as a tailwind for companies looking to go public before the end of the year. The snippet does not identify which specific companies are expected to launch IPOs in December.</p><p><strong>What to watch:</strong> December IPO activity</p>",
-        "slug": "strong-november-rally-boosts-indian-ipo-market-5afacb"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-11-27/imf-sees-emerging-risks-in-australia-s-3-1-trillion-of-pensions",
-        "source": "Bloomberg",
-        "published": "2026-11-27 02:15",
-        "title": "IMF Identifies Risks in Australian Pension System",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "The International Monetary Fund has highlighted emerging risks within Australia's $3.1 trillion pension sector. A primary concern involves maintaining asset liquidity as a growing number of workers reach retirement age.",
-        "market_impact": "Regulatory scrutiny",
-        "key_facts": [
-            "The Australian pension system is valued at $3.1 trillion."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 208,
-        "analysis": "The challenge of managing liquidity for a retiring workforce is a key vulnerability identified by the IMF. The text does not provide specific recommendations or potential policy changes to address these risks.",
-        "what_to_watch": "",
-        "content": "<p>The challenge of managing liquidity for a retiring workforce is a key vulnerability identified by the IMF. The text does not provide specific recommendations or potential policy changes to address these risks.</p>",
-        "slug": "imf-identifies-risks-in-australian-pension-system-67f624"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/11/27/china-industrial-profits-october.html",
-        "source": "CNBC",
-        "published": "2026-11-27 02:04",
-        "title": "China Industrial Profits Reach Five-Month High",
-        "tag": "ECONOMY",
-        "sentiment": "BULLISH",
-        "ai_summary": "Industrial profit growth in China accelerated to 20.1% during the month of October. This performance marks the highest growth rate observed in the last five months.",
-        "market_impact": "Positive economic sentiment",
-        "key_facts": [
-            "AI-related manufacturing and exports are primary drivers of growth.",
-            "Household consumption continues to lag behind industrial gains."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 151,
-        "analysis": "The divergence between strong AI-related manufacturing and weak household consumption highlights the current two-speed nature of the Chinese economy. The snippet does not provide details on the sustainability of this profit growth trend.",
-        "what_to_watch": "",
-        "content": "<p>The divergence between strong AI-related manufacturing and weak household consumption highlights the current two-speed nature of the Chinese economy. The snippet does not provide details on the sustainability of this profit growth trend.</p>",
-        "slug": "china-industrial-profits-reach-five-month-high-5d28a5"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-11-27/brazil-assets-rally-after-lula-names-banker-luiz-carlos-trabuco-cappi-finance-minister",
-        "source": "Bloomberg",
-        "published": "2026-11-27 01:08",
-        "title": "Brazilian Assets Rally on Finance Chief Appointment",
-        "tag": "ECONOMY",
-        "sentiment": "BULLISH",
-        "ai_summary": "Assets in Brazil experienced a surge following the appointment of Luiz Carlos Trabuco Cappi as finance minister. Market participants have adjusted their interest-rate expectations in response to the news.",
-        "market_impact": "Asset price appreciation",
-        "key_facts": [
-            "Luiz Carlos Trabuco Cappi appointed finance minister",
-            "Traders repriced interest-rate expectations"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 181,
-        "analysis": "The appointment of a banker as finance minister is the catalyst for the shift in market sentiment. The snippet does not detail the specific interest-rate policy changes expected by traders.",
-        "what_to_watch": "",
-        "content": "<p>The appointment of a banker as finance minister is the catalyst for the shift in market sentiment. The snippet does not detail the specific interest-rate policy changes expected by traders.</p>",
-        "slug": "brazilian-assets-rally-on-finance-chief-appointment-60e8e0"
     }
 ]

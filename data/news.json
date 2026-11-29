@@ -1,5 +1,69 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
+        "source": "Bloomberg",
+        "published": "2026-11-29 00:00",
+        "title": "South Korea's Kospi Experiences Steep Reversal Following 116% Advance",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "South Korea's benchmark stock index suffered a severe downturn after previously climbing 116%. The swift reversal marks a rare boom-and-bust cycle within 2026.",
+        "market_impact": "High market volatility",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 153,
+        "analysis": "The Kospi index experienced an extraordinary rally of 116% before collapsing within the same calendar year. This extreme swing highlights severe volatility for South Korean equities, though the text leaves the specific triggers for the crash unstated.",
+        "what_to_watch": "",
+        "content": "<p>The Kospi index experienced an extraordinary rally of 116% before collapsing within the same calendar year. This extreme swing highlights severe volatility for South Korean equities, though the text leaves the specific triggers for the crash unstated.</p>",
+        "slug": "south-korea-s-kospi-experiences-steep-reversal-following-da86c4"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
+        "source": "Bloomberg",
+        "published": "2026-11-28 23:40",
+        "title": "Brazilian Police Arrest Former Banco Master Partner in Compliance Zero Probe",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Federal authorities in Brazil detained an individual formerly partnered with Banco Master SA. The action was executed under an investigation designated as Compliance Zero.",
+        "market_impact": "Local banking scrutiny",
+        "key_facts": [
+            "The arrest was executed by Brazil's Federal Police.",
+            "The investigation is named Compliance Zero."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 154,
+        "analysis": "Brazil's Federal Police arrested a former partner at Banco Master SA as part of an official investigation. The arrest may increase regulatory scrutiny on the institution, though the snippet does not detail any specific charges or financial impacts.",
+        "what_to_watch": "",
+        "content": "<p>Brazil&#x27;s Federal Police arrested a former partner at Banco Master SA as part of an official investigation. The arrest may increase regulatory scrutiny on the institution, though the snippet does not detail any specific charges or financial impacts.</p>",
+        "slug": "brazilian-police-arrest-former-banco-master-partner-in-82f642"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+        "source": "CNBC",
+        "published": "2026-11-28 21:25",
+        "title": "World Liberty Financial Blames Binance as Its Token Drops Over 50%",
+        "tag": "CRYPTO",
+        "sentiment": "BEARISH",
+        "ai_summary": "A token associated with the Trump family-backed venture plunged over the past 24 hours. The project has pointed to Binance as the cause of the sharp price drop.",
+        "market_impact": "Negative token pressure",
+        "key_facts": [
+            "The venture is backed by the Trump family."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 128,
+        "analysis": "A cryptocurrency linked to World Liberty Financial surrendered more than half its value in one day. The plunge may hurt confidence in the venture, though the snippet does not provide evidence or details regarding Binance's role.",
+        "what_to_watch": "",
+        "content": "<p>A cryptocurrency linked to World Liberty Financial surrendered more than half its value in one day. The plunge may hurt confidence in the venture, though the snippet does not provide evidence or details regarding Binance&#x27;s role.</p>",
+        "slug": "world-liberty-financial-blames-binance-as-its-token-drops-ea9e26"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets",
         "source": "Bloomberg",
         "published": "2026-11-28 14:39",
@@ -502,72 +566,5 @@
         "what_to_watch": "",
         "content": "<p>The appointment of a banker as finance minister is the catalyst for the shift in market sentiment. The snippet does not detail the specific interest-rate policy changes expected by traders.</p>",
         "slug": "brazilian-assets-rally-on-finance-chief-appointment-60e8e0"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/11/27/swf-private-equity-risks.html",
-        "source": "CNBC",
-        "published": "2026-11-27 00:22",
-        "title": "Sovereign Wealth Funds Adopting Private Equity Strategies",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Sovereign wealth funds are increasingly initiating their own deals and acquiring controlling interests in companies. These entities are also developing proprietary investment platforms to manage their capital.",
-        "market_impact": "Increased market complexity",
-        "key_facts": [
-            "Funds are building their own investment platforms.",
-            "The strategy involves taking controlling stakes in target companies."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 129,
-        "analysis": "The shift toward originating deals and taking controlling stakes mirrors the operational model of private equity firms. This change may expose these funds to new risks, though the specific impact on their long-term stability remains unclear.",
-        "what_to_watch": "",
-        "content": "<p>The shift toward originating deals and taking controlling stakes mirrors the operational model of private equity firms. This change may expose these funds to new risks, though the specific impact on their long-term stability remains unclear.</p>",
-        "slug": "sovereign-wealth-funds-adopting-private-equity-strategies-696d2f"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-11-26/gold-steadies-as-fed-rate-path-and-ai-stocks-frame-volatile-week",
-        "source": "Bloomberg",
-        "published": "2026-11-26 23:53",
-        "title": "Gold Prices Increase Amid Tech Stock Recovery",
-        "tag": "COMMODITIES",
-        "sentiment": "BULLISH",
-        "ai_summary": "Gold prices moved higher as a recovery in technology stocks helped offset concerns regarding potential interest rate hikes. A weaker U.S. dollar also provided support for the precious metal.",
-        "market_impact": "Gold price appreciation",
-        "key_facts": [
-            "Gold rose despite ongoing interest-rate hike concerns."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 144,
-        "analysis": "The rebound in tech stocks and a softer dollar are currently outweighing market fears of Federal Reserve rate hikes. The text does not specify the extent of the tech sector recovery or the duration of the dollar's weakness.",
-        "what_to_watch": "",
-        "content": "<p>The rebound in tech stocks and a softer dollar are currently outweighing market fears of Federal Reserve rate hikes. The text does not specify the extent of the tech sector recovery or the duration of the dollar&#x27;s weakness.</p>",
-        "slug": "gold-prices-increase-amid-tech-stock-recovery-8e2af7"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-11-26/asian-stock-futures-signal-gains-oil-climbs-again-markets-wrap",
-        "source": "Bloomberg",
-        "published": "2026-11-26 21:59",
-        "title": "US Stocks Rally as AI Sector Recovers",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "US equity markets are expected to see strong gains following the Thanksgiving holiday. The rally is driven by renewed interest in artificial intelligence, while Treasury demand has softened.",
-        "market_impact": "Market rally",
-        "key_facts": [
-            "Treasury demand is waning",
-            "Rally follows the Thanksgiving holiday"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 174,
-        "analysis": "The rebound in AI-related trading is the primary driver for the expected market performance. The snippet does not establish if this trend will be sustained beyond the post-holiday period.",
-        "what_to_watch": "",
-        "content": "<p>The rebound in AI-related trading is the primary driver for the expected market performance. The snippet does not establish if this trend will be sustained beyond the post-holiday period.</p>",
-        "slug": "us-stocks-rally-as-ai-sector-recovers-389374"
     }
 ]

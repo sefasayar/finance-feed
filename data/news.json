@@ -1,5 +1,166 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
+        "source": "Bloomberg",
+        "published": "2026-11-29 22:03",
+        "title": "Asian Equities Positioned to Rise Following Wall Street AI Rally",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Asian shares were primed for advances following Friday's gains in U.S. equities. A revitalized rally in artificial intelligence assets gained momentum, which simultaneously reduced investor interest in U.S. Treasuries.",
+        "market_impact": "Higher equity open",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 172,
+        "analysis": "The primary catalyst is the accelerating rebound in artificial intelligence stocks that lifted Friday trading on Wall Street. This momentum may bolster regional tech shares in Asia, though the summary does not identify which individual regional indexes will lead the gains.",
+        "what_to_watch": "",
+        "content": "<p>The primary catalyst is the accelerating rebound in artificial intelligence stocks that lifted Friday trading on Wall Street. This momentum may bolster regional tech shares in Asia, though the summary does not identify which individual regional indexes will lead the gains.</p>",
+        "slug": "asian-equities-positioned-to-rise-following-wall-street-ai-5c4ce0"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit",
+        "source": "Bloomberg",
+        "published": "2026-11-29 22:01",
+        "title": "Microchip Technology to Separate and List Data Center Unit Publicly",
+        "tag": "TECH",
+        "sentiment": "BULLISH",
+        "ai_summary": "Microchip Technology announced a plan to carve out its data center operations into an independent business. The separated corporate entity will be listed on public markets.",
+        "market_impact": "Corporate restructuring clarity",
+        "key_facts": [
+            "The spin-off announcement was made by the company on Sunday",
+            "The carved-out entity will operate as a publicly traded company"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 132,
+        "analysis": "The definitive development is Microchip Technology's decision to spin off its data center-focused operations into an independent public entity. The move could provide targeted market valuation for the standalone unit, but the snippet does not provide financial terms or a transaction timeline.",
+        "what_to_watch": "",
+        "content": "<p>The definitive development is Microchip Technology&#x27;s decision to spin off its data center-focused operations into an independent public entity. The move could provide targeted market valuation for the standalone unit, but the snippet does not provide financial terms or a transaction timeline.</p>",
+        "tickers": [
+            "MCHP"
+        ],
+        "slug": "microchip-technology-to-separate-and-list-data-center-unit-736f71"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-11-29/blackrock-japan-upbeat-on-jgbs-as-global-buyers-eye-lofty-yields",
+        "source": "Bloomberg",
+        "published": "2026-11-29 21:00",
+        "title": "BlackRock Japan Predicts Higher JGB Yields Will Attract Global Investors",
+        "tag": "ECONOMY",
+        "sentiment": "BULLISH",
+        "ai_summary": "BlackRock's Japan division anticipates elevated Japanese government bond yields will lure more international buyers. The asset manager views rising yields as a draw toward one of the world's deepest sovereign debt markets.",
+        "market_impact": "Sovereign bond demand",
+        "key_facts": [
+            "Japanese government bonds represent one of the world's largest sovereign debt markets",
+            "Rising yields are expected to attract greater interest from global buyers"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 166,
+        "analysis": "The most significant takeaway is BlackRock's projection that elevated yields will stimulate international inflows into Japanese government bonds. Increased foreign participation could alter liquidity dynamics in Japan's sovereign debt market, though the snippet does not disclose specific target yield levels.",
+        "what_to_watch": "",
+        "content": "<p>The most significant takeaway is BlackRock&#x27;s projection that elevated yields will stimulate international inflows into Japanese government bonds. Increased foreign participation could alter liquidity dynamics in Japan&#x27;s sovereign debt market, though the snippet does not disclose specific target yield levels.</p>",
+        "tickers": [
+            "BLK"
+        ],
+        "slug": "blackrock-japan-predicts-higher-jgb-yields-will-attract-723207"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
+        "source": "CNBC",
+        "published": "2026-11-29 20:10",
+        "title": "SpaceX Rejects Post Report on Iran Starlink Use and Seeks Retraction",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Elon Musk's aerospace venture disputed a Washington Post article claiming Iran utilized Starlink technology against American troops. The company is seeking a formal correction while facing heightened examination regarding its contractual agreements.",
+        "market_impact": "Reputational pressure",
+        "key_facts": [
+            "The Washington Post report claimed Iran utilized Starlink against U.S. forces",
+            "Scrutiny over SpaceX's contracts is currently mounting"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 153,
+        "analysis": "The central issue is growing scrutiny over SpaceX contracts alongside disputed allegations of satellite usage by Iran. This dispute could affect the company's public-sector contracting ties, though the text does not establish any direct regulatory or financial penalties.",
+        "what_to_watch": "",
+        "content": "<p>The central issue is growing scrutiny over SpaceX contracts alongside disputed allegations of satellite usage by Iran. This dispute could affect the company&#x27;s public-sector contracting ties, though the text does not establish any direct regulatory or financial penalties.</p>",
+        "slug": "spacex-rejects-post-report-on-iran-starlink-use-and-seeks-de582c"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
+        "source": "CNBC",
+        "published": "2026-11-29 19:55",
+        "title": "Thanksgiving Box Office Generates $217 Million Led by Hunger Games",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "The Thanksgiving holiday brought in roughly $217 million in total ticket sales, ranking among the weakest figures in modern cinema records according to Rentrak data. The latest Hunger Games installment led the box office despite the subdued holiday performance.",
+        "market_impact": "Theater revenue drag",
+        "key_facts": [
+            "Data provider Rentrak tracked the holiday period box office receipts",
+            "The overall holiday haul was one of the lowest in modern cinema history"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 152,
+        "analysis": "The critical figure is the $217 million holiday haul, representing one of modern cinema history's lowest totals. This weak turnout could constrain cinema operators' quarterly box office revenue, but the text does not detail performance across individual theater chains.",
+        "what_to_watch": "",
+        "content": "<p>The critical figure is the $217 million holiday haul, representing one of modern cinema history&#x27;s lowest totals. This weak turnout could constrain cinema operators&#x27; quarterly box office revenue, but the text does not detail performance across individual theater chains.</p>",
+        "slug": "thanksgiving-box-office-generates-217-million-led-by-hunger-05dc20"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-11-29 14:00",
+        "title": "Stock Rebounds Face Risks of New Lows During Federal Reserve Rate Hikes",
+        "tag": "FED",
+        "sentiment": "BEARISH",
+        "ai_summary": "Equity market recoveries historically yield lower troughs whenever they occur alongside central bank monetary tightening. Investors remain focused on Federal Reserve rate increases as a potential obstacle to a durable market bottom.",
+        "market_impact": "Equity volatility risk",
+        "key_facts": [
+            "Equity rebounds tend to form lower lows when rate hikes are ongoing"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 108,
+        "analysis": "The key dynamic highlights that stock rebounds typically fail to hold if the Federal Reserve is actively lifting interest rates. This historical pattern suggests equity rallies may remain fragile, though the text does not verify whether current market conditions will produce a bottom.",
+        "what_to_watch": "",
+        "content": "<p>The key dynamic highlights that stock rebounds typically fail to hold if the Federal Reserve is actively lifting interest rates. This historical pattern suggests equity rallies may remain fragile, though the text does not verify whether current market conditions will produce a bottom.</p>",
+        "slug": "stock-rebounds-face-risks-of-new-lows-during-federal-231eb5"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
+        "source": "CNBC",
+        "published": "2026-11-29 13:00",
+        "title": "Netflix Refines Gaming Push Across Four Focus Areas to Lift Engagement",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Netflix has concentrated its video game initiatives into four target segments. The streaming platform aims to improve subscriber retention, user engagement, and measurable returns through this refined approach.",
+        "market_impact": "Uncertain user retention",
+        "key_facts": [
+            "The streaming service is seeking stronger member retention and engagement",
+            "Netflix wants to achieve a clearer financial payoff from its gaming offerings"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 126,
+        "analysis": "Netflix's operational shift involves narrowing its gaming investments into four specific categories. The streamlined focus could support long-term user retention metrics, though the report does not indicate whether gaming contributes materially to revenue.",
+        "what_to_watch": "",
+        "content": "<p>Netflix&#x27;s operational shift involves narrowing its gaming investments into four specific categories. The streamlined focus could support long-term user retention metrics, though the report does not indicate whether gaming contributes materially to revenue.</p>",
+        "tickers": [
+            "NFLX"
+        ],
+        "slug": "netflix-refines-gaming-push-across-four-focus-areas-to-lift-69ed4b"
+    },
+    {
         "original_link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "published": "2026-11-29 12:26",
@@ -397,175 +558,5 @@
         "what_to_watch": "",
         "content": "<p>The expectation for robust spending despite headwinds is the primary factor for retailers. This suggests potential resilience in holiday sales, though the snippet does not provide specific revenue forecasts.</p>",
         "slug": "retailers-anticipate-strong-holiday-spending-despite-ffc7af"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/these-stocks-soared-the-most-during-a-wild-week-highlighted-by-huangs-return-to-nvidia-578b3f9a?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-11-27 20:16",
-        "title": "Nvidia stock performance remains volatile despite weekly gains",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Nvidia shares saw a significant increase during the week alongside the return of Huang. Despite this recent movement, the stock remains down for both November and the year 2026.",
-        "market_impact": "Mixed sentiment",
-        "key_facts": [
-            "Stock is down 28% for November",
-            "Stock is down 21% for 2026"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "analysis_not_specific_enough_to_source"
-        ],
-        "source_description_chars": 93,
-        "analysis": "The weekly gain is contrasted by significant year-to-date and monthly declines. This highlights ongoing volatility, though the snippet does not explain the specific causes behind the recent price fluctuations.",
-        "what_to_watch": "",
-        "content": "<p>The weekly gain is contrasted by significant year-to-date and monthly declines. This highlights ongoing volatility, though the snippet does not explain the specific causes behind the recent price fluctuations.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "nvidia-stock-performance-remains-volatile-despite-weekly-c26728"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/11/27/norse-atlantic-bankruptcy-fuel-costs.html",
-        "source": "CNBC",
-        "published": "2026-11-27 18:20",
-        "title": "Norse Atlantic files for European bankruptcy after funding failure",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "The budget airline initiated bankruptcy proceedings in Europe on Friday. The company was unable to obtain necessary funding amid operational pressure from rising fuel costs.",
-        "market_impact": "Company insolvency",
-        "key_facts": [
-            "Fuel costs strained company operations",
-            "Bankruptcy filing occurred on Friday"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 153,
-        "analysis": "The failure to secure funding is the critical development for the carrier's operations. This indicates severe financial distress, though the snippet does not detail the company's total debt or future restructuring plans.",
-        "what_to_watch": "",
-        "content": "<p>The failure to secure funding is the critical development for the carrier&#x27;s operations. This indicates severe financial distress, though the snippet does not detail the company&#x27;s total debt or future restructuring plans.</p>",
-        "slug": "norse-atlantic-files-for-european-bankruptcy-after-funding-1a6172"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/11/27/ai-shopping-agents-retailer-blocks.html",
-        "source": "CNBC",
-        "published": "2026-11-27 16:43",
-        "title": "Retailers Including Amazon Push Back Against AI Shopping Agents",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Automated shopping tools developed by firms like OpenAI, Meta, Google, and Instinct are designed to assist consumers with online purchases. However, Amazon and an expanding list of retail platforms are resisting their implementation and creating obstacles.",
-        "market_impact": "Retail AI friction",
-        "key_facts": [
-            "OpenAI, Meta, Google, and Instinct have developed AI shopping agents."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 147,
-        "analysis": "Amazon and other e-commerce sites are actively presenting hurdles to shopping agents developed by major tech companies. This resistance could curb the adoption of third-party AI purchasing tools, but the text does not reveal the technical nature of these roadblocks or specific financial impacts.",
-        "what_to_watch": "",
-        "content": "<p>Amazon and other e-commerce sites are actively presenting hurdles to shopping agents developed by major tech companies. This resistance could curb the adoption of third-party AI purchasing tools, but the text does not reveal the technical nature of these roadblocks or specific financial impacts.</p>",
-        "tickers": [
-            "AMZN",
-            "META",
-            "GOOGL"
-        ],
-        "slug": "retailers-including-amazon-push-back-against-ai-shopping-d2aa54"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/11/27/the-sp-500-is-in-a-correction-bear-markets-and-recessions-dont-always-follow.html",
-        "source": "CNBC",
-        "published": "2026-11-27 13:21",
-        "title": "S&P 500 Enters Correction Territory",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The index has experienced a decline in November that qualifies as a market correction. Historical data indicates that such corrections do not necessarily precede bear markets or economic recessions.",
-        "market_impact": "Market uncertainty",
-        "key_facts": [
-            "November sell-off triggered the correction"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 156,
-        "analysis": "The primary fact is that the S&P 500 has reached correction status following recent selling. The snippet does not establish whether current economic conditions will lead to a broader downturn.",
-        "what_to_watch": "",
-        "content": "<p>The primary fact is that the S&amp;P 500 has reached correction status following recent selling. The snippet does not establish whether current economic conditions will lead to a broader downturn.</p>",
-        "slug": "s-p-500-enters-correction-territory-60d3ee"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-11-27/ofwat-warns-thames-water-rescue-decision-remains-months-away",
-        "source": "Bloomberg",
-        "published": "2026-11-27 12:47",
-        "title": "Thames Water Rescue Decision Delayed",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "The UK water regulator has indicated that a decision on the rescue of Thames Water will not be made for several months. Creditors are currently seeking approval for the rescue plan.",
-        "market_impact": "Uncertainty for creditors",
-        "key_facts": [
-            "Ofwat is the regulator involved",
-            "Creditors are seeking the rescue approval"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "analysis_not_specific_enough_to_source"
-        ],
-        "source_description_chars": 147,
-        "analysis": "The delay in regulatory approval prolongs the uncertainty surrounding the utility's financial stability. The snippet does not clarify the specific conditions required for the rescue to be approved.",
-        "what_to_watch": "Future regulatory decision on rescue plan",
-        "content": "<p>The delay in regulatory approval prolongs the uncertainty surrounding the utility&#x27;s financial stability. The snippet does not clarify the specific conditions required for the rescue to be approved.</p><p><strong>What to watch:</strong> Future regulatory decision on rescue plan</p>",
-        "slug": "thames-water-rescue-decision-delayed-afc40e"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/nvidias-stock-has-tumbled-27-over-one-chaotic-month-the-next-big-test-lies-in-the-week-ahead-06449777?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-11-27 12:29",
-        "title": "Nvidia Faces Congressional Scrutiny",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "Nvidia shares have declined by 27% over the past month. CEO Jensen Huang is scheduled to address Congress this week.",
-        "market_impact": "Increased volatility",
-        "key_facts": [
-            "Stock fell 27% in one month",
-            "CEO Jensen Huang is the central figure"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 105,
-        "analysis": "The 27% decline highlights significant recent pressure on the stock price. The snippet does not specify the nature of the questions Huang will face from Congress.",
-        "what_to_watch": "Jensen Huang's testimony before Congress",
-        "content": "<p>The 27% decline highlights significant recent pressure on the stock price. The snippet does not specify the nature of the questions Huang will face from Congress.</p><p><strong>What to watch:</strong> Jensen Huang&#x27;s testimony before Congress</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "nvidia-faces-congressional-scrutiny-6f5ab2"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/stocks-look-like-a-black-friday-bargain-read-the-fine-print-b6546539?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-11-27 12:01",
-        "title": "Analysts Adjust S&P 500 Profit Forecasts",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Market analysts have increased profit expectations for S&P 500 companies during the recent market decline. Investors are also being advised to remain vigilant against online shopping fraud.",
-        "market_impact": "Mixed sentiment",
-        "key_facts": [
-            "Profit forecasts raised during selloff"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 162,
-        "analysis": "The upward revision of profit forecasts provides a counter-narrative to the recent selloff. The snippet does not explain how these forecasts reconcile with the current market correction.",
-        "what_to_watch": "",
-        "content": "<p>The upward revision of profit forecasts provides a counter-narrative to the recent selloff. The snippet does not explain how these forecasts reconcile with the current market correction.</p>",
-        "slug": "analysts-adjust-s-p-500-profit-forecasts-2ef5aa"
     }
 ]

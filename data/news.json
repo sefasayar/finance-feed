@@ -1,5 +1,168 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+        "source": "CNBC",
+        "published": "2026-11-30 20:27",
+        "title": "Nvidia Executives Scheduled for House Panel Interviews",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Nvidia CEO Jensen Huang and general counsel Tim Teter are set to participate in transcribed interviews with House panels. The leadership of the House intelligence panel will not be participating in the session with Huang.",
+        "market_impact": "Regulatory scrutiny",
+        "key_facts": [
+            "Tim Teter is the general counsel for Nvidia.",
+            "The House intelligence panel leadership was removed from the interview process."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 127,
+        "analysis": "The scheduled interviews with House panels are the key event. This indicates ongoing legislative interest in the company's operations, though the snippet does not specify the topics of the inquiry.",
+        "what_to_watch": "The transcribed interviews are scheduled to take place this week.",
+        "content": "<p>The scheduled interviews with House panels are the key event. This indicates ongoing legislative interest in the company&#x27;s operations, though the snippet does not specify the topics of the inquiry.</p><p><strong>What to watch:</strong> The transcribed interviews are scheduled to take place this week.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "nvidia-executives-scheduled-for-house-panel-interviews-b65fd7"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-11-30/dhs-to-sign-security-agreements-in-chile-as-cooperation-deepens",
+        "source": "Bloomberg",
+        "published": "2026-11-30 20:26",
+        "title": "US and Chile to Sign Security Agreements",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "The US Department of Homeland Security will finalize security-related agreements with Chile on Tuesday. The move aims to strengthen bilateral cooperation on border enforcement and safety.",
+        "market_impact": "Diplomatic policy shift",
+        "key_facts": [
+            "The agreements focus on safety and border enforcement.",
+            "The US Department of Homeland Security is the lead agency involved."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 196,
+        "analysis": "The signing of security agreements is the primary event. This reflects deepening bilateral ties, though the snippet does not detail the specific economic implications of these agreements.",
+        "what_to_watch": "The agreements are scheduled to be signed on Tuesday.",
+        "content": "<p>The signing of security agreements is the primary event. This reflects deepening bilateral ties, though the snippet does not detail the specific economic implications of these agreements.</p><p><strong>What to watch:</strong> The agreements are scheduled to be signed on Tuesday.</p>",
+        "slug": "us-and-chile-to-sign-security-agreements-834476"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-11-30 20:03",
+        "title": "Bond Market Anticipates Further Fed Rate Increases",
+        "tag": "FED",
+        "sentiment": "BEARISH",
+        "ai_summary": "Traders are pricing in expectations for additional Federal Reserve rate hikes following the December meeting. The outlook is supported by November's jobs data and recent stock market stability.",
+        "market_impact": "Higher borrowing costs",
+        "key_facts": [
+            "November jobs report data influenced market expectations."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 114,
+        "analysis": "The shift in bond trader sentiment following the November jobs report is the most relevant factor. This may signal tighter monetary policy expectations, though the snippet does not confirm the Fed's actual policy path.",
+        "what_to_watch": "",
+        "content": "<p>The shift in bond trader sentiment following the November jobs report is the most relevant factor. This may signal tighter monetary policy expectations, though the snippet does not confirm the Fed&#x27;s actual policy path.</p>",
+        "slug": "bond-market-anticipates-further-fed-rate-increases-7f0c8f"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+        "source": "CNBC",
+        "published": "2026-11-30 19:55",
+        "title": "Saudi Energy Minister Reaffirms OPEC Stability",
+        "tag": "COMMODITIES",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "The Saudi Energy Minister denied reports that OPEC is dissolving amid speculation about Iraq's membership. Concerns regarding the group's cohesion have persisted since the UAE's departure in May.",
+        "market_impact": "Energy market stability",
+        "key_facts": [
+            "The UAE exited OPEC in May.",
+            "Reports suggested Iraq might consider leaving the group."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 152,
+        "analysis": "The minister's direct denial of a breakup is the central fact. This suggests continued commitment to current production frameworks, though the snippet does not confirm the status of ongoing internal discussions.",
+        "what_to_watch": "",
+        "content": "<p>The minister&#x27;s direct denial of a breakup is the central fact. This suggests continued commitment to current production frameworks, though the snippet does not confirm the status of ongoing internal discussions.</p>",
+        "slug": "saudi-energy-minister-reaffirms-opec-stability-518ceb"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-11-30 19:47",
+        "title": "Analysts Discuss Potential SpaceX-Tesla Merger",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Market analysts suggest that a merger between SpaceX and Tesla could grant Elon Musk majority voting control. Musk currently lacks such control over Tesla as a standalone entity.",
+        "market_impact": "Corporate governance shift",
+        "key_facts": [
+            "Elon Musk does not currently hold majority voting control of Tesla.",
+            "Analysts are the source of the speculation regarding control of a combined entity."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 127,
+        "analysis": "The potential for Musk to gain majority control through a combined entity is the central point. This highlights a governance consideration for shareholders, though the snippet does not indicate any formal merger plans.",
+        "what_to_watch": "",
+        "content": "<p>The potential for Musk to gain majority control through a combined entity is the central point. This highlights a governance consideration for shareholders, though the snippet does not indicate any formal merger plans.</p>",
+        "tickers": [
+            "TSLA"
+        ],
+        "slug": "analysts-discuss-potential-spacex-tesla-merger-f1f48d"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+        "source": "CNBC",
+        "published": "2026-11-30 19:31",
+        "title": "Anthropic CEO Proposes AI Legislative Principles",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Dario Amodei released an essay detailing five core principles for potential AI regulation. This follows recent market activity regarding the company's valuation.",
+        "market_impact": "Regulatory uncertainty",
+        "key_facts": [
+            "The essay outlines five principles for AI legislation."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 129,
+        "analysis": "The proposal of specific legislative principles by the CEO is the primary development. This may influence future compliance requirements for the AI sector, though the snippet does not establish if these principles will be adopted by lawmakers.",
+        "what_to_watch": "",
+        "content": "<p>The proposal of specific legislative principles by the CEO is the primary development. This may influence future compliance requirements for the AI sector, though the snippet does not establish if these principles will be adopted by lawmakers.</p>",
+        "slug": "anthropic-ceo-proposes-ai-legislative-principles-c4b2cd"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-11-30/futures-climb-as-bulls-buy-tech-stocks-holiday-shopping-surges",
+        "source": "Bloomberg",
+        "published": "2026-11-30 13:10",
+        "title": "US Stocks Rise on Tech Gains and Holiday Spending",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "US equity markets moved higher as technology stocks continued their upward trend. Strong consumer spending during the Thanksgiving holiday also contributed to positive sentiment.",
+        "market_impact": "Market rally",
+        "key_facts": [
+            "Technology shares extended gains from the previous Friday.",
+            "Thanksgiving weekend spending was noted as a factor for sentiment."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 141,
+        "analysis": "The combination of tech sector performance and holiday spending data is the primary driver of the market move. This indicates current investor confidence, though the snippet does not establish the long-term sustainability of these trends.",
+        "what_to_watch": "",
+        "content": "<p>The combination of tech sector performance and holiday spending data is the primary driver of the market move. This indicates current investor confidence, though the snippet does not establish the long-term sustainability of these trends.</p>",
+        "slug": "us-stocks-rise-on-tech-gains-and-holiday-spending-b1b080"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
         "source": "CNBC",
         "published": "2026-11-30 05:11",
@@ -405,157 +568,5 @@
         "what_to_watch": "",
         "content": "<p>The text highlights that artificial intelligence is being applied to operational workflows like clinician scheduling and paperwork reduction. This suggests health-tech vendors targeting hospital administration could find increased adoption, though specific cost savings or commercial deals are not disclosed.</p>",
         "slug": "hospitals-and-health-tech-firms-deploy-ai-for-staff-456687"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
-        "source": "Bloomberg",
-        "published": "2026-11-29 00:00",
-        "title": "South Korea's Kospi Experiences Steep Reversal Following 116% Advance",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "South Korea's benchmark stock index suffered a severe downturn after previously climbing 116%. The swift reversal marks a rare boom-and-bust cycle within 2026.",
-        "market_impact": "High market volatility",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 153,
-        "analysis": "The Kospi index experienced an extraordinary rally of 116% before collapsing within the same calendar year. This extreme swing highlights severe volatility for South Korean equities, though the text leaves the specific triggers for the crash unstated.",
-        "what_to_watch": "",
-        "content": "<p>The Kospi index experienced an extraordinary rally of 116% before collapsing within the same calendar year. This extreme swing highlights severe volatility for South Korean equities, though the text leaves the specific triggers for the crash unstated.</p>",
-        "slug": "south-korea-s-kospi-experiences-steep-reversal-following-da86c4"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
-        "source": "Bloomberg",
-        "published": "2026-11-28 23:40",
-        "title": "Brazilian Police Arrest Former Banco Master Partner in Compliance Zero Probe",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Federal authorities in Brazil detained an individual formerly partnered with Banco Master SA. The action was executed under an investigation designated as Compliance Zero.",
-        "market_impact": "Local banking scrutiny",
-        "key_facts": [
-            "The arrest was executed by Brazil's Federal Police.",
-            "The investigation is named Compliance Zero."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 154,
-        "analysis": "Brazil's Federal Police arrested a former partner at Banco Master SA as part of an official investigation. The arrest may increase regulatory scrutiny on the institution, though the snippet does not detail any specific charges or financial impacts.",
-        "what_to_watch": "",
-        "content": "<p>Brazil&#x27;s Federal Police arrested a former partner at Banco Master SA as part of an official investigation. The arrest may increase regulatory scrutiny on the institution, though the snippet does not detail any specific charges or financial impacts.</p>",
-        "slug": "brazilian-police-arrest-former-banco-master-partner-in-82f642"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
-        "source": "CNBC",
-        "published": "2026-11-28 21:25",
-        "title": "World Liberty Financial Blames Binance as Its Token Drops Over 50%",
-        "tag": "CRYPTO",
-        "sentiment": "BEARISH",
-        "ai_summary": "A token associated with the Trump family-backed venture plunged over the past 24 hours. The project has pointed to Binance as the cause of the sharp price drop.",
-        "market_impact": "Negative token pressure",
-        "key_facts": [
-            "The venture is backed by the Trump family."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 128,
-        "analysis": "A cryptocurrency linked to World Liberty Financial surrendered more than half its value in one day. The plunge may hurt confidence in the venture, though the snippet does not provide evidence or details regarding Binance's role.",
-        "what_to_watch": "",
-        "content": "<p>A cryptocurrency linked to World Liberty Financial surrendered more than half its value in one day. The plunge may hurt confidence in the venture, though the snippet does not provide evidence or details regarding Binance&#x27;s role.</p>",
-        "slug": "world-liberty-financial-blames-binance-as-its-token-drops-ea9e26"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-11-28/nigeria-central-bank-plans-2027-launch-of-repo-and-swap-markets",
-        "source": "Bloomberg",
-        "published": "2026-11-28 14:39",
-        "title": "Nigeria Central Bank Targets Q1 2027 Debut for Repo and Swap Markets",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The Central Bank of Nigeria aims to establish repo and overnight index swap markets during the first quarter of 2027. The initiative is intended to enhance policy transmission mechanisms and upgrade domestic liquidity management.",
-        "market_impact": "Improved liquidity transmission",
-        "key_facts": [
-            "The central bank plans to introduce repo and overnight index swap markets in Q1 2027.",
-            "The move aims to strengthen liquidity management and bolster monetary policy transmission."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 215,
-        "analysis": "Nigeria's monetary authority is scheduling the rollout of repo and overnight index swap instruments for early 2027 to bolster liquidity controls. Such structural market developments could enhance interest rate pass-through, but the snippet does not detail the technical infrastructure or interim milestones before 2027.",
-        "what_to_watch": "Nigeria's central bank targets the launch of the repo and overnight index swap markets in the first quarter of 2027.",
-        "content": "<p>Nigeria&#x27;s monetary authority is scheduling the rollout of repo and overnight index swap instruments for early 2027 to bolster liquidity controls. Such structural market developments could enhance interest rate pass-through, but the snippet does not detail the technical infrastructure or interim milestones before 2027.</p><p><strong>What to watch:</strong> Nigeria&#x27;s central bank targets the launch of the repo and overnight index swap markets in the first quarter of 2027.</p>",
-        "slug": "nigeria-central-bank-targets-q1-2027-debut-for-repo-and-bbb348"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/11/28/oil-price-iran-war-strait-hormuz-surplus.html",
-        "source": "CNBC",
-        "published": "2026-11-28 14:34",
-        "title": "Iran War May Disrupt Expectations of Upcoming Oil Surplus",
-        "tag": "COMMODITIES",
-        "sentiment": "BULLISH",
-        "ai_summary": "Crude oil prices declined during November amid expectations that recovering Middle East exports will create a market surplus. However, the ongoing conflict involving Iran could disrupt these projected excess supplies.",
-        "market_impact": "Bullish for crude",
-        "key_facts": [
-            "Crude prices declined in November.",
-            "Investors previously anticipated the first Middle East export surplus since the conflict began."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 148,
-        "analysis": "Recent trading saw an oil selloff driven by forecasts of the first Middle East supply surplus since the conflict started. A disruption to these surplus expectations could support prices, though the text does not detail specific supply volumes or diplomatic developments.",
-        "what_to_watch": "",
-        "content": "<p>Recent trading saw an oil selloff driven by forecasts of the first Middle East supply surplus since the conflict started. A disruption to these surplus expectations could support prices, though the text does not detail specific supply volumes or diplomatic developments.</p>",
-        "slug": "iran-war-may-disrupt-expectations-of-upcoming-oil-surplus-a83f28"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-11-28/travel-demand-holds-despite-higher-prices-video",
-        "source": "Bloomberg",
-        "published": "2026-11-28 14:08",
-        "title": "Consumer Travel Demand Persists Heading into 2027 Despite Higher Costs",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Travelers face elevated airfares and hotel pricing as strong demand aids cruises while shifting preferences pressure theme parks. Industry analysts report that consumers continue to allocate spending toward travel regardless of growing costs and reduced budget options.",
-        "market_impact": "Resilient travel spending",
-        "key_facts": [
-            "Cruise operators are experiencing elevated demand while theme parks face pressure from changing habits.",
-            "Travelers are encountering higher airfares, increased hotel rates, and a reduction in low-cost options."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 466,
-        "analysis": "Resilient consumer demand is supporting cruise lines even as airfares and hotel rates climb into 2027. This spending persistence could benefit certain travel operators, though theme parks face headwinds and the snippet does not quantify revenue impacts across specific companies.",
-        "what_to_watch": "",
-        "content": "<p>Resilient consumer demand is supporting cruise lines even as airfares and hotel rates climb into 2027. This spending persistence could benefit certain travel operators, though theme parks face headwinds and the snippet does not quantify revenue impacts across specific companies.</p>",
-        "slug": "consumer-travel-demand-persists-heading-into-2027-despite-b303e5"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/11/28/ai-data-center-construction-worker-shortage-texas.html",
-        "source": "CNBC",
-        "published": "2026-11-28 14:00",
-        "title": "AI Data Center Expansion Strains Construction Labor in the US",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The rapid construction of artificial intelligence data centers is putting pressure on the United States building workforce. A visit to Abilene, Texas showed the expansion is generating both beneficial and adverse local economic effects.",
-        "market_impact": "Labor supply tightness",
-        "key_facts": [
-            "CNBC investigated data center construction conditions in Abilene, Texas.",
-            "The infrastructure buildout is creating both positive and negative local economic effects."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 146,
-        "analysis": "The proliferation of AI data center projects is causing direct strains on regional construction labor pools across the country. This dynamic could raise building costs for infrastructure developers, though the snippet does not provide detailed wage figures or project timelines.",
-        "what_to_watch": "",
-        "content": "<p>The proliferation of AI data center projects is causing direct strains on regional construction labor pools across the country. This dynamic could raise building costs for infrastructure developers, though the snippet does not provide detailed wage figures or project timelines.</p>",
-        "slug": "ai-data-center-expansion-strains-construction-labor-in-the-4313ae"
     }
 ]

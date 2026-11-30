@@ -1,5 +1,117 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2026/11/30/trump-modi-india-growth-trade-deal.html",
+        "source": "CNBC",
+        "published": "2026-11-30 05:11",
+        "title": "Trump Praises Indian Economy After Previous Criticism",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Donald Trump expressed support for Indian Prime Minister Modi's economic management. This follows his previous characterization of the Indian economy as dead in 2023.",
+        "market_impact": "Policy uncertainty",
+        "key_facts": [
+            "Trump previously labeled the Indian economy as dead on Truth Social.",
+            "Tariffs on Indian goods were previously raised to 50%."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "analysis_not_specific_enough_to_source"
+        ],
+        "source_description_chars": 130,
+        "analysis": "The shift in rhetoric follows a period of significant trade friction between the two nations. The text does not establish if this change in sentiment will lead to a reversal of past tariff policies.",
+        "what_to_watch": "",
+        "content": "<p>The shift in rhetoric follows a period of significant trade friction between the two nations. The text does not establish if this change in sentiment will lead to a reversal of past tariff policies.</p>",
+        "slug": "trump-praises-indian-economy-after-previous-criticism-8df76f"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-11-30/puig-splashes-cash-in-fresh-deal-to-buy-parfums-de-marly-owner",
+        "source": "Bloomberg",
+        "published": "2026-11-30 05:00",
+        "title": "Puig Brands Acquires Parfums de Marly Owner",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Puig Brands has finalized its second major acquisition in three months by purchasing the owner of Parfums de Marly. This move reflects the company's aggressive strategy to expand its presence in the beauty and fragrance sector.",
+        "market_impact": "Sector consolidation",
+        "key_facts": [
+            "This is the company's second major deal within a three-month period.",
+            "Puig aims to increase its dominance in the beauty and fragrance market."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 197,
+        "analysis": "The rapid pace of acquisitions suggests a strong commitment to market share growth within the luxury fragrance industry. The snippet does not disclose the financial terms of the deal or the expected impact on earnings.",
+        "what_to_watch": "",
+        "content": "<p>The rapid pace of acquisitions suggests a strong commitment to market share growth within the luxury fragrance industry. The snippet does not disclose the financial terms of the deal or the expected impact on earnings.</p>",
+        "slug": "puig-brands-acquires-parfums-de-marly-owner-9e39ee"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+        "source": "CNBC",
+        "published": "2026-11-30 02:34",
+        "title": "Third Tanker Strikes Naval Mine in Strait of Hormuz",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "The Iranian Revolutionary Guard reported that a third vessel hit a naval mine in the Strait of Hormuz. Shipping activity in the region continues to track below levels seen before the conflict.",
+        "market_impact": "Supply chain disruption",
+        "key_facts": [
+            "The incident was reported by Iran's Revolutionary Guard.",
+            "Shipping traffic remains below prewar levels."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 141,
+        "analysis": "The report of a third mine strike highlights ongoing security risks in a critical maritime chokepoint. This could impact regional shipping costs, though the snippet does not establish the extent of damage to the vessel or potential disruptions to specific cargo volumes.",
+        "what_to_watch": "",
+        "content": "<p>The report of a third mine strike highlights ongoing security risks in a critical maritime chokepoint. This could impact regional shipping costs, though the snippet does not establish the extent of damage to the vessel or potential disruptions to specific cargo volumes.</p>",
+        "slug": "third-tanker-strikes-naval-mine-in-strait-of-hormuz-6149eb"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-11-30/apollo-tubes-calls-board-meeting-after-pushback-on-tata-deal",
+        "source": "Bloomberg",
+        "published": "2026-11-30 01:23",
+        "title": "APL Apollo Tubes Reviews Tata Deal After Investor Pushback",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "APL Apollo Tubes has scheduled a board meeting to address concerns regarding a proposed control sale to Tata Steel. Minority shareholders have expressed significant opposition to the transaction.",
+        "market_impact": "Corporate governance",
+        "key_facts": [
+            "The meeting was called in response to minority investor pushback.",
+            "The deal involves the sale of control to Tata Steel Ltd."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 193,
+        "analysis": "The board's decision to meet indicates that investor pressure is influencing the company's strategic direction. It remains unclear whether the deal will be modified or abandoned following these discussions.",
+        "what_to_watch": "Board meeting outcomes regarding the Tata Steel deal.",
+        "content": "<p>The board&#x27;s decision to meet indicates that investor pressure is influencing the company&#x27;s strategic direction. It remains unclear whether the deal will be modified or abandoned following these discussions.</p><p><strong>What to watch:</strong> Board meeting outcomes regarding the Tata Steel deal.</p>",
+        "slug": "apl-apollo-tubes-reviews-tata-deal-after-investor-pushback-b41b1e"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30",
+        "source": "Bloomberg",
+        "published": "2026-11-29 23:08",
+        "title": "Oil Prices Head for First Monthly Decline Since June",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "Oil is on track for its first monthly price decrease since June as global supply concerns grow. The trend is attributed to a sustained recovery in export volumes from the Middle East.",
+        "market_impact": "Lower energy costs",
+        "key_facts": [
+            "The market is reacting to the possibility of a global supply glut."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 143,
+        "analysis": "The increase in Middle East exports is identified as a primary factor contributing to the potential supply glut. The text does not specify the exact impact on future price volatility or production quotas.",
+        "what_to_watch": "",
+        "content": "<p>The increase in Middle East exports is identified as a primary factor contributing to the potential supply glut. The text does not specify the exact impact on future price volatility or production quotas.</p>",
+        "slug": "oil-prices-head-for-first-monthly-decline-since-june-f6c055"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
         "source": "Bloomberg",
         "published": "2026-11-29 22:03",
@@ -445,118 +557,5 @@
         "what_to_watch": "",
         "content": "<p>The proliferation of AI data center projects is causing direct strains on regional construction labor pools across the country. This dynamic could raise building costs for infrastructure developers, though the snippet does not provide detailed wage figures or project timelines.</p>",
         "slug": "ai-data-center-expansion-strains-construction-labor-in-the-4313ae"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-11-28/higher-prices-test-holiday-shoppers-video",
-        "source": "Bloomberg",
-        "published": "2026-11-28 13:04",
-        "title": "Inflation Tests Shoppers as Holiday Sales Are Projected to Grow",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Retail spending is projected to increase during this holiday season, though inflation indicates that higher outlays may not translate to more purchased merchandise. Shoppers are relying heavily on value, convenience, and AI-powered tools to locate discounts and monitor prices.",
-        "market_impact": "Volume-growth headwind",
-        "key_facts": [
-            "Inflation means higher holiday spending may not correspond to an increase in actual goods purchased.",
-            "Consumers are using artificial intelligence to track prices, search for products, and locate discounts."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 430,
-        "analysis": "Holiday spending is projected to rise primarily due to inflation, which means total merchandise volume may fail to expand. This could compress retail margins despite higher top-line totals, though the snippet does not provide explicit growth figures or retailer-specific data.",
-        "what_to_watch": "",
-        "content": "<p>Holiday spending is projected to rise primarily due to inflation, which means total merchandise volume may fail to expand. This could compress retail margins despite higher top-line totals, though the snippet does not provide explicit growth figures or retailer-specific data.</p>",
-        "slug": "inflation-tests-shoppers-as-holiday-sales-are-projected-to-89df90"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-11-28 12:30",
-        "title": "Evercore Names Hardware Stocks with Defensive AI Exposure",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "An Evercore analyst conducted a stress test on hardware-related equities to identify defensive plays tied to artificial intelligence. Amphenol, CDW, Sensata Technologies, and TE Connectivity emerged as standout performers under the evaluation.",
-        "market_impact": "Hardware stocks gain",
-        "key_facts": [
-            "Evercore performed a stress test across the hardware-related equities in its coverage.",
-            "Amphenol, CDW, Sensata Technologies, and TE Connectivity stood out in the evaluation."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 150,
-        "analysis": "Evercore's stress test highlighted four specific hardware companies as defensive options that retain exposure to artificial intelligence. This assessment may attract interest toward those specific suppliers, though the text does not outline the criteria of the stress test or future earnings projections.",
-        "what_to_watch": "",
-        "content": "<p>Evercore&#x27;s stress test highlighted four specific hardware companies as defensive options that retain exposure to artificial intelligence. This assessment may attract interest toward those specific suppliers, though the text does not outline the criteria of the stress test or future earnings projections.</p>",
-        "tickers": [
-            "APH",
-            "CDW",
-            "ST",
-            "TEL"
-        ],
-        "slug": "evercore-names-hardware-stocks-with-defensive-ai-exposure-82a337"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/11/28/saudi-arabia-vision-2030-spending.html",
-        "source": "CNBC",
-        "published": "2026-11-28 06:00",
-        "title": "Saudi Arabia Reprioritizes Vision 2030 Outlays Toward Cost Discipline",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Saudi Arabia is adjusting its development strategy in response to economic and security headwinds. Economy Minister Faisal Alibrahim stated that policy is shifting toward spending and delivery at the right cost rather than at any cost.",
-        "market_impact": "Fiscal discipline signal",
-        "key_facts": [
-            "The adjustment comes amid both economic and security pressure",
-            "Economic Minister Faisal Alibrahim framed the policy as spending and delivery at the right cost"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 154,
-        "analysis": "The critical takeaway is the formal move by Saudi leadership away from unconstrained project spending. This shift may impact companies contracting on Vision 2030 initiatives, though the text does not outline which specific projects will see cuts.",
-        "what_to_watch": "",
-        "content": "<p>The critical takeaway is the formal move by Saudi leadership away from unconstrained project spending. This shift may impact companies contracting on Vision 2030 initiatives, though the text does not outline which specific projects will see cuts.</p>",
-        "slug": "saudi-arabia-reprioritizes-vision-2030-outlays-toward-cost-89a758"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-11-27/masters-in-business-with-holly-macdonald-video",
-        "source": "Bloomberg",
-        "published": "2026-11-27 22:14",
-        "title": "Bessemer Trust CEO discusses wealth management and market views",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Holly MacDonald of Bessemer Trust discusses the firm's evolution and investment philosophy. Topics include emerging markets, the strength of the US dollar, and managing generational wealth.",
-        "market_impact": "None",
-        "key_facts": [
-            "Bessemer Trust manages $300 billion",
-            "MacDonald has experience working in Brazil"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 428,
-        "analysis": "The discussion covers long-term investment strategies and family office management. It does not provide specific market forecasts or data.",
-        "what_to_watch": "",
-        "content": "<p>The discussion covers long-term investment strategies and family office management. It does not provide specific market forecasts or data.</p>",
-        "slug": "bessemer-trust-ceo-discusses-wealth-management-and-market-f4567f"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
-        "source": "CNBC",
-        "published": "2026-11-27 22:00",
-        "title": "Retailers anticipate strong holiday spending despite economic pressures",
-        "tag": "ECONOMY",
-        "sentiment": "BULLISH",
-        "ai_summary": "Retailers remain optimistic about consumer activity during the holiday season. Shoppers are increasingly prioritizing value as they navigate current macroeconomic challenges.",
-        "market_impact": "Retail sector support",
-        "key_facts": [
-            "Consumers are actively seeking value options",
-            "Expectations extend through Black Friday and beyond"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 128,
-        "analysis": "The expectation for robust spending despite headwinds is the primary factor for retailers. This suggests potential resilience in holiday sales, though the snippet does not provide specific revenue forecasts.",
-        "what_to_watch": "",
-        "content": "<p>The expectation for robust spending despite headwinds is the primary factor for retailers. This suggests potential resilience in holiday sales, though the snippet does not provide specific revenue forecasts.</p>",
-        "slug": "retailers-anticipate-strong-holiday-spending-despite-ffc7af"
     }
 ]

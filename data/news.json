@@ -1,5 +1,196 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+        "source": "CNBC",
+        "published": "2026-12-01 13:24",
+        "title": "Anthropic Identifies Potential Cryptography Vulnerabilities",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Research from Anthropic indicates that certain post-quantum cryptography standards may be susceptible to theoretical quantum-computing shortcuts. There is currently no immediate threat posed by these findings.",
+        "market_impact": "Limited",
+        "key_facts": [
+            "Two U.S. standards are affected",
+            "The vulnerability is based on a quantum-computing shortcut"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 143,
+        "analysis": "The research identifies a theoretical vulnerability in the mathematical foundations of specific security standards. The snippet does not establish the timeline for potential real-world exploitation or specific impacts on corporate security infrastructure.",
+        "what_to_watch": "",
+        "content": "<p>The research identifies a theoretical vulnerability in the mathematical foundations of specific security standards. The snippet does not establish the timeline for potential real-world exploitation or specific impacts on corporate security infrastructure.</p>",
+        "slug": "anthropic-identifies-potential-cryptography-vulnerabilities-f55ed9"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
+        "source": "CNBC",
+        "published": "2026-12-01 13:19",
+        "title": "Nasdaq Momentum Faces Potential Treasury Yield Headwinds",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "Further gains in the Nasdaq index could lead to an increase in Treasury yields. Such a shift might prompt the Federal Reserve to adopt a more aggressive policy stance.",
+        "market_impact": "Market volatility",
+        "key_facts": [
+            "The Fed may act more aggressively",
+            "Treasury yields are sensitive to Nasdaq performance"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 112,
+        "analysis": "The relationship between market performance and Treasury yields is highlighted as a primary concern for future momentum. The snippet does not specify the exact threshold of market growth that would trigger a central bank response.",
+        "what_to_watch": "",
+        "content": "<p>The relationship between market performance and Treasury yields is highlighted as a primary concern for future momentum. The snippet does not specify the exact threshold of market growth that would trigger a central bank response.</p>",
+        "slug": "nasdaq-momentum-faces-potential-treasury-yield-headwinds-b5631a"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/why-the-housing-slump-hasnt-broken-the-u-s-economy-the-stock-market-has-replaced-the-american-dream-9bbf8d7d?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-01 13:16",
+        "title": "Stock Market Resilience Amid Housing Market Downturn",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "The U.S. economy has shown resilience despite a slump in the housing sector. This trend challenges historical expectations that a housing decline would inevitably lead to a broader economic downturn.",
+        "market_impact": "Mixed",
+        "key_facts": [
+            "Historical trends since the 1960s suggested housing was a reliable economic indicator",
+            "The housing market is currently experiencing a slump"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 139,
+        "analysis": "The stock market appears to be serving as a substitute for the traditional economic influence of the housing sector. The snippet does not explain the underlying mechanisms that have allowed the economy to decouple from housing performance.",
+        "what_to_watch": "",
+        "content": "<p>The stock market appears to be serving as a substitute for the traditional economic influence of the housing sector. The snippet does not explain the underlying mechanisms that have allowed the economy to decouple from housing performance.</p>",
+        "slug": "stock-market-resilience-amid-housing-market-downturn-a910cf"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-s-fortune-soars-to-68-3-billion-on-giant-refinery-ipo",
+        "source": "Bloomberg",
+        "published": "2026-12-01 13:13",
+        "title": "Aliko Dangote's Wealth Increases Following Refinery IPO",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Aliko Dangote's net worth rose by $29.4 billion following the market debut of his refinery. His total fortune is now estimated at $68.3 billion.",
+        "market_impact": "Positive sentiment",
+        "key_facts": [
+            "The refinery is described as giant",
+            "The wealth increase occurred on the trading debut"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 109,
+        "analysis": "The surge in wealth is directly attributed to the performance of the refinery shares during their initial trading period. The snippet does not detail the long-term operational outlook for the refinery.",
+        "what_to_watch": "",
+        "content": "<p>The surge in wealth is directly attributed to the performance of the refinery shares during their initial trading period. The snippet does not detail the long-term operational outlook for the refinery.</p>",
+        "slug": "aliko-dangote-s-wealth-increases-following-refinery-ipo-189131"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-01 12:45",
+        "title": "Investors Monitor Nvidia's Upcoming 10-Q Filing Deadline",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Nvidia faces a December 4 deadline to submit its 10-Q financial filing. Failure to meet this requirement could increase uncertainty for market participants.",
+        "market_impact": "Potential volatility",
+        "key_facts": [
+            "Experts suggest a delay could fuel uncertainty"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 100,
+        "analysis": "The filing deadline is a specific regulatory milestone that investors are tracking for clarity. The snippet does not provide information regarding the company's current filing status or potential reasons for a delay.",
+        "what_to_watch": "Nvidia 10-Q filing submission by December 4",
+        "content": "<p>The filing deadline is a specific regulatory milestone that investors are tracking for clarity. The snippet does not provide information regarding the company&#x27;s current filing status or potential reasons for a delay.</p><p><strong>What to watch:</strong> Nvidia 10-Q filing submission by December 4</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "investors-monitor-nvidia-s-upcoming-10-q-filing-deadline-14590f"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/the-s-p-500-has-fallen-in-two-decembers-in-a-row-a-third-would-make-history-b3efe238?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-01 12:15",
+        "title": "S&P 500 Faces Historic December Performance Pressure",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "The S&P 500 has declined during the month of December for two consecutive years. A third consecutive drop would mark a historical event for the index.",
+        "market_impact": "Sentiment shift",
+        "key_facts": [
+            "November performance was described as rough",
+            "Investors are hoping for a positive end to the year"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 101,
+        "analysis": "The index is coming off a difficult November, heightening investor focus on year-end performance. The snippet does not provide data on the specific economic factors driving these historical December declines.",
+        "what_to_watch": "",
+        "content": "<p>The index is coming off a difficult November, heightening investor focus on year-end performance. The snippet does not provide data on the specific economic factors driving these historical December declines.</p>",
+        "slug": "s-p-500-faces-historic-december-performance-pressure-afd489"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
+        "source": "CNBC",
+        "published": "2026-12-01 10:00",
+        "title": "Nvidia Unveils Nemotron 4 Open Model",
+        "tag": "TECH",
+        "sentiment": "BULLISH",
+        "ai_summary": "Nvidia has introduced its Nemotron 4 model to the public. The release highlights the company's commitment to supporting open-weight artificial intelligence models.",
+        "market_impact": "Neutral",
+        "key_facts": [
+            "The model is categorized as an open-weight model"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 96,
+        "analysis": "The company is positioning itself as a primary corporate supporter of open-weight AI technology. The snippet does not provide specific financial targets or performance metrics related to this model.",
+        "what_to_watch": "",
+        "content": "<p>The company is positioning itself as a primary corporate supporter of open-weight AI technology. The snippet does not provide specific financial targets or performance metrics related to this model.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "nvidia-unveils-nemotron-4-open-model-57c73d"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
+        "source": "Bloomberg",
+        "published": "2026-11-30 22:06",
+        "title": "Nvidia Shares Rally on Reports of Potential US Stake",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Nvidia stock rose following reports that President Donald Trump discussed the possibility of the U.S. government taking a stake in the company. This news contributed to a broader technology-led rebound in stock futures.",
+        "market_impact": "Market rally",
+        "key_facts": [
+            "US stock futures extended a rebound",
+            "The report involves a potential US government stake"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 184,
+        "analysis": "The report of a potential government stake has acted as a catalyst for investor optimism regarding the chipmaker. The snippet does not confirm the official status or feasibility of such a government investment.",
+        "what_to_watch": "",
+        "content": "<p>The report of a potential government stake has acted as a catalyst for investor optimism regarding the chipmaker. The snippet does not confirm the official status or feasibility of such a government investment.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "nvidia-shares-rally-on-reports-of-potential-us-stake-27d3f7"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
         "source": "CNBC",
         "published": "2026-11-30 20:27",
@@ -385,188 +576,5 @@
         "what_to_watch": "",
         "content": "<p>The critical figure is the $217 million holiday haul, representing one of modern cinema history&#x27;s lowest totals. This weak turnout could constrain cinema operators&#x27; quarterly box office revenue, but the text does not detail performance across individual theater chains.</p>",
         "slug": "thanksgiving-box-office-generates-217-million-led-by-hunger-05dc20"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/a-stock-market-bottom-could-be-forming-but-the-fed-remains-a-wild-card-d777b6b8?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-11-29 14:00",
-        "title": "Stock Rebounds Face Risks of New Lows During Federal Reserve Rate Hikes",
-        "tag": "FED",
-        "sentiment": "BEARISH",
-        "ai_summary": "Equity market recoveries historically yield lower troughs whenever they occur alongside central bank monetary tightening. Investors remain focused on Federal Reserve rate increases as a potential obstacle to a durable market bottom.",
-        "market_impact": "Equity volatility risk",
-        "key_facts": [
-            "Equity rebounds tend to form lower lows when rate hikes are ongoing"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 108,
-        "analysis": "The key dynamic highlights that stock rebounds typically fail to hold if the Federal Reserve is actively lifting interest rates. This historical pattern suggests equity rallies may remain fragile, though the text does not verify whether current market conditions will produce a bottom.",
-        "what_to_watch": "",
-        "content": "<p>The key dynamic highlights that stock rebounds typically fail to hold if the Federal Reserve is actively lifting interest rates. This historical pattern suggests equity rallies may remain fragile, though the text does not verify whether current market conditions will produce a bottom.</p>",
-        "slug": "stock-rebounds-face-risks-of-new-lows-during-federal-231eb5"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/11/29/netflix-gaming-strategy.html",
-        "source": "CNBC",
-        "published": "2026-11-29 13:00",
-        "title": "Netflix Refines Gaming Push Across Four Focus Areas to Lift Engagement",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Netflix has concentrated its video game initiatives into four target segments. The streaming platform aims to improve subscriber retention, user engagement, and measurable returns through this refined approach.",
-        "market_impact": "Uncertain user retention",
-        "key_facts": [
-            "The streaming service is seeking stronger member retention and engagement",
-            "Netflix wants to achieve a clearer financial payoff from its gaming offerings"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 126,
-        "analysis": "Netflix's operational shift involves narrowing its gaming investments into four specific categories. The streamlined focus could support long-term user retention metrics, though the report does not indicate whether gaming contributes materially to revenue.",
-        "what_to_watch": "",
-        "content": "<p>Netflix&#x27;s operational shift involves narrowing its gaming investments into four specific categories. The streamlined focus could support long-term user retention metrics, though the report does not indicate whether gaming contributes materially to revenue.</p>",
-        "tickers": [
-            "NFLX"
-        ],
-        "slug": "netflix-refines-gaming-push-across-four-focus-areas-to-lift-69ed4b"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/salesforce-earnings-will-give-a-status-check-on-how-software-stocks-are-coping-with-ai-turmoil-fcd62871?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-11-29 12:26",
-        "title": "Salesforce and Adobe Earnings Viewed as Barometer for Software Shares",
-        "tag": "EARNINGS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Upcoming quarterly results from Salesforce will provide insight into how enterprise software companies are navigating broader artificial intelligence disruptions. An analyst noted that solid performances from Salesforce and Adobe could demonstrate that tech industry strength extends beyond AI.",
-        "market_impact": "Software sentiment driver",
-        "key_facts": [
-            "Analysts view Salesforce and Adobe results as key indicators for software stocks",
-            "The sector is currently grappling with artificial intelligence-related market turmoil"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 145,
-        "analysis": "The upcoming earnings reports are highlighted as a test for how non-hardware software companies perform during shifts in AI spending. Positive results may boost confidence across legacy software equities, though actual quarterly figures remain unknown.",
-        "what_to_watch": "",
-        "content": "<p>The upcoming earnings reports are highlighted as a test for how non-hardware software companies perform during shifts in AI spending. Positive results may boost confidence across legacy software equities, though actual quarterly figures remain unknown.</p>",
-        "tickers": [
-            "CRM",
-            "ADBE"
-        ],
-        "slug": "salesforce-and-adobe-earnings-viewed-as-barometer-for-165274"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-11-29/louis-vuitton-said-to-plan-china-chief-change-after-sales-plunge",
-        "source": "Bloomberg",
-        "published": "2026-11-29 12:12",
-        "title": "Louis Vuitton Prepares Leadership Change in China After Sales Drop",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Louis Vuitton is getting ready to replace its regional head for China after less than two years in the role. The planned executive departure occurs as the luxury brand confronts a sharp downturn in sales across that market.",
-        "market_impact": "Luxury revenue concern",
-        "key_facts": [
-            "The regional head has held the China role for under two years",
-            "The management change coincides with a steep sales decline in the region"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 261,
-        "analysis": "The most significant fact is the steep decline in Chinese sales triggering a leadership change at the luxury house. This points to ongoing operational difficulties in a key region, though the text does not specify the scale of the sales drop or name a successor.",
-        "what_to_watch": "",
-        "content": "<p>The most significant fact is the steep decline in Chinese sales triggering a leadership change at the luxury house. This points to ongoing operational difficulties in a key region, though the text does not specify the scale of the sales drop or name a successor.</p>",
-        "slug": "louis-vuitton-prepares-leadership-change-in-china-after-76c07e"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-11-29/iea-head-says-rosebank-isn-t-a-gamechanger-for-uk-energy",
-        "source": "Bloomberg",
-        "published": "2026-11-29 12:09",
-        "title": "IEA Head Says Developing Rosebank Oil Field Will Not Transform UK Energy",
-        "tag": "COMMODITIES",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The leader of the International Energy Agency addressed the debate surrounding the UK's controversial Rosebank offshore oil development. He concluded that extracting reserves from the field would not serve as a gamechanger for domestic energy supplies.",
-        "market_impact": "Rosebank debate headwind",
-        "key_facts": [
-            "The Rosebank oil field is located in the United Kingdom and remains controversial",
-            "The agency head explicitly stated the reserves will not be a gamechanger for domestic needs"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 215,
-        "analysis": "The central point is the assessment by the International Energy Agency chief downplaying Rosebank's ability to fundamentally alter the UK's energy picture. This could influence political and regulatory discussions around the field's approval, but the snippet does not indicate whether development plans have been altered.",
-        "what_to_watch": "",
-        "content": "<p>The central point is the assessment by the International Energy Agency chief downplaying Rosebank&#x27;s ability to fundamentally alter the UK&#x27;s energy picture. This could influence political and regulatory discussions around the field&#x27;s approval, but the snippet does not indicate whether development plans have been altered.</p>",
-        "slug": "iea-head-says-developing-rosebank-oil-field-will-not-03ff88"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-11-29/opec-to-keep-output-quotas-flat-in-first-quarter-delegates-say",
-        "source": "Bloomberg",
-        "published": "2026-11-29 09:43",
-        "title": "OPEC+ Reaches Preliminary Deal to Hold First-Quarter Oil Quotas Flat",
-        "tag": "COMMODITIES",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "OPEC+ delegates report an agreement in principle to keep crude output targets unchanged through the first quarter. Concurrently, member nations are negotiating a long-term review that is causing friction within the alliance.",
-        "market_impact": "Stable oil supply",
-        "key_facts": [
-            "The agreement in principle to keep output quotas flat covers the first quarter",
-            "The alliance is currently managing a long-term review that is testing its unity"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 208,
-        "analysis": "The key detail is the group's preliminary accord to maintain existing crude quotas during the first quarter. While holding supplies steady provides near-term clarity, ongoing friction over the long-term review suggests unresolved disputes over future production baselines.",
-        "what_to_watch": "",
-        "content": "<p>The key detail is the group&#x27;s preliminary accord to maintain existing crude quotas during the first quarter. While holding supplies steady provides near-term clarity, ongoing friction over the long-term review suggests unresolved disputes over future production baselines.</p>",
-        "slug": "opec-reaches-preliminary-deal-to-hold-first-quarter-oil-6dd447"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/11/29/k-beauty-south-korea-us-investors.html",
-        "source": "CNBC",
-        "published": "2026-11-29 06:00",
-        "title": "US Investors Weigh Longevity of Booming Global K-Beauty Trend",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Products featuring ingredients such as snail mucin and salmon DNA have turned K-beauty into an international sensation. United States investors are now evaluating whether the market's rapid viral momentum offers sustainable returns.",
-        "market_impact": "Uncertain consumer demand",
-        "key_facts": [
-            "Key product ingredients include snail mucin and salmon DNA"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 149,
-        "analysis": "The central consideration is whether the viral popularity of specialized beauty products can sustain long-term growth. This trend could influence capital allocation to beauty brands, though the text leaves unresolved whether investor interest will translate into durable profits.",
-        "what_to_watch": "",
-        "content": "<p>The central consideration is whether the viral popularity of specialized beauty products can sustain long-term growth. This trend could influence capital allocation to beauty brands, though the text leaves unresolved whether investor interest will translate into durable profits.</p>",
-        "slug": "us-investors-weigh-longevity-of-booming-global-k-beauty-1600e7"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/11/29/ai-hospital-staff-scheduling-paperwork.html",
-        "source": "CNBC",
-        "published": "2026-11-29 06:00",
-        "title": "Hospitals and Health-Tech Firms Deploy AI for Staff Scheduling",
-        "tag": "TECH",
-        "sentiment": "BULLISH",
-        "ai_summary": "Healthcare providers and technology firms are implementing artificial intelligence to automate worker rotas. The tool is being utilized to lower the administrative burden clinicians face from routine paperwork.",
-        "market_impact": "Operational efficiency gains",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 121,
-        "analysis": "The text highlights that artificial intelligence is being applied to operational workflows like clinician scheduling and paperwork reduction. This suggests health-tech vendors targeting hospital administration could find increased adoption, though specific cost savings or commercial deals are not disclosed.",
-        "what_to_watch": "",
-        "content": "<p>The text highlights that artificial intelligence is being applied to operational workflows like clinician scheduling and paperwork reduction. This suggests health-tech vendors targeting hospital administration could find increased adoption, though specific cost savings or commercial deals are not disclosed.</p>",
-        "slug": "hospitals-and-health-tech-firms-deploy-ai-for-staff-456687"
     }
 ]

@@ -1,5 +1,196 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+        "source": "CNBC",
+        "published": "2026-12-02 13:23",
+        "title": "Private Sector Employment Grew by 76,000 in November",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Private payrolls increased by 76,000 during the month of November. This figure aligns closely with prior market expectations.",
+        "market_impact": "Economic indicator",
+        "key_facts": [
+            "The ADP report acts as a precursor to the official BLS data."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 124,
+        "analysis": "The ADP report provides a preliminary look at labor market health ahead of official government data. It does not establish the final nonfarm payrolls count to be released on Friday.",
+        "what_to_watch": "Bureau of Labor Statistics nonfarm payrolls release on Friday.",
+        "content": "<p>The ADP report provides a preliminary look at labor market health ahead of official government data. It does not establish the final nonfarm payrolls count to be released on Friday.</p><p><strong>What to watch:</strong> Bureau of Labor Statistics nonfarm payrolls release on Friday.</p>",
+        "slug": "private-sector-employment-grew-by-76-000-in-november-12fad4"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+        "source": "CNBC",
+        "published": "2026-12-02 13:21",
+        "title": "Lawmakers Question Nvidia CEO on Potential Export Control Violations",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "Representative Ro Khanna has raised concerns regarding whether Nvidia violated export control laws. The inquiry follows claims that company chips were smuggled into China.",
+        "market_impact": "Regulatory scrutiny",
+        "key_facts": [
+            "Rep. Ro Khanna requested information on whether the administration overlooked potential violations.",
+            "Claims suggest CEO Jensen Huang admitted to the smuggling of chips."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 148,
+        "analysis": "The central issue is the potential breach of export regulations concerning shipments to China. This could lead to increased oversight for Nvidia, though the snippet does not confirm any illegal actions occurred.",
+        "what_to_watch": "",
+        "content": "<p>The central issue is the potential breach of export regulations concerning shipments to China. This could lead to increased oversight for Nvidia, though the snippet does not confirm any illegal actions occurred.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "lawmakers-question-nvidia-ceo-on-potential-export-control-7ebe8a"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-02/warren-buffett-dodged-enron-investment-european-adviser-says",
+        "source": "Bloomberg",
+        "published": "2026-12-02 13:17",
+        "title": "Warren Buffett Declined Enron Investment, Adviser Recalls",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Warren Buffett reportedly chose not to invest in Enron before the energy company collapsed. This account was provided by an Italian investor who acted as his European adviser.",
+        "market_impact": "Historical context",
+        "key_facts": [
+            "The adviser served as Buffett's informal eyes and ears in Europe."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 207,
+        "analysis": "The anecdote illustrates Buffett's past investment decision-making process regarding a high-profile corporate failure. It provides no information on current market conditions or holdings.",
+        "what_to_watch": "",
+        "content": "<p>The anecdote illustrates Buffett&#x27;s past investment decision-making process regarding a high-profile corporate failure. It provides no information on current market conditions or holdings.</p>",
+        "slug": "warren-buffett-declined-enron-investment-adviser-recalls-919a3c"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-02/jpmorgan-s-hanson-joins-mizuho-to-lead-us-economic-research",
+        "source": "Bloomberg",
+        "published": "2026-12-02 13:15",
+        "title": "Mizuho Hires JPMorgan Economist Michael Hanson",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Mizuho Financial Group has appointed Michael Hanson as its new chief US economist. Hanson previously held a position at JPMorgan Chase.",
+        "market_impact": "Personnel change",
+        "key_facts": [
+            "Hanson will be based in New York.",
+            "Mizuho Financial Group is the hiring entity."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 113,
+        "analysis": "The move represents a leadership change in the economic research department at Mizuho. The snippet does not indicate how this change will affect the firm's economic outlook.",
+        "what_to_watch": "",
+        "content": "<p>The move represents a leadership change in the economic research department at Mizuho. The snippet does not indicate how this change will affect the firm&#x27;s economic outlook.</p>",
+        "tickers": [
+            "JPM"
+        ],
+        "slug": "mizuho-hires-jpmorgan-economist-michael-hanson-908b8d"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/to-win-the-pizza-wars-dominos-might-need-more-chicken-analyst-says-e671adc8?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-02 12:58",
+        "title": "Analyst Suggests Domino’s May Need More Chicken to Compete",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Domino's is attempting to attract solo diners by expanding its menu beyond traditional pizza. An analyst suggests that increasing chicken offerings could be necessary to succeed in this segment.",
+        "market_impact": "Strategic shift",
+        "key_facts": [
+            "The strategy targets solo diners.",
+            "The company is moving beyond its traditional pizza offerings."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "analysis_not_specific_enough_to_source"
+        ],
+        "source_description_chars": 99,
+        "analysis": "The company is actively diversifying its menu to capture a broader customer base. The snippet does not establish whether management intends to follow the analyst's specific suggestion.",
+        "what_to_watch": "",
+        "content": "<p>The company is actively diversifying its menu to capture a broader customer base. The snippet does not establish whether management intends to follow the analyst&#x27;s specific suggestion.</p>",
+        "tickers": [
+            "DPZ"
+        ],
+        "slug": "analyst-suggests-dominos-may-need-more-chicken-to-compete-1d15d1"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-02 12:54",
+        "title": "Market Uncertainty Follows Death of Warren Buffett",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Investors are reflecting on the legacy of Warren Buffett following his death. The market currently faces uncertainty regarding the role of artificial intelligence in future growth.",
+        "market_impact": "Market sentiment",
+        "key_facts": [
+            "Major investors have paid tribute to Buffett.",
+            "Markets are currently navigating themes of gambling versus artificial intelligence."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 171,
+        "analysis": "The passing of a major investment figure coincides with broader market debates about AI and speculative trading. The text does not establish a direct causal link between these events and market performance.",
+        "what_to_watch": "",
+        "content": "<p>The passing of a major investment figure coincides with broader market debates about AI and speculative trading. The text does not establish a direct causal link between these events and market performance.</p>",
+        "slug": "market-uncertainty-follows-death-of-warren-buffett-05b31c"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-02 11:31",
+        "title": "HSBC Strategists Defend AI Sector Amid Valuation Concerns",
+        "tag": "TECH",
+        "sentiment": "BULLISH",
+        "ai_summary": "HSBC strategists argue that the AI trade remains viable despite recent market skepticism. They point to rising cloud revenue forecasts and elevated GPU prices as evidence of ongoing demand.",
+        "market_impact": "Sector outlook",
+        "key_facts": [
+            "Valuations have reached 2022 lows.",
+            "GPU prices are reported to be 50% higher."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 98,
+        "analysis": "The core argument rests on the strength of cloud revenue projections and hardware pricing. It does not establish that current market valuations will necessarily rise in the near term.",
+        "what_to_watch": "",
+        "content": "<p>The core argument rests on the strength of cloud revenue projections and hardware pricing. It does not establish that current market valuations will necessarily rise in the near term.</p>",
+        "slug": "hsbc-strategists-defend-ai-sector-amid-valuation-concerns-69a6f4"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-02/nigeria-plans-eurobond-sale-by-january-finance-minister-says",
+        "source": "Bloomberg",
+        "published": "2026-12-02 08:49",
+        "title": "Nigeria Plans Eurobond Issuance by January",
+        "tag": "ECONOMY",
+        "sentiment": "BULLISH",
+        "ai_summary": "Nigeria intends to issue eurobonds within the next two months. Finance Minister Taiwo Oyedele stated the move aims to leverage growing investor confidence in the country.",
+        "market_impact": "Capital markets",
+        "key_facts": [
+            "The issuance is expected within two months.",
+            "The initiative is led by Finance Minister Taiwo Oyedele."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "analysis_not_specific_enough_to_source"
+        ],
+        "source_description_chars": 174,
+        "analysis": "The planned bond sale reflects the government's attempt to capitalize on perceived improvements in investor sentiment. The snippet does not specify the total value of the planned issuance.",
+        "what_to_watch": "",
+        "content": "<p>The planned bond sale reflects the government&#x27;s attempt to capitalize on perceived improvements in investor sentiment. The snippet does not specify the total value of the planned issuance.</p>",
+        "slug": "nigeria-plans-eurobond-issuance-by-january-85a9df"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
         "source": "CNBC",
         "published": "2026-12-01 13:24",
@@ -397,184 +588,5 @@
         "what_to_watch": "",
         "content": "<p>The rapid pace of acquisitions suggests a strong commitment to market share growth within the luxury fragrance industry. The snippet does not disclose the financial terms of the deal or the expected impact on earnings.</p>",
         "slug": "puig-brands-acquires-parfums-de-marly-owner-9e39ee"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
-        "source": "CNBC",
-        "published": "2026-11-30 02:34",
-        "title": "Third Tanker Strikes Naval Mine in Strait of Hormuz",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "The Iranian Revolutionary Guard reported that a third vessel hit a naval mine in the Strait of Hormuz. Shipping activity in the region continues to track below levels seen before the conflict.",
-        "market_impact": "Supply chain disruption",
-        "key_facts": [
-            "The incident was reported by Iran's Revolutionary Guard.",
-            "Shipping traffic remains below prewar levels."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 141,
-        "analysis": "The report of a third mine strike highlights ongoing security risks in a critical maritime chokepoint. This could impact regional shipping costs, though the snippet does not establish the extent of damage to the vessel or potential disruptions to specific cargo volumes.",
-        "what_to_watch": "",
-        "content": "<p>The report of a third mine strike highlights ongoing security risks in a critical maritime chokepoint. This could impact regional shipping costs, though the snippet does not establish the extent of damage to the vessel or potential disruptions to specific cargo volumes.</p>",
-        "slug": "third-tanker-strikes-naval-mine-in-strait-of-hormuz-6149eb"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-11-30/apollo-tubes-calls-board-meeting-after-pushback-on-tata-deal",
-        "source": "Bloomberg",
-        "published": "2026-11-30 01:23",
-        "title": "APL Apollo Tubes Reviews Tata Deal After Investor Pushback",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "APL Apollo Tubes has scheduled a board meeting to address concerns regarding a proposed control sale to Tata Steel. Minority shareholders have expressed significant opposition to the transaction.",
-        "market_impact": "Corporate governance",
-        "key_facts": [
-            "The meeting was called in response to minority investor pushback.",
-            "The deal involves the sale of control to Tata Steel Ltd."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 193,
-        "analysis": "The board's decision to meet indicates that investor pressure is influencing the company's strategic direction. It remains unclear whether the deal will be modified or abandoned following these discussions.",
-        "what_to_watch": "Board meeting outcomes regarding the Tata Steel deal.",
-        "content": "<p>The board&#x27;s decision to meet indicates that investor pressure is influencing the company&#x27;s strategic direction. It remains unclear whether the deal will be modified or abandoned following these discussions.</p><p><strong>What to watch:</strong> Board meeting outcomes regarding the Tata Steel deal.</p>",
-        "slug": "apl-apollo-tubes-reviews-tata-deal-after-investor-pushback-b41b1e"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30",
-        "source": "Bloomberg",
-        "published": "2026-11-29 23:08",
-        "title": "Oil Prices Head for First Monthly Decline Since June",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "Oil is on track for its first monthly price decrease since June as global supply concerns grow. The trend is attributed to a sustained recovery in export volumes from the Middle East.",
-        "market_impact": "Lower energy costs",
-        "key_facts": [
-            "The market is reacting to the possibility of a global supply glut."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 143,
-        "analysis": "The increase in Middle East exports is identified as a primary factor contributing to the potential supply glut. The text does not specify the exact impact on future price volatility or production quotas.",
-        "what_to_watch": "",
-        "content": "<p>The increase in Middle East exports is identified as a primary factor contributing to the potential supply glut. The text does not specify the exact impact on future price volatility or production quotas.</p>",
-        "slug": "oil-prices-head-for-first-monthly-decline-since-june-f6c055"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
-        "source": "Bloomberg",
-        "published": "2026-11-29 22:03",
-        "title": "Asian Equities Positioned to Rise Following Wall Street AI Rally",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Asian shares were primed for advances following Friday's gains in U.S. equities. A revitalized rally in artificial intelligence assets gained momentum, which simultaneously reduced investor interest in U.S. Treasuries.",
-        "market_impact": "Higher equity open",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 172,
-        "analysis": "The primary catalyst is the accelerating rebound in artificial intelligence stocks that lifted Friday trading on Wall Street. This momentum may bolster regional tech shares in Asia, though the summary does not identify which individual regional indexes will lead the gains.",
-        "what_to_watch": "",
-        "content": "<p>The primary catalyst is the accelerating rebound in artificial intelligence stocks that lifted Friday trading on Wall Street. This momentum may bolster regional tech shares in Asia, though the summary does not identify which individual regional indexes will lead the gains.</p>",
-        "slug": "asian-equities-positioned-to-rise-following-wall-street-ai-5c4ce0"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-11-29/microchip-technology-to-spin-off-list-data-center-focused-unit",
-        "source": "Bloomberg",
-        "published": "2026-11-29 22:01",
-        "title": "Microchip Technology to Separate and List Data Center Unit Publicly",
-        "tag": "TECH",
-        "sentiment": "BULLISH",
-        "ai_summary": "Microchip Technology announced a plan to carve out its data center operations into an independent business. The separated corporate entity will be listed on public markets.",
-        "market_impact": "Corporate restructuring clarity",
-        "key_facts": [
-            "The spin-off announcement was made by the company on Sunday",
-            "The carved-out entity will operate as a publicly traded company"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 132,
-        "analysis": "The definitive development is Microchip Technology's decision to spin off its data center-focused operations into an independent public entity. The move could provide targeted market valuation for the standalone unit, but the snippet does not provide financial terms or a transaction timeline.",
-        "what_to_watch": "",
-        "content": "<p>The definitive development is Microchip Technology&#x27;s decision to spin off its data center-focused operations into an independent public entity. The move could provide targeted market valuation for the standalone unit, but the snippet does not provide financial terms or a transaction timeline.</p>",
-        "tickers": [
-            "MCHP"
-        ],
-        "slug": "microchip-technology-to-separate-and-list-data-center-unit-736f71"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-11-29/blackrock-japan-upbeat-on-jgbs-as-global-buyers-eye-lofty-yields",
-        "source": "Bloomberg",
-        "published": "2026-11-29 21:00",
-        "title": "BlackRock Japan Predicts Higher JGB Yields Will Attract Global Investors",
-        "tag": "ECONOMY",
-        "sentiment": "BULLISH",
-        "ai_summary": "BlackRock's Japan division anticipates elevated Japanese government bond yields will lure more international buyers. The asset manager views rising yields as a draw toward one of the world's deepest sovereign debt markets.",
-        "market_impact": "Sovereign bond demand",
-        "key_facts": [
-            "Japanese government bonds represent one of the world's largest sovereign debt markets",
-            "Rising yields are expected to attract greater interest from global buyers"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 166,
-        "analysis": "The most significant takeaway is BlackRock's projection that elevated yields will stimulate international inflows into Japanese government bonds. Increased foreign participation could alter liquidity dynamics in Japan's sovereign debt market, though the snippet does not disclose specific target yield levels.",
-        "what_to_watch": "",
-        "content": "<p>The most significant takeaway is BlackRock&#x27;s projection that elevated yields will stimulate international inflows into Japanese government bonds. Increased foreign participation could alter liquidity dynamics in Japan&#x27;s sovereign debt market, though the snippet does not disclose specific target yield levels.</p>",
-        "tickers": [
-            "BLK"
-        ],
-        "slug": "blackrock-japan-predicts-higher-jgb-yields-will-attract-723207"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-        "source": "CNBC",
-        "published": "2026-11-29 20:10",
-        "title": "SpaceX Rejects Post Report on Iran Starlink Use and Seeks Retraction",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Elon Musk's aerospace venture disputed a Washington Post article claiming Iran utilized Starlink technology against American troops. The company is seeking a formal correction while facing heightened examination regarding its contractual agreements.",
-        "market_impact": "Reputational pressure",
-        "key_facts": [
-            "The Washington Post report claimed Iran utilized Starlink against U.S. forces",
-            "Scrutiny over SpaceX's contracts is currently mounting"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 153,
-        "analysis": "The central issue is growing scrutiny over SpaceX contracts alongside disputed allegations of satellite usage by Iran. This dispute could affect the company's public-sector contracting ties, though the text does not establish any direct regulatory or financial penalties.",
-        "what_to_watch": "",
-        "content": "<p>The central issue is growing scrutiny over SpaceX contracts alongside disputed allegations of satellite usage by Iran. This dispute could affect the company&#x27;s public-sector contracting ties, though the text does not establish any direct regulatory or financial penalties.</p>",
-        "slug": "spacex-rejects-post-report-on-iran-starlink-use-and-seeks-de582c"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/11/29/hunger-games-thanksgiving-box-office-2026.html",
-        "source": "CNBC",
-        "published": "2026-11-29 19:55",
-        "title": "Thanksgiving Box Office Generates $217 Million Led by Hunger Games",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "The Thanksgiving holiday brought in roughly $217 million in total ticket sales, ranking among the weakest figures in modern cinema records according to Rentrak data. The latest Hunger Games installment led the box office despite the subdued holiday performance.",
-        "market_impact": "Theater revenue drag",
-        "key_facts": [
-            "Data provider Rentrak tracked the holiday period box office receipts",
-            "The overall holiday haul was one of the lowest in modern cinema history"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 152,
-        "analysis": "The critical figure is the $217 million holiday haul, representing one of modern cinema history's lowest totals. This weak turnout could constrain cinema operators' quarterly box office revenue, but the text does not detail performance across individual theater chains.",
-        "what_to_watch": "",
-        "content": "<p>The critical figure is the $217 million holiday haul, representing one of modern cinema history&#x27;s lowest totals. This weak turnout could constrain cinema operators&#x27; quarterly box office revenue, but the text does not detail performance across individual theater chains.</p>",
-        "slug": "thanksgiving-box-office-generates-217-million-led-by-hunger-05dc20"
     }
 ]

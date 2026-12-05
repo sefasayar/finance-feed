@@ -1,5 +1,118 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market",
+        "source": "Bloomberg",
+        "published": "2026-12-05 16:00",
+        "title": "Transfer of $1.2 Billion in Dormant Bitcoin Roils Cryptocurrency Market",
+        "tag": "CRYPTO",
+        "sentiment": "BEARISH",
+        "ai_summary": "Some of the oldest existing Bitcoin addresses recently transferred roughly $1.2 billion worth of coins. The abrupt transfers have unsettled an asset class already coping with concerns regarding artificial intelligence risks.",
+        "market_impact": "crypto volatility",
+        "key_facts": [
+            "The crypto market was already under pressure from emerging artificial intelligence threats"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 202,
+        "analysis": "The primary catalyst is the unexpected movement of $1.2 billion worth of long-dormant Bitcoin. This could heighten near-term selling pressure and security questions in crypto markets, though the snippet does not identify the owner or the destination of the coins.",
+        "what_to_watch": "",
+        "content": "<p>The primary catalyst is the unexpected movement of $1.2 billion worth of long-dormant Bitcoin. This could heighten near-term selling pressure and security questions in crypto markets, though the snippet does not identify the owner or the destination of the coins.</p>",
+        "slug": "transfer-of-1-2-billion-in-dormant-bitcoin-roils-5f0511"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
+        "source": "CNBC",
+        "published": "2026-12-05 15:23",
+        "title": "Bitcoin Drops Below $41,000 Amid Worries Over AI Cracking Encryption",
+        "tag": "CRYPTO",
+        "sentiment": "BEARISH",
+        "ai_summary": "The price of the digital token has fallen by 50% over the course of a single month. Continuing weekend pressure follows heightened concern that advancements in artificial intelligence could compromise its underlying security.",
+        "market_impact": "crypto selloff",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 159,
+        "analysis": "The central driver is the steep monthly decline driven by worries over AI threats to Bitcoin encryption. These concerns could continue weighing on cryptocurrency valuations, although the provided text does not confirm any verified security breaches.",
+        "what_to_watch": "",
+        "content": "<p>The central driver is the steep monthly decline driven by worries over AI threats to Bitcoin encryption. These concerns could continue weighing on cryptocurrency valuations, although the provided text does not confirm any verified security breaches.</p>",
+        "slug": "bitcoin-drops-below-41-000-amid-worries-over-ai-cracking-b61a4d"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
+        "source": "CNBC",
+        "published": "2026-12-05 13:54",
+        "title": "Trump Signs Legislation Intended to Accelerate Federal Energy Permitting",
+        "tag": "ECONOMY",
+        "sentiment": "BULLISH",
+        "ai_summary": "President Donald Trump has enacted legislation designed to compress the timeline required for federal permitting of energy projects. The law is anticipated to provide advantages to specific commercial and consumer groups.",
+        "market_impact": "faster project approvals",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 147,
+        "analysis": "The primary fact is the enactment of a law aimed at shortening the federal permitting timeline for energy developments. This may accelerate project development for energy companies and customers, though the text does not identify which specific sectors or businesses will benefit.",
+        "what_to_watch": "",
+        "content": "<p>The primary fact is the enactment of a law aimed at shortening the federal permitting timeline for energy developments. This may accelerate project development for energy companies and customers, though the text does not identify which specific sectors or businesses will benefit.</p>",
+        "slug": "trump-signs-legislation-intended-to-accelerate-federal-4ddbfa"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
+        "source": "CNBC",
+        "published": "2026-12-05 13:52",
+        "title": "Nvidia CEO Huang Repeatedly Claimed Lack of Recall on Megaspeed in Hearing",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Transcripts from a closed-door congressional hearing reveal that Nvidia's chief executive told House lawmakers he could not recall key facts regarding Megaspeed. During the session, he stated he did not recall nearly 140 times and answered that he did not know on more than 120 occasions.",
+        "market_impact": "scrutiny on Nvidia",
+        "key_facts": [
+            "Huang said 'I do not recall' nearly 140 times during the testimony",
+            "He answered 'I don't know' over 120 times according to the hearing transcripts"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 154,
+        "analysis": "The key detail is the CEO's frequent inability to provide specifics about Megaspeed during closed-door testimony before House lawmakers. This could attract further regulatory attention to Nvidia, but the snippet does not reveal the substance of the Megaspeed probe or any legal consequences.",
+        "what_to_watch": "",
+        "content": "<p>The key detail is the CEO&#x27;s frequent inability to provide specifics about Megaspeed during closed-door testimony before House lawmakers. This could attract further regulatory attention to Nvidia, but the snippet does not reveal the substance of the Megaspeed probe or any legal consequences.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "nvidia-ceo-huang-repeatedly-claimed-lack-of-recall-on-1011bb"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-05 13:31",
+        "title": "Fund Manager Focuses on Chokepoint Stocks for AI Infrastructure Buildout",
+        "tag": "TECH",
+        "sentiment": "BULLISH",
+        "ai_summary": "A portfolio manager is targeting four specific supply-chain stocks to navigate market volatility in the artificial intelligence sector. The selections encompass Taiwan Semiconductor Manufacturing Co. along with two lesser-known Japanese robotics firms.",
+        "market_impact": "focus on suppliers",
+        "key_facts": [
+            "The fund manager's approach targets physical AI infrastructure buildout"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 128,
+        "analysis": "The defining point is the fund manager's focus on essential physical component and robotics suppliers involved in AI infrastructure. This highlights investor attention on hardware bottlenecks, though the excerpt does not name the two Japanese firms or detail performance figures.",
+        "what_to_watch": "",
+        "content": "<p>The defining point is the fund manager&#x27;s focus on essential physical component and robotics suppliers involved in AI infrastructure. This highlights investor attention on hardware bottlenecks, though the excerpt does not name the two Japanese firms or detail performance figures.</p>",
+        "tickers": [
+            "TSM"
+        ],
+        "slug": "fund-manager-focuses-on-chokepoint-stocks-for-ai-26d1f1"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers",
         "source": "Bloomberg",
         "published": "2026-12-05 03:15",
@@ -472,120 +585,5 @@
         "what_to_watch": "",
         "content": "<p>The core argument rests on the strength of cloud revenue projections and hardware pricing. It does not establish that current market valuations will necessarily rise in the near term.</p>",
         "slug": "hsbc-strategists-defend-ai-sector-amid-valuation-concerns-69a6f4"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-02/nigeria-plans-eurobond-sale-by-january-finance-minister-says",
-        "source": "Bloomberg",
-        "published": "2026-12-02 08:49",
-        "title": "Nigeria Plans Eurobond Issuance by January",
-        "tag": "ECONOMY",
-        "sentiment": "BULLISH",
-        "ai_summary": "Nigeria intends to issue eurobonds within the next two months. Finance Minister Taiwo Oyedele stated the move aims to leverage growing investor confidence in the country.",
-        "market_impact": "Capital markets",
-        "key_facts": [
-            "The issuance is expected within two months.",
-            "The initiative is led by Finance Minister Taiwo Oyedele."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "analysis_not_specific_enough_to_source"
-        ],
-        "source_description_chars": 174,
-        "analysis": "The planned bond sale reflects the government's attempt to capitalize on perceived improvements in investor sentiment. The snippet does not specify the total value of the planned issuance.",
-        "what_to_watch": "",
-        "content": "<p>The planned bond sale reflects the government&#x27;s attempt to capitalize on perceived improvements in investor sentiment. The snippet does not specify the total value of the planned issuance.</p>",
-        "slug": "nigeria-plans-eurobond-issuance-by-january-85a9df"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
-        "source": "CNBC",
-        "published": "2026-12-01 13:24",
-        "title": "Anthropic Identifies Potential Cryptography Vulnerabilities",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Research from Anthropic indicates that certain post-quantum cryptography standards may be susceptible to theoretical quantum-computing shortcuts. There is currently no immediate threat posed by these findings.",
-        "market_impact": "Limited",
-        "key_facts": [
-            "Two U.S. standards are affected",
-            "The vulnerability is based on a quantum-computing shortcut"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 143,
-        "analysis": "The research identifies a theoretical vulnerability in the mathematical foundations of specific security standards. The snippet does not establish the timeline for potential real-world exploitation or specific impacts on corporate security infrastructure.",
-        "what_to_watch": "",
-        "content": "<p>The research identifies a theoretical vulnerability in the mathematical foundations of specific security standards. The snippet does not establish the timeline for potential real-world exploitation or specific impacts on corporate security infrastructure.</p>",
-        "slug": "anthropic-identifies-potential-cryptography-vulnerabilities-f55ed9"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
-        "source": "CNBC",
-        "published": "2026-12-01 13:19",
-        "title": "Nasdaq Momentum Faces Potential Treasury Yield Headwinds",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "Further gains in the Nasdaq index could lead to an increase in Treasury yields. Such a shift might prompt the Federal Reserve to adopt a more aggressive policy stance.",
-        "market_impact": "Market volatility",
-        "key_facts": [
-            "The Fed may act more aggressively",
-            "Treasury yields are sensitive to Nasdaq performance"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 112,
-        "analysis": "The relationship between market performance and Treasury yields is highlighted as a primary concern for future momentum. The snippet does not specify the exact threshold of market growth that would trigger a central bank response.",
-        "what_to_watch": "",
-        "content": "<p>The relationship between market performance and Treasury yields is highlighted as a primary concern for future momentum. The snippet does not specify the exact threshold of market growth that would trigger a central bank response.</p>",
-        "slug": "nasdaq-momentum-faces-potential-treasury-yield-headwinds-b5631a"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/why-the-housing-slump-hasnt-broken-the-u-s-economy-the-stock-market-has-replaced-the-american-dream-9bbf8d7d?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-01 13:16",
-        "title": "Stock Market Resilience Amid Housing Market Downturn",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The U.S. economy has shown resilience despite a slump in the housing sector. This trend challenges historical expectations that a housing decline would inevitably lead to a broader economic downturn.",
-        "market_impact": "Mixed",
-        "key_facts": [
-            "Historical trends since the 1960s suggested housing was a reliable economic indicator",
-            "The housing market is currently experiencing a slump"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 139,
-        "analysis": "The stock market appears to be serving as a substitute for the traditional economic influence of the housing sector. The snippet does not explain the underlying mechanisms that have allowed the economy to decouple from housing performance.",
-        "what_to_watch": "",
-        "content": "<p>The stock market appears to be serving as a substitute for the traditional economic influence of the housing sector. The snippet does not explain the underlying mechanisms that have allowed the economy to decouple from housing performance.</p>",
-        "slug": "stock-market-resilience-amid-housing-market-downturn-a910cf"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-01/dangote-s-fortune-soars-to-68-3-billion-on-giant-refinery-ipo",
-        "source": "Bloomberg",
-        "published": "2026-12-01 13:13",
-        "title": "Aliko Dangote's Wealth Increases Following Refinery IPO",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Aliko Dangote's net worth rose by $29.4 billion following the market debut of his refinery. His total fortune is now estimated at $68.3 billion.",
-        "market_impact": "Positive sentiment",
-        "key_facts": [
-            "The refinery is described as giant",
-            "The wealth increase occurred on the trading debut"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 109,
-        "analysis": "The surge in wealth is directly attributed to the performance of the refinery shares during their initial trading period. The snippet does not detail the long-term operational outlook for the refinery.",
-        "what_to_watch": "",
-        "content": "<p>The surge in wealth is directly attributed to the performance of the refinery shares during their initial trading period. The snippet does not detail the long-term operational outlook for the refinery.</p>",
-        "slug": "aliko-dangote-s-wealth-increases-following-refinery-ipo-189131"
     }
 ]

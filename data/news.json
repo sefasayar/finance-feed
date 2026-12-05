@@ -1,5 +1,178 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers",
+        "source": "Bloomberg",
+        "published": "2026-12-05 03:15",
+        "title": "Bank of America Sees Financial Firm Influx Sustaining Miami Office Tower Growth",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "A senior executive at the bank anticipates sustained financial sector expansion in Miami across the coming years. The city has seen strong interest from hedge funds and asset managers since the pandemic.",
+        "market_impact": "Miami real estate watch",
+        "key_facts": [
+            "The growth trend has attracted hedge funds and asset managers since the pandemic.",
+            "The outlook comes from Bank of America executive Kiremidjian.",
+            "New towers are expected to be filled in the coming years."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 208,
+        "analysis": "The core observation is Bank of America's assessment that finance-driven commercial growth in Miami will persist beyond its post-pandemic boom. This suggests ongoing local leasing demand from asset managers and hedge funds, though the snippet does not disclose specific absorption rates or square footage figures.",
+        "what_to_watch": "",
+        "content": "<p>The core observation is Bank of America&#x27;s assessment that finance-driven commercial growth in Miami will persist beyond its post-pandemic boom. This suggests ongoing local leasing demand from asset managers and hedge funds, though the snippet does not disclose specific absorption rates or square footage figures.</p>",
+        "tickers": [
+            "BAC"
+        ],
+        "slug": "bank-of-america-sees-financial-firm-influx-sustaining-miami-c76af5"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-05 03:07",
+        "title": "House Releases Nvidia CEO Testimony Transcript Following Delayed Company Filing",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "A transcript of the chief executive's closed-door testimony was published immediately after the firm acknowledged postponing a key filing. In the released remarks, the chief executive detailed the reasons for ending contact with Alice Huang.",
+        "market_impact": "Nvidia volatility elevates",
+        "key_facts": [
+            "The hearing was conducted behind closed doors.",
+            "The CEO explained why he severed contact with Alice Huang.",
+            "Nvidia acknowledged a delay in submitting a key regulatory filing."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 99,
+        "analysis": "The notable development is the swift public disclosure of the congressional testimony immediately after the company confirmed the delay of a key filing. This points to ongoing regulatory and legal scrutiny around the CEO and company reporting, though the transcript's full legal repercussions are not specified.",
+        "what_to_watch": "",
+        "content": "<p>The notable development is the swift public disclosure of the congressional testimony immediately after the company confirmed the delay of a key filing. This points to ongoing regulatory and legal scrutiny around the CEO and company reporting, though the transcript&#x27;s full legal repercussions are not specified.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "house-releases-nvidia-ceo-testimony-transcript-following-6a420f"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-05 02:02",
+        "title": "Nasdaq and NYSE Arca to Expand Stock Trading to 23 Hours on Weekdays",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "The major stock exchanges are introducing an overnight trading window that extends market access across 23 hours a day, five days a week. The new framework will permit retail and institutional market participants to execute trades almost continuously.",
+        "market_impact": "Market access expands",
+        "key_facts": [
+            "Trading will run for 23 hours five days a week.",
+            "An overnight session is being added by both Nasdaq and NYSE Arca."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 81,
+        "analysis": "The most significant detail is the joint move by Nasdaq and NYSE Arca to introduce an overnight session covering 23 hours of daily trading. This shift will alter equity market structure and round-the-clock trading access, though the snippet does not detail the official launch date or expected volume.",
+        "what_to_watch": "",
+        "content": "<p>The most significant detail is the joint move by Nasdaq and NYSE Arca to introduce an overnight session covering 23 hours of daily trading. This shift will alter equity market structure and round-the-clock trading access, though the snippet does not detail the official launch date or expected volume.</p>",
+        "slug": "nasdaq-and-nyse-arca-to-expand-stock-trading-to-23-hours-on-06df6c"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+        "source": "CNBC",
+        "published": "2026-12-04 22:49",
+        "title": "Nvidia CEO Jensen Huang Scheduled for House Intelligence Testimony on Dec. 10",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "The executive faces scrutiny regarding a reported affair with an executive at Megaspeed, who is suspected of being a Chinese spy. The related entity Megaspeed is identified as a customer of the chipmaker.",
+        "market_impact": "Nvidia shares pressured",
+        "key_facts": [
+            "The individual involved was an executive at Megaspeed.",
+            "Megaspeed is a customer of Nvidia."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 147,
+        "analysis": "The central issue is the scheduled congressional inquiry into the CEO's interactions with an executive of a customer company suspected of espionage. This development introduces headline and governance risks for Nvidia, though the snippet does not detail any formal findings or operational penalties.",
+        "what_to_watch": "Watch for Jensen Huang's testimony before the House Intelligence committee on Dec. 10.",
+        "content": "<p>The central issue is the scheduled congressional inquiry into the CEO&#x27;s interactions with an executive of a customer company suspected of espionage. This development introduces headline and governance risks for Nvidia, though the snippet does not detail any formal findings or operational penalties.</p><p><strong>What to watch:</strong> Watch for Jensen Huang&#x27;s testimony before the House Intelligence committee on Dec. 10.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "nvidia-ceo-jensen-huang-scheduled-for-house-intelligence-fe8f1a"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
+        "source": "Bloomberg",
+        "published": "2026-12-04 21:54",
+        "title": "Nvidia Delays Quarterly SEC Filing Citing Internal Control Weaknesses",
+        "tag": "EARNINGS",
+        "sentiment": "BEARISH",
+        "ai_summary": "The semiconductor maker failed to submit its scheduled quarterly report to regulators over concerns regarding internal financial controls. The delay deepens existing corporate governance scrutiny facing the chief executive.",
+        "market_impact": "Nvidia shares drop",
+        "key_facts": [
+            "Concerns involve material weaknesses in internal controls.",
+            "The filing had been long-awaited before being delayed.",
+            "The setback widens an ongoing crisis surrounding Chief Executive Officer Jensen Huang."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 200,
+        "analysis": "The primary operational fact is Nvidia's delay of its quarterly filing because of identified material weaknesses in internal controls. This signals potential accounting or reporting issues within the firm, though the snippet does not establish whether any prior financial statements will require restatement.",
+        "what_to_watch": "",
+        "content": "<p>The primary operational fact is Nvidia&#x27;s delay of its quarterly filing because of identified material weaknesses in internal controls. This signals potential accounting or reporting issues within the firm, though the snippet does not establish whether any prior financial statements will require restatement.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "nvidia-delays-quarterly-sec-filing-citing-internal-control-9588e3"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+        "source": "CNBC",
+        "published": "2026-12-04 21:11",
+        "title": "10-Year Treasury Yield Drops Following Unexpected November Job Losses",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Treasury yields declined on Friday after economic data showed nonfarm payrolls shrank by 6,000 positions in November. The job losses contradicted previous market forecasts of positive employment growth.",
+        "market_impact": "Treasury yields drop",
+        "key_facts": [
+            "Treasury yields fell on Friday.",
+            "The economy shed 6,000 jobs in November."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 93,
+        "analysis": "The key data point is the unexpected contraction of 6,000 jobs in the economy during November. This unexpected labor market softness directly prompted lower bond yields, though the text does not outline specific implications for future interest rate policy.",
+        "what_to_watch": "",
+        "content": "<p>The key data point is the unexpected contraction of 6,000 jobs in the economy during November. This unexpected labor market softness directly prompted lower bond yields, though the text does not outline specific implications for future interest rate policy.</p>",
+        "slug": "10-year-treasury-yield-drops-following-unexpected-november-8283d0"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+        "source": "CNBC",
+        "published": "2026-12-04 20:51",
+        "title": "OpenAI Tells Staff to Prepare for Public Company Pressures Ahead of Potential IPO",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "A staff memo from Brockman urged employees to adapt to the scrutiny of operating in public markets. The communication occurs as the artificial intelligence firm prepares for a potential stock market listing anticipated next year.",
+        "market_impact": "IPO pipeline watch",
+        "key_facts": [
+            "The guidance was delivered via a memo from Brockman.",
+            "The prospective initial public offering is described as potentially massive.",
+            "The public listing is expected to take place next year."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 117,
+        "analysis": "The critical takeaway is internal confirmation that OpenAI is actively preparing for an initial public offering anticipated next year. This points toward an eventual transition to public disclosure and market scrutiny, though the text leaves the exact timing and valuation undetermined.",
+        "what_to_watch": "Watch for official filings regarding OpenAI's potential initial public offering anticipated next year.",
+        "content": "<p>The critical takeaway is internal confirmation that OpenAI is actively preparing for an initial public offering anticipated next year. This points toward an eventual transition to public disclosure and market scrutiny, though the text leaves the exact timing and valuation undetermined.</p><p><strong>What to watch:</strong> Watch for official filings regarding OpenAI&#x27;s potential initial public offering anticipated next year.</p>",
+        "slug": "openai-tells-staff-to-prepare-for-public-company-pressures-792a92"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/videos/2026-12-04/only-stocks-in-my-retirement-account-pensionbee-ceo-video",
         "source": "Bloomberg",
         "published": "2026-12-04 19:59",
@@ -414,174 +587,5 @@
         "what_to_watch": "",
         "content": "<p>The surge in wealth is directly attributed to the performance of the refinery shares during their initial trading period. The snippet does not detail the long-term operational outlook for the refinery.</p>",
         "slug": "aliko-dangote-s-wealth-increases-following-refinery-ipo-189131"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-01 12:45",
-        "title": "Investors Monitor Nvidia's Upcoming 10-Q Filing Deadline",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Nvidia faces a December 4 deadline to submit its 10-Q financial filing. Failure to meet this requirement could increase uncertainty for market participants.",
-        "market_impact": "Potential volatility",
-        "key_facts": [
-            "Experts suggest a delay could fuel uncertainty"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 100,
-        "analysis": "The filing deadline is a specific regulatory milestone that investors are tracking for clarity. The snippet does not provide information regarding the company's current filing status or potential reasons for a delay.",
-        "what_to_watch": "Nvidia 10-Q filing submission by December 4",
-        "content": "<p>The filing deadline is a specific regulatory milestone that investors are tracking for clarity. The snippet does not provide information regarding the company&#x27;s current filing status or potential reasons for a delay.</p><p><strong>What to watch:</strong> Nvidia 10-Q filing submission by December 4</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "investors-monitor-nvidia-s-upcoming-10-q-filing-deadline-14590f"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/the-s-p-500-has-fallen-in-two-decembers-in-a-row-a-third-would-make-history-b3efe238?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-01 12:15",
-        "title": "S&P 500 Faces Historic December Performance Pressure",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "The S&P 500 has declined during the month of December for two consecutive years. A third consecutive drop would mark a historical event for the index.",
-        "market_impact": "Sentiment shift",
-        "key_facts": [
-            "November performance was described as rough",
-            "Investors are hoping for a positive end to the year"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 101,
-        "analysis": "The index is coming off a difficult November, heightening investor focus on year-end performance. The snippet does not provide data on the specific economic factors driving these historical December declines.",
-        "what_to_watch": "",
-        "content": "<p>The index is coming off a difficult November, heightening investor focus on year-end performance. The snippet does not provide data on the specific economic factors driving these historical December declines.</p>",
-        "slug": "s-p-500-faces-historic-december-performance-pressure-afd489"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
-        "source": "CNBC",
-        "published": "2026-12-01 10:00",
-        "title": "Nvidia Unveils Nemotron 4 Open Model",
-        "tag": "TECH",
-        "sentiment": "BULLISH",
-        "ai_summary": "Nvidia has introduced its Nemotron 4 model to the public. The release highlights the company's commitment to supporting open-weight artificial intelligence models.",
-        "market_impact": "Neutral",
-        "key_facts": [
-            "The model is categorized as an open-weight model"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 96,
-        "analysis": "The company is positioning itself as a primary corporate supporter of open-weight AI technology. The snippet does not provide specific financial targets or performance metrics related to this model.",
-        "what_to_watch": "",
-        "content": "<p>The company is positioning itself as a primary corporate supporter of open-weight AI technology. The snippet does not provide specific financial targets or performance metrics related to this model.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "nvidia-unveils-nemotron-4-open-model-57c73d"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
-        "source": "Bloomberg",
-        "published": "2026-11-30 22:06",
-        "title": "Nvidia Shares Rally on Reports of Potential US Stake",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Nvidia stock rose following reports that President Donald Trump discussed the possibility of the U.S. government taking a stake in the company. This news contributed to a broader technology-led rebound in stock futures.",
-        "market_impact": "Market rally",
-        "key_facts": [
-            "US stock futures extended a rebound",
-            "The report involves a potential US government stake"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 184,
-        "analysis": "The report of a potential government stake has acted as a catalyst for investor optimism regarding the chipmaker. The snippet does not confirm the official status or feasibility of such a government investment.",
-        "what_to_watch": "",
-        "content": "<p>The report of a potential government stake has acted as a catalyst for investor optimism regarding the chipmaker. The snippet does not confirm the official status or feasibility of such a government investment.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "nvidia-shares-rally-on-reports-of-potential-us-stake-27d3f7"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-        "source": "CNBC",
-        "published": "2026-11-30 20:27",
-        "title": "Nvidia Executives Scheduled for House Panel Interviews",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Nvidia CEO Jensen Huang and general counsel Tim Teter are set to participate in transcribed interviews with House panels. The leadership of the House intelligence panel will not be participating in the session with Huang.",
-        "market_impact": "Regulatory scrutiny",
-        "key_facts": [
-            "Tim Teter is the general counsel for Nvidia.",
-            "The House intelligence panel leadership was removed from the interview process."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 127,
-        "analysis": "The scheduled interviews with House panels are the key event. This indicates ongoing legislative interest in the company's operations, though the snippet does not specify the topics of the inquiry.",
-        "what_to_watch": "The transcribed interviews are scheduled to take place this week.",
-        "content": "<p>The scheduled interviews with House panels are the key event. This indicates ongoing legislative interest in the company&#x27;s operations, though the snippet does not specify the topics of the inquiry.</p><p><strong>What to watch:</strong> The transcribed interviews are scheduled to take place this week.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "nvidia-executives-scheduled-for-house-panel-interviews-b65fd7"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-11-30/dhs-to-sign-security-agreements-in-chile-as-cooperation-deepens",
-        "source": "Bloomberg",
-        "published": "2026-11-30 20:26",
-        "title": "US and Chile to Sign Security Agreements",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The US Department of Homeland Security will finalize security-related agreements with Chile on Tuesday. The move aims to strengthen bilateral cooperation on border enforcement and safety.",
-        "market_impact": "Diplomatic policy shift",
-        "key_facts": [
-            "The agreements focus on safety and border enforcement.",
-            "The US Department of Homeland Security is the lead agency involved."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 196,
-        "analysis": "The signing of security agreements is the primary event. This reflects deepening bilateral ties, though the snippet does not detail the specific economic implications of these agreements.",
-        "what_to_watch": "The agreements are scheduled to be signed on Tuesday.",
-        "content": "<p>The signing of security agreements is the primary event. This reflects deepening bilateral ties, though the snippet does not detail the specific economic implications of these agreements.</p><p><strong>What to watch:</strong> The agreements are scheduled to be signed on Tuesday.</p>",
-        "slug": "us-and-chile-to-sign-security-agreements-834476"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-11-30 20:03",
-        "title": "Bond Market Anticipates Further Fed Rate Increases",
-        "tag": "FED",
-        "sentiment": "BEARISH",
-        "ai_summary": "Traders are pricing in expectations for additional Federal Reserve rate hikes following the December meeting. The outlook is supported by November's jobs data and recent stock market stability.",
-        "market_impact": "Higher borrowing costs",
-        "key_facts": [
-            "November jobs report data influenced market expectations."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 114,
-        "analysis": "The shift in bond trader sentiment following the November jobs report is the most relevant factor. This may signal tighter monetary policy expectations, though the snippet does not confirm the Fed's actual policy path.",
-        "what_to_watch": "",
-        "content": "<p>The shift in bond trader sentiment following the November jobs report is the most relevant factor. This may signal tighter monetary policy expectations, though the snippet does not confirm the Fed&#x27;s actual policy path.</p>",
-        "slug": "bond-market-anticipates-further-fed-rate-increases-7f0c8f"
     }
 ]

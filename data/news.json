@@ -1,5 +1,140 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
+        "source": "Bloomberg",
+        "published": "2026-12-06 22:12",
+        "title": "Asian Stocks May Fall Following US Declines Tied to Jobs Data and AI Jitters",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Asian equity markets could open lower on Monday following negative sessions across US peers. Weak employment figures and renewed concerns regarding artificial intelligence have reduced optimism for a year-end rally.",
+        "market_impact": "Negative for Asia",
+        "key_facts": [
+            "Asian equities face downward pressure tracking US market losses ahead of Monday's open.",
+            "Diminished expectations for a year-end rally follow weak jobs figures and AI trade concerns."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 176,
+        "analysis": "The most decision-relevant point is that weak US jobs figures and AI trade worries are dampening prospects for a year-end advance. This setup may pressure Asian equity openings on Monday, but the snippet does not state specific loss amounts or market forecasts.",
+        "what_to_watch": "",
+        "content": "<p>The most decision-relevant point is that weak US jobs figures and AI trade worries are dampening prospects for a year-end advance. This setup may pressure Asian equity openings on Monday, but the snippet does not state specific loss amounts or market forecasts.</p>",
+        "slug": "asian-stocks-may-fall-following-us-declines-tied-to-jobs-4ae12d"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+        "source": "CNBC",
+        "published": "2026-12-06 20:23",
+        "title": "Attorney General Says Probe Continues but No Crime Found by Nvidia or Huang",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Attorney General Todd Blanche stated that prosecutors have uncovered no evidence of a crime by Nvidia or its CEO, Jensen Huang. The investigation remains ongoing, though Blanche noted the chipmaker has acted as a good corporate citizen to date.",
+        "market_impact": "Neutral to relief",
+        "key_facts": [
+            "Blanche characterized Nvidia as having been a good corporate citizen to date."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 112,
+        "analysis": "The central fact is that investigators have found no evidence of criminal behavior by Huang or Nvidia so far, even as the probe proceeds. This status may ease immediate legal worries for the company, but the text does not reveal the subject of the investigation or when it will finish.",
+        "what_to_watch": "",
+        "content": "<p>The central fact is that investigators have found no evidence of criminal behavior by Huang or Nvidia so far, even as the probe proceeds. This status may ease immediate legal worries for the company, but the text does not reveal the subject of the investigation or when it will finish.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "attorney-general-says-probe-continues-but-no-crime-found-by-48638c"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
+        "source": "Bloomberg",
+        "published": "2026-12-06 19:53",
+        "title": "Bond Investors Show Widest Disagreement on Fed Rates Since 2023",
+        "tag": "FED",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Bond traders heading into a new year are experiencing their deepest division over the future path of US interest rates since 2023. The split stems from growing uncertainty over whether the Federal Reserve can lower inflation without causing an economic downturn.",
+        "market_impact": "Elevates rate uncertainty",
+        "key_facts": [
+            "Division among bond traders regarding rate trajectory is at its highest level entering a new year since 2023."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 227,
+        "analysis": "The critical takeaway is that bond market participants are sharply divided over the path of US policy rates heading into a new year, reaching divergence unseen since 2023. This division highlights concerns over the Fed balancing inflation control against recession risks, but the text does not indicate what rate path traders expect.",
+        "what_to_watch": "",
+        "content": "<p>The critical takeaway is that bond market participants are sharply divided over the path of US policy rates heading into a new year, reaching divergence unseen since 2023. This division highlights concerns over the Fed balancing inflation control against recession risks, but the text does not indicate what rate path traders expect.</p>",
+        "slug": "bond-investors-show-widest-disagreement-on-fed-rates-since-d2fb4f"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/slovenians-reject-plan-to-ease-tax-burden-on-richest-citizens",
+        "source": "Bloomberg",
+        "published": "2026-12-06 19:26",
+        "title": "Slovenian Voters Reject Measure to Lower Taxes on Wealthiest Citizens",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Voters in Slovenia rejected a proposal that would have lowered taxes and social contributions for wealthier citizens. The outcome marks a political setback for Prime Minister Janez Jansa's legislative program.",
+        "market_impact": "Fiscal policy setback",
+        "key_facts": [
+            "The referendum outcome deals a blow to Prime Minister Janez Jansa's central agenda."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 174,
+        "analysis": "The core fact is that voters defeated a plan designed to reduce tax and social contributions for higher-income individuals. This result prevents an easing of wealthy tax burdens in Slovenia, though the text does not detail any wider macroeconomic effects.",
+        "what_to_watch": "",
+        "content": "<p>The core fact is that voters defeated a plan designed to reduce tax and social contributions for higher-income individuals. This result prevents an easing of wealthy tax burdens in Slovenia, though the text does not detail any wider macroeconomic effects.</p>",
+        "slug": "slovenian-voters-reject-measure-to-lower-taxes-on-f4472f"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-06 17:32",
+        "title": "Stock Trading Expands to 23 Hours as Overnight Markets Grow",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Trading is extending to 23 hours as overnight market access develops for participants. The report examines how extended trading is currently functioning for individual retail investors.",
+        "market_impact": "Lengthens trading windows",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 118,
+        "analysis": "The key detail is the lengthening of the trading window to 23 hours for retail investors. This could alter how individual investors interact with overnight liquidity, but the snippet does not provide performance metrics or trading volume data.",
+        "what_to_watch": "",
+        "content": "<p>The key detail is the lengthening of the trading window to 23 hours for retail investors. This could alter how individual investors interact with overnight liquidity, but the snippet does not provide performance metrics or trading volume data.</p>",
+        "slug": "stock-trading-expands-to-23-hours-as-overnight-markets-grow-f65949"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
+        "source": "CNBC",
+        "published": "2026-12-06 14:19",
+        "title": "US Exchanges Launch 23/5 Equity Trading to Deepen Continuous Market Access",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Nasdaq and NYSE Arca are introducing overnight sessions that start Sunday at 9 p.m. ET. The change allows equities to trade 23 hours a day, five days a week as competition to attract liquidity rises.",
+        "market_impact": "Expands trading hours",
+        "key_facts": [
+            "New sessions launch on Sunday at 9 p.m. ET."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 131,
+        "analysis": "The critical detail is that two major US exchanges are formally extending equity access to 23 hours a day starting at 9 p.m. ET on Sundays. This may shift how overnight liquidity is handled across platforms, but the snippet does not provide volume expectations or specific operational effects.",
+        "what_to_watch": "",
+        "content": "<p>The critical detail is that two major US exchanges are formally extending equity access to 23 hours a day starting at 9 p.m. ET on Sundays. This may shift how overnight liquidity is handled across platforms, but the snippet does not provide volume expectations or specific operational effects.</p>",
+        "slug": "us-exchanges-launch-23-5-equity-trading-to-deepen-e7fa91"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/china-regulator-pushes-return-of-19-6-billion-yuan-in-firm-funds",
         "source": "Bloomberg",
         "published": "2026-12-06 10:47",
@@ -428,142 +563,5 @@
             "NVDA"
         ],
         "slug": "nvidia-delays-quarterly-sec-filing-citing-internal-control-9588e3"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
-        "source": "CNBC",
-        "published": "2026-12-04 21:11",
-        "title": "10-Year Treasury Yield Drops Following Unexpected November Job Losses",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Treasury yields declined on Friday after economic data showed nonfarm payrolls shrank by 6,000 positions in November. The job losses contradicted previous market forecasts of positive employment growth.",
-        "market_impact": "Treasury yields drop",
-        "key_facts": [
-            "Treasury yields fell on Friday.",
-            "The economy shed 6,000 jobs in November."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 93,
-        "analysis": "The key data point is the unexpected contraction of 6,000 jobs in the economy during November. This unexpected labor market softness directly prompted lower bond yields, though the text does not outline specific implications for future interest rate policy.",
-        "what_to_watch": "",
-        "content": "<p>The key data point is the unexpected contraction of 6,000 jobs in the economy during November. This unexpected labor market softness directly prompted lower bond yields, though the text does not outline specific implications for future interest rate policy.</p>",
-        "slug": "10-year-treasury-yield-drops-following-unexpected-november-8283d0"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
-        "source": "CNBC",
-        "published": "2026-12-04 20:51",
-        "title": "OpenAI Tells Staff to Prepare for Public Company Pressures Ahead of Potential IPO",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "A staff memo from Brockman urged employees to adapt to the scrutiny of operating in public markets. The communication occurs as the artificial intelligence firm prepares for a potential stock market listing anticipated next year.",
-        "market_impact": "IPO pipeline watch",
-        "key_facts": [
-            "The guidance was delivered via a memo from Brockman.",
-            "The prospective initial public offering is described as potentially massive.",
-            "The public listing is expected to take place next year."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 117,
-        "analysis": "The critical takeaway is internal confirmation that OpenAI is actively preparing for an initial public offering anticipated next year. This points toward an eventual transition to public disclosure and market scrutiny, though the text leaves the exact timing and valuation undetermined.",
-        "what_to_watch": "Watch for official filings regarding OpenAI's potential initial public offering anticipated next year.",
-        "content": "<p>The critical takeaway is internal confirmation that OpenAI is actively preparing for an initial public offering anticipated next year. This points toward an eventual transition to public disclosure and market scrutiny, though the text leaves the exact timing and valuation undetermined.</p><p><strong>What to watch:</strong> Watch for official filings regarding OpenAI&#x27;s potential initial public offering anticipated next year.</p>",
-        "slug": "openai-tells-staff-to-prepare-for-public-company-pressures-792a92"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-04/only-stocks-in-my-retirement-account-pensionbee-ceo-video",
-        "source": "Bloomberg",
-        "published": "2026-12-04 19:59",
-        "title": "PensionBee CEO Discusses Personal Retirement Strategy",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "PensionBee CEO Romi Savova discussed her personal approach to retirement account management. She noted that her own portfolio consists exclusively of stocks.",
-        "market_impact": "None",
-        "key_facts": [
-            "Romi Savova is the CEO of PensionBee.",
-            "The discussion took place on Bloomberg Money."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "analysis_not_specific_enough_to_source"
-        ],
-        "source_description_chars": 166,
-        "analysis": "The CEO's personal investment strategy is a matter of individual preference. It does not provide information on the company's business performance or market outlook.",
-        "what_to_watch": "",
-        "content": "<p>The CEO&#x27;s personal investment strategy is a matter of individual preference. It does not provide information on the company&#x27;s business performance or market outlook.</p>",
-        "slug": "pensionbee-ceo-discusses-personal-retirement-strategy-4d90a4"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-04 19:35",
-        "title": "Fund Manager Highlights Potential in Healthcare Small-Cap Stocks",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "A fund manager suggests that specific healthcare small-cap stocks are attractive investments. These equities have shown relative strength while the broader market has experienced weakness.",
-        "market_impact": "Sector interest",
-        "key_facts": [
-            "Healthcare and small-cap sectors are currently outperforming.",
-            "The broader market has recently weakened."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 175,
-        "analysis": "The outperformance of healthcare and small-cap stocks relative to the broader market is the key observation. The snippet does not provide the names of the three stocks or the specific fund manager's criteria for selection.",
-        "what_to_watch": "",
-        "content": "<p>The outperformance of healthcare and small-cap stocks relative to the broader market is the key observation. The snippet does not provide the names of the three stocks or the specific fund manager&#x27;s criteria for selection.</p>",
-        "slug": "fund-manager-highlights-potential-in-healthcare-small-cap-f31c01"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-04 19:30",
-        "title": "Nvidia Shares Decline Amid Potential Filing Delay",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Nvidia stock fell following reports that the company might miss its 10-Q filing deadline. SEC rules allow for a delay, though this could lead to increased scrutiny of accounting practices.",
-        "market_impact": "Increased volatility",
-        "key_facts": [
-            "SEC regulations permit a delay in filing.",
-            "Accounting scrutiny could increase if the deadline is missed."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 152,
-        "analysis": "The potential for a missed filing deadline is the primary factor affecting investor sentiment. The snippet does not confirm if the company will ultimately miss the deadline or the specific reasons for the potential delay.",
-        "what_to_watch": "Monitor for the official 10-Q filing status.",
-        "content": "<p>The potential for a missed filing deadline is the primary factor affecting investor sentiment. The snippet does not confirm if the company will ultimately miss the deadline or the specific reasons for the potential delay.</p><p><strong>What to watch:</strong> Monitor for the official 10-Q filing status.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "nvidia-shares-decline-amid-potential-filing-delay-aa46c1"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-        "source": "CNBC",
-        "published": "2026-12-04 18:42",
-        "title": "Bitcoin Faces Challenges Addressing Potential Quantum Computing Threats",
-        "tag": "CRYPTO",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The Bitcoin network must navigate technical hurdles to mitigate risks posed by quantum computing. Achieving consensus within the decentralized community remains a primary obstacle for implementing security upgrades.",
-        "market_impact": "Uncertain",
-        "key_facts": [
-            "The community must agree on and execute a solution."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 154,
-        "analysis": "The necessity of community agreement on technical solutions is the primary constraint for network security. This highlights potential governance challenges for the protocol, though the snippet does not establish an immediate timeline for quantum threats.",
-        "what_to_watch": "",
-        "content": "<p>The necessity of community agreement on technical solutions is the primary constraint for network security. This highlights potential governance challenges for the protocol, though the snippet does not establish an immediate timeline for quantum threats.</p>",
-        "slug": "bitcoin-faces-challenges-addressing-potential-quantum-58bf9e"
     }
 ]

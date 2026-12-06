@@ -1,5 +1,67 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
+        "source": "Bloomberg",
+        "published": "2026-12-06 01:00",
+        "title": "US Stock Exchanges Move Toward Nearly 24-Hour Trading Access",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Major American exchanges are expanding their schedules to permit trading nearly around the clock. This shift aims to simplify direct market participation for Asian investors who historically faced timing barriers.",
+        "market_impact": "Boosts trading access",
+        "key_facts": [
+            "Asian investors previously had to work around Wall Street's hours or use alternative trading venues.",
+            "Investors in Asia historically utilized proxy bets via related Asian shares for US exposure."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 270,
+        "analysis": "The most relevant development is that major US exchanges are pushing trading hours to nearly 24 hours per day. This expansion may increase liquidity and participation from overseas market participants, though the text does not name which exchanges are leading the change or provide an exact rollout date.",
+        "what_to_watch": "",
+        "content": "<p>The most relevant development is that major US exchanges are pushing trading hours to nearly 24 hours per day. This expansion may increase liquidity and participation from overseas market participants, though the text does not name which exchanges are leading the change or provide an exact rollout date.</p>",
+        "slug": "us-stock-exchanges-move-toward-nearly-24-hour-trading-access-cf773d"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
+        "source": "Bloomberg",
+        "published": "2026-12-06 00:13",
+        "title": "CIA Director Projects Iran Oil Revenue to Cease by Year-End",
+        "tag": "COMMODITIES",
+        "sentiment": "BULLISH",
+        "ai_summary": "CIA Director John Ratcliffe stated that Iran's income from oil is set to drop to zero by the end of the year, which would mark a 47-year first. He indicated that this economic strain aims to compel Iranian leaders to yield to US demands.",
+        "market_impact": "Tightens oil supply",
+        "key_facts": [
+            "The loss of oil income would be Iran's first in 47 years.",
+            "The projected economic pressure is intended to push Iran's leadership to agree to US demands."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 233,
+        "analysis": "The primary fact is Ratcliffe's assertion that Iran will be stripped of all oil revenue by year-end due to heightened economic pressure. Such an outcome could reduce global petroleum supplies, though the text does not detail what specific enforcement mechanisms or policies will cause this cutoff.",
+        "what_to_watch": "",
+        "content": "<p>The primary fact is Ratcliffe&#x27;s assertion that Iran will be stripped of all oil revenue by year-end due to heightened economic pressure. Such an outcome could reduce global petroleum supplies, though the text does not detail what specific enforcement mechanisms or policies will cause this cutoff.</p>",
+        "slug": "cia-director-projects-iran-oil-revenue-to-cease-by-year-end-81bc83"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
+        "source": "Bloomberg",
+        "published": "2026-12-06 00:00",
+        "title": "Top Chinese Fund Managers Diversify Holdings After AI Volatility",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Top-performing fund managers in China are broadening their portfolios beyond artificial intelligence following significant market swings. Even while diversifying, these managers continue to expect the technology to generate successful investments.",
+        "market_impact": "Portfolio diversification",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 169,
+        "analysis": "The pivotal detail is that prominent Chinese fund managers are actively spreading their bets outside of AI after a difficult year of booms and busts. This reallocation suggests shifting capital flows within Chinese equities, but the text does not identify specific sectors receiving the redirected funds or particular managers involved.",
+        "what_to_watch": "",
+        "content": "<p>The pivotal detail is that prominent Chinese fund managers are actively spreading their bets outside of AI after a difficult year of booms and busts. This reallocation suggests shifting capital flows within Chinese equities, but the text does not identify specific sectors receiving the redirected funds or particular managers involved.</p>",
+        "slug": "top-chinese-fund-managers-diversify-holdings-after-ai-377276"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market",
         "source": "Bloomberg",
         "published": "2026-12-05 16:00",
@@ -111,6 +173,30 @@
             "TSM"
         ],
         "slug": "fund-manager-focuses-on-chokepoint-stocks-for-ai-26d1f1"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+        "source": "CNBC",
+        "published": "2026-12-05 12:00",
+        "title": "Jensen Huang's Washington Troubles Raise Concerns for Open-Source AI",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "Nvidia chief executive Jensen Huang has faced criticism in Washington, unsettling developers within the open-source artificial intelligence sector. Community members now express worry about the broader path forward for open-source AI technology.",
+        "market_impact": "Open-source AI concerns",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 131,
+        "analysis": "The central issue is the reported scandal and political difficulties facing Huang, who has historically served as a champion of open-source AI. This could cloud regulatory prospects for open-source AI, though the text leaves unclear what specific scandal occurred or what formal actions Washington may take.",
+        "what_to_watch": "",
+        "content": "<p>The central issue is the reported scandal and political difficulties facing Huang, who has historically served as a champion of open-source AI. This could cloud regulatory prospects for open-source AI, though the text leaves unclear what specific scandal occurred or what formal actions Washington may take.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "jensen-huang-s-washington-troubles-raise-concerns-for-open-8b4d2f"
     },
     {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers",
@@ -488,102 +574,5 @@
         "what_to_watch": "",
         "content": "<p>The anecdote illustrates Buffett&#x27;s past investment decision-making process regarding a high-profile corporate failure. It provides no information on current market conditions or holdings.</p>",
         "slug": "warren-buffett-declined-enron-investment-adviser-recalls-919a3c"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-02/jpmorgan-s-hanson-joins-mizuho-to-lead-us-economic-research",
-        "source": "Bloomberg",
-        "published": "2026-12-02 13:15",
-        "title": "Mizuho Hires JPMorgan Economist Michael Hanson",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Mizuho Financial Group has appointed Michael Hanson as its new chief US economist. Hanson previously held a position at JPMorgan Chase.",
-        "market_impact": "Personnel change",
-        "key_facts": [
-            "Hanson will be based in New York.",
-            "Mizuho Financial Group is the hiring entity."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 113,
-        "analysis": "The move represents a leadership change in the economic research department at Mizuho. The snippet does not indicate how this change will affect the firm's economic outlook.",
-        "what_to_watch": "",
-        "content": "<p>The move represents a leadership change in the economic research department at Mizuho. The snippet does not indicate how this change will affect the firm&#x27;s economic outlook.</p>",
-        "tickers": [
-            "JPM"
-        ],
-        "slug": "mizuho-hires-jpmorgan-economist-michael-hanson-908b8d"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/to-win-the-pizza-wars-dominos-might-need-more-chicken-analyst-says-e671adc8?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-02 12:58",
-        "title": "Analyst Suggests Domino’s May Need More Chicken to Compete",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Domino's is attempting to attract solo diners by expanding its menu beyond traditional pizza. An analyst suggests that increasing chicken offerings could be necessary to succeed in this segment.",
-        "market_impact": "Strategic shift",
-        "key_facts": [
-            "The strategy targets solo diners.",
-            "The company is moving beyond its traditional pizza offerings."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "analysis_not_specific_enough_to_source"
-        ],
-        "source_description_chars": 99,
-        "analysis": "The company is actively diversifying its menu to capture a broader customer base. The snippet does not establish whether management intends to follow the analyst's specific suggestion.",
-        "what_to_watch": "",
-        "content": "<p>The company is actively diversifying its menu to capture a broader customer base. The snippet does not establish whether management intends to follow the analyst&#x27;s specific suggestion.</p>",
-        "tickers": [
-            "DPZ"
-        ],
-        "slug": "analyst-suggests-dominos-may-need-more-chicken-to-compete-1d15d1"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-02 12:54",
-        "title": "Market Uncertainty Follows Death of Warren Buffett",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Investors are reflecting on the legacy of Warren Buffett following his death. The market currently faces uncertainty regarding the role of artificial intelligence in future growth.",
-        "market_impact": "Market sentiment",
-        "key_facts": [
-            "Major investors have paid tribute to Buffett.",
-            "Markets are currently navigating themes of gambling versus artificial intelligence."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 171,
-        "analysis": "The passing of a major investment figure coincides with broader market debates about AI and speculative trading. The text does not establish a direct causal link between these events and market performance.",
-        "what_to_watch": "",
-        "content": "<p>The passing of a major investment figure coincides with broader market debates about AI and speculative trading. The text does not establish a direct causal link between these events and market performance.</p>",
-        "slug": "market-uncertainty-follows-death-of-warren-buffett-05b31c"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/is-the-ai-trade-broken-these-strategists-say-booming-cloud-forecasts-and-50-higher-gpu-prices-prove-otherwise-31b645f6?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-02 11:31",
-        "title": "HSBC Strategists Defend AI Sector Amid Valuation Concerns",
-        "tag": "TECH",
-        "sentiment": "BULLISH",
-        "ai_summary": "HSBC strategists argue that the AI trade remains viable despite recent market skepticism. They point to rising cloud revenue forecasts and elevated GPU prices as evidence of ongoing demand.",
-        "market_impact": "Sector outlook",
-        "key_facts": [
-            "Valuations have reached 2022 lows.",
-            "GPU prices are reported to be 50% higher."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 98,
-        "analysis": "The core argument rests on the strength of cloud revenue projections and hardware pricing. It does not establish that current market valuations will necessarily rise in the near term.",
-        "what_to_watch": "",
-        "content": "<p>The core argument rests on the strength of cloud revenue projections and hardware pricing. It does not establish that current market valuations will necessarily rise in the near term.</p>",
-        "slug": "hsbc-strategists-defend-ai-sector-amid-valuation-concerns-69a6f4"
     }
 ]

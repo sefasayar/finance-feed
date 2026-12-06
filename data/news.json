@@ -1,5 +1,89 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/china-regulator-pushes-return-of-19-6-billion-yuan-in-firm-funds",
+        "source": "Bloomberg",
+        "published": "2026-12-06 10:47",
+        "title": "China Forces Return of 19.6 Billion Yuan in Misused Corporate Funds",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "The Chinese securities watchdog compelled key shareholders across 37 publicly traded entities to repay over 19.6 billion yuan ($2.9 billion) this year. The action comes amid broader efforts by officials to tighten corporate governance rules.",
+        "market_impact": "Improved corporate governance",
+        "key_facts": [
+            "The enforcement targeted improperly used funds across 37 listed companies."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 244,
+        "analysis": "The regulator recovered over 19.6 billion yuan of improperly allocated capital from major shareholders across 37 listed businesses. This demonstrates stricter regulatory enforcement on domestic balance sheets, but the report does not indicate which specific firms were involved.",
+        "what_to_watch": "",
+        "content": "<p>The regulator recovered over 19.6 billion yuan of improperly allocated capital from major shareholders across 37 listed businesses. This demonstrates stricter regulatory enforcement on domestic balance sheets, but the report does not indicate which specific firms were involved.</p>",
+        "slug": "china-forces-return-of-19-6-billion-yuan-in-misused-9cea3e"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
+        "source": "CNBC",
+        "published": "2026-12-06 10:24",
+        "title": "OpenAI and Anthropic Accelerate Work to Defend Internet Cryptography",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Researchers at the two artificial intelligence developers discovered flaws in internet-protecting cryptographic systems while evaluating unreleased models. Both companies are now speeding up measures to guard against potential cyberattacks stemming from these vulnerabilities.",
+        "market_impact": "Cybersecurity focus",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 146,
+        "analysis": "The critical revelation is that tests on unreleased AI models exposed vulnerabilities in standard internet cryptographic systems. This could prompt greater collaboration or defensive measures across the tech sector, although the text does not describe the specific methods needed to patch the weaknesses.",
+        "what_to_watch": "",
+        "content": "<p>The critical revelation is that tests on unreleased AI models exposed vulnerabilities in standard internet cryptographic systems. This could prompt greater collaboration or defensive measures across the tech sector, although the text does not describe the specific methods needed to patch the weaknesses.</p>",
+        "slug": "openai-and-anthropic-accelerate-work-to-defend-internet-fc008f"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week",
+        "source": "Bloomberg",
+        "published": "2026-12-06 09:50",
+        "title": "UK Homebuilder Decline Yields £192 Million for Short Sellers in One Week",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Bearish investors secured £192 million in gains over seven days as shares across the UK housing construction industry fell sharply. The downturn was fueled by a series of corporate warnings and deepening unease regarding the broader housing market.",
+        "market_impact": "Homebuilders under pressure",
+        "key_facts": [
+            "A series of company warnings weighed heavily on the sector.",
+            "Mounting concerns regarding the housing market contributed to the selloff."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 165,
+        "analysis": "Short sellers realized £192 million in profit after a wave of company warnings pressured the UK homebuilder sector. This indicates elevated operational and demand risks for builders, though the snippet does not state which homebuilders issued warnings.",
+        "what_to_watch": "",
+        "content": "<p>Short sellers realized £192 million in profit after a wave of company warnings pressured the UK homebuilder sector. This indicates elevated operational and demand risks for builders, though the snippet does not state which homebuilders issued warnings.</p>",
+        "slug": "uk-homebuilder-decline-yields-192-million-for-short-sellers-cd3926"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
+        "source": "CNBC",
+        "published": "2026-12-06 06:00",
+        "title": "Healthcare Cyberattacks Threaten Sensitive Patient Records",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "Cyber incidents this year have targeted a broad range of medical organizations including pharmaceutical firms and fertility clinics. These breaches frequently expose private patient documentation even while daily business operations continue uninterrupted.",
+        "market_impact": "Healthcare security concerns",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 160,
+        "analysis": "Breaches continue to expose sensitive medical records across various organizations despite ongoing business operations. This could increase regulatory scrutiny or security expenses for the healthcare industry, but the snippet does not detail the financial damages incurred.",
+        "what_to_watch": "",
+        "content": "<p>Breaches continue to expose sensitive medical records across various organizations despite ongoing business operations. This could increase regulatory scrutiny or security expenses for the healthcare industry, but the snippet does not detail the financial damages incurred.</p>",
+        "slug": "healthcare-cyberattacks-threaten-sensitive-patient-records-e784cb"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
         "source": "Bloomberg",
         "published": "2026-12-06 01:00",
@@ -173,6 +257,27 @@
             "TSM"
         ],
         "slug": "fund-manager-focuses-on-chokepoint-stocks-for-ai-26d1f1"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
+        "source": "CNBC",
+        "published": "2026-12-05 13:00",
+        "title": "AI Transforms Labor Dynamics Without Triggering Massive Job Cuts",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Artificial intelligence has avoided sparking widespread American joblessness so far according to recent data. However, the technology is reshaping recruitment processes, career searches, and daily employee tasks.",
+        "market_impact": "Neutral labor effect",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 128,
+        "analysis": "The data indicates that AI is shifting workplace responsibilities and hiring methods rather than causing mass unemployment. This suggests companies may adapt workflows around AI tools, though the text does not quantify the specific industries most affected.",
+        "what_to_watch": "",
+        "content": "<p>The data indicates that AI is shifting workplace responsibilities and hiring methods rather than causing mass unemployment. This suggests companies may adapt workflows around AI tools, though the text does not quantify the specific industries most affected.</p>",
+        "slug": "ai-transforms-labor-dynamics-without-triggering-massive-job-568315"
     },
     {
         "original_link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
@@ -460,119 +565,5 @@
         "what_to_watch": "",
         "content": "<p>The necessity of community agreement on technical solutions is the primary constraint for network security. This highlights potential governance challenges for the protocol, though the snippet does not establish an immediate timeline for quantum threats.</p>",
         "slug": "bitcoin-faces-challenges-addressing-potential-quantum-58bf9e"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
-        "source": "Bloomberg",
-        "published": "2026-12-04 18:03",
-        "title": "Bitcoin Price Falls Below $50,000 Support Level",
-        "tag": "CRYPTO",
-        "sentiment": "BEARISH",
-        "ai_summary": "Bitcoin dropped below the $50,000 threshold amid concerns regarding AI-driven encryption threats. This decline reverses a significant portion of the gains achieved since the asset became available to institutional investors.",
-        "market_impact": "Downward pressure",
-        "key_facts": [
-            "Encryption fears related to AI are cited as a driver for the decline."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 198,
-        "analysis": "The breach of the $50,000 support level is the most significant technical development mentioned. The snippet does not quantify the total market value lost during the selloff.",
-        "what_to_watch": "",
-        "content": "<p>The breach of the $50,000 support level is the most significant technical development mentioned. The snippet does not quantify the total market value lost during the selloff.</p>",
-        "slug": "bitcoin-price-falls-below-50-000-support-level-f7735f"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-04/world-economic-forum-offers-ecb-s-lagarde-role-of-chair",
-        "source": "Bloomberg",
-        "published": "2026-12-04 17:49",
-        "title": "World Economic Forum Offers Chair Role to Christine Lagarde",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The World Economic Forum has invited ECB President Christine Lagarde to become its chairwoman. The organization seeks to move past controversies involving its founder, Klaus Schwab.",
-        "market_impact": "Leadership transition",
-        "key_facts": [
-            "The World Economic Forum is known for its annual Davos meeting.",
-            "Klaus Schwab is the founder and former chairman."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 296,
-        "analysis": "The offer to Lagarde represents a strategic effort by the organization to stabilize its leadership. The snippet does not state whether Lagarde has accepted the offer or how it would affect her tenure at the ECB.",
-        "what_to_watch": "",
-        "content": "<p>The offer to Lagarde represents a strategic effort by the organization to stabilize its leadership. The snippet does not state whether Lagarde has accepted the offer or how it would affect her tenure at the ECB.</p>",
-        "slug": "world-economic-forum-offers-chair-role-to-christine-lagarde-9fea30"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
-        "source": "CNBC",
-        "published": "2026-12-02 13:23",
-        "title": "Private Sector Employment Grew by 76,000 in November",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Private payrolls increased by 76,000 during the month of November. This figure aligns closely with prior market expectations.",
-        "market_impact": "Economic indicator",
-        "key_facts": [
-            "The ADP report acts as a precursor to the official BLS data."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 124,
-        "analysis": "The ADP report provides a preliminary look at labor market health ahead of official government data. It does not establish the final nonfarm payrolls count to be released on Friday.",
-        "what_to_watch": "Bureau of Labor Statistics nonfarm payrolls release on Friday.",
-        "content": "<p>The ADP report provides a preliminary look at labor market health ahead of official government data. It does not establish the final nonfarm payrolls count to be released on Friday.</p><p><strong>What to watch:</strong> Bureau of Labor Statistics nonfarm payrolls release on Friday.</p>",
-        "slug": "private-sector-employment-grew-by-76-000-in-november-12fad4"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-        "source": "CNBC",
-        "published": "2026-12-02 13:21",
-        "title": "Lawmakers Question Nvidia CEO on Potential Export Control Violations",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "Representative Ro Khanna has raised concerns regarding whether Nvidia violated export control laws. The inquiry follows claims that company chips were smuggled into China.",
-        "market_impact": "Regulatory scrutiny",
-        "key_facts": [
-            "Rep. Ro Khanna requested information on whether the administration overlooked potential violations.",
-            "Claims suggest CEO Jensen Huang admitted to the smuggling of chips."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 148,
-        "analysis": "The central issue is the potential breach of export regulations concerning shipments to China. This could lead to increased oversight for Nvidia, though the snippet does not confirm any illegal actions occurred.",
-        "what_to_watch": "",
-        "content": "<p>The central issue is the potential breach of export regulations concerning shipments to China. This could lead to increased oversight for Nvidia, though the snippet does not confirm any illegal actions occurred.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "lawmakers-question-nvidia-ceo-on-potential-export-control-7ebe8a"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-02/warren-buffett-dodged-enron-investment-european-adviser-says",
-        "source": "Bloomberg",
-        "published": "2026-12-02 13:17",
-        "title": "Warren Buffett Declined Enron Investment, Adviser Recalls",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Warren Buffett reportedly chose not to invest in Enron before the energy company collapsed. This account was provided by an Italian investor who acted as his European adviser.",
-        "market_impact": "Historical context",
-        "key_facts": [
-            "The adviser served as Buffett's informal eyes and ears in Europe."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 207,
-        "analysis": "The anecdote illustrates Buffett's past investment decision-making process regarding a high-profile corporate failure. It provides no information on current market conditions or holdings.",
-        "what_to_watch": "",
-        "content": "<p>The anecdote illustrates Buffett&#x27;s past investment decision-making process regarding a high-profile corporate failure. It provides no information on current market conditions or holdings.</p>",
-        "slug": "warren-buffett-declined-enron-investment-adviser-recalls-919a3c"
     }
 ]

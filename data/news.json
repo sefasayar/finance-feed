@@ -1,5 +1,163 @@
 [
     {
+        "original_link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-07 21:11",
+        "title": "Nvidia shares decline amid 10-Q filing delay",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Nvidia's stock price fell following a delay in the company's quarterly financial filing. Market participants are awaiting further disclosures.",
+        "market_impact": "Increased volatility",
+        "key_facts": [
+            "Analysts are monitoring the situation for additional financial disclosures.",
+            "Wednesday is the extended deadline for the company to submit its filing."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 158,
+        "analysis": "The delay in the 10-Q filing has prompted investor concern regarding potential new risk factors. The impact on the company's long-term valuation remains unclear until the disclosures are released.",
+        "what_to_watch": "Nvidia's extended deadline for its quarterly filing on Wednesday.",
+        "content": "<p>The delay in the 10-Q filing has prompted investor concern regarding potential new risk factors. The impact on the company&#x27;s long-term valuation remains unclear until the disclosures are released.</p><p><strong>What to watch:</strong> Nvidia&#x27;s extended deadline for its quarterly filing on Wednesday.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "nvidia-shares-decline-amid-10-q-filing-delay-53b7d5"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-07/credit-spreads-not-blowing-out-newton-video",
+        "source": "Bloomberg",
+        "published": "2026-12-07 21:11",
+        "title": "Market strategist discusses 23-hour trading and AI trends",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Economic strategist Frances Newton reviewed the emergence of 23-hour trading sessions. The discussion also covered the current outlook for artificial intelligence investments.",
+        "market_impact": "Market sentiment shift",
+        "key_facts": [
+            "Frances Newton is the CIO at Tuttle Capital Management.",
+            "The discussion included the potential rebranding of the 'HALO' trade."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 284,
+        "analysis": "The commentary highlights ongoing structural changes in trading hours and evolving sentiment toward AI. The text does not provide a definitive outlook on the future performance of these sectors.",
+        "what_to_watch": "",
+        "content": "<p>The commentary highlights ongoing structural changes in trading hours and evolving sentiment toward AI. The text does not provide a definitive outlook on the future performance of these sectors.</p>",
+        "slug": "market-strategist-discusses-23-hour-trading-and-ai-trends-5c6b27"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-07/investors-seeking-income-turn-to-active-etfs-framsted-video",
+        "source": "Bloomberg",
+        "published": "2026-12-07 20:58",
+        "title": "Investors increasingly favor active ETFs for income",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Capital Group's Holly Framsted noted a growing investor preference for active exchange-traded funds. These products are being utilized to generate income.",
+        "market_impact": "Increased ETF inflows",
+        "key_facts": [
+            "Holly Framsted serves as head of global product strategy and development at Capital Group.",
+            "The discussion focused on the growth of active ETFs."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 199,
+        "analysis": "The shift toward active ETFs suggests a change in how investors seek yield in the current market environment. The text does not specify the scale of this growth or the specific funds involved.",
+        "what_to_watch": "",
+        "content": "<p>The shift toward active ETFs suggests a change in how investors seek yield in the current market environment. The text does not specify the scale of this growth or the specific funds involved.</p>",
+        "slug": "investors-increasingly-favor-active-etfs-for-income-7418f1"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
+        "source": "CNBC",
+        "published": "2026-12-07 20:42",
+        "title": "Federal Reserve faces challenges beyond upcoming rate hike",
+        "tag": "FED",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "The central bank is preparing for a potential interest rate increase. Future policy decisions may present greater complexity for officials.",
+        "market_impact": "Market uncertainty",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 82,
+        "analysis": "The upcoming interest rate decision is characterized as the most straightforward task for the Federal Reserve. The text does not specify what future challenges the central bank may encounter.",
+        "what_to_watch": "",
+        "content": "<p>The upcoming interest rate decision is characterized as the most straightforward task for the Federal Reserve. The text does not specify what future challenges the central bank may encounter.</p>",
+        "slug": "federal-reserve-faces-challenges-beyond-upcoming-rate-hike-280c6f"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-07 20:24",
+        "title": "Retirees report insufficient savings amid rising costs",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "A significant portion of retirees indicate they have not saved enough for their retirement needs. Increasing expenses are exacerbating financial pressure on this group.",
+        "market_impact": "Consumer spending pressure",
+        "key_facts": [
+            "35% of retirees reported saving much less than required.",
+            "Rising costs are negatively impacting the financial stability of retirees."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "analysis_not_specific_enough_to_source"
+        ],
+        "source_description_chars": 92,
+        "analysis": "The data suggests a widespread shortfall in retirement preparedness among a large segment of the population. The text does not establish how this trend will affect broader economic indicators.",
+        "what_to_watch": "",
+        "content": "<p>The data suggests a widespread shortfall in retirement preparedness among a large segment of the population. The text does not establish how this trend will affect broader economic indicators.</p>",
+        "slug": "retirees-report-insufficient-savings-amid-rising-costs-ce5e80"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+        "source": "CNBC",
+        "published": "2026-12-07 19:41",
+        "title": "Congress considers tighter export controls following Jensen Huang hearing",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "Lawmakers are evaluating the effectiveness of current export regulations. Investigations into Nvidia and its CEO are expanding.",
+        "market_impact": "Regulatory pressure",
+        "key_facts": [
+            "The Trump administration's management of export controls is a point of concern for Congress.",
+            "Congressional investigations into Nvidia and Jensen Huang are widening."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 143,
+        "analysis": "The focus on export controls highlights potential legislative scrutiny regarding international trade compliance. This could affect Nvidia's operations, though the specific outcomes of the investigations remain unknown.",
+        "what_to_watch": "",
+        "content": "<p>The focus on export controls highlights potential legislative scrutiny regarding international trade compliance. This could affect Nvidia&#x27;s operations, though the specific outcomes of the investigations remain unknown.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "congress-considers-tighter-export-controls-following-jensen-0cdabb"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+        "source": "CNBC",
+        "published": "2026-12-07 14:51",
+        "title": "Retail investors face potential risks as 24/7 trading nears",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "The financial industry is moving closer to offering round-the-clock stock market access. This shift introduces new considerations for individual participants.",
+        "market_impact": "Market structure change",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 111,
+        "analysis": "The transition toward continuous trading hours represents a significant change in market accessibility. The text does not detail the specific risks retail investors might encounter.",
+        "what_to_watch": "",
+        "content": "<p>The transition toward continuous trading hours represents a significant change in market accessibility. The text does not detail the specific risks retail investors might encounter.</p>",
+        "slug": "retail-investors-face-potential-risks-as-24-7-trading-nears-fceef4"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
         "source": "CNBC",
         "published": "2026-12-07 04:36",
@@ -109,6 +267,27 @@
             "MU"
         ],
         "slug": "micron-faces-downgrade-warning-over-memory-chip-exposure-ed768a"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
+        "source": "Bloomberg",
+        "published": "2026-12-06 23:32",
+        "title": "Gold prices dip as investors weigh Federal Reserve policy",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "Gold prices retreated after a three-day rally as equity markets lost momentum. Investors are evaluating the likelihood of further interest rate hikes.",
+        "market_impact": "Lower gold demand",
+        "key_facts": [
+            "Gold had experienced a three-day gain prior to this decline.",
+            "The price movement occurred as stocks lost momentum."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 178,
+        "analysis": "The decline in gold reflects investor caution ahead of the Federal Reserve's final meeting of the year. The text does not establish a direct causal link between the stock market's performance and gold's price movement.",
+        "what_to_watch": "The Federal Reserve's final meeting of the year.",
+        "content": "<p>The decline in gold reflects investor caution ahead of the Federal Reserve&#x27;s final meeting of the year. The text does not establish a direct causal link between the stock market&#x27;s performance and gold&#x27;s price movement.</p><p><strong>What to watch:</strong> The Federal Reserve&#x27;s final meeting of the year.</p>",
+        "slug": "gold-prices-dip-as-investors-weigh-federal-reserve-policy-d4c965"
     },
     {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
@@ -372,180 +551,5 @@
         "what_to_watch": "",
         "content": "<p>Breaches continue to expose sensitive medical records across various organizations despite ongoing business operations. This could increase regulatory scrutiny or security expenses for the healthcare industry, but the snippet does not detail the financial damages incurred.</p>",
         "slug": "healthcare-cyberattacks-threaten-sensitive-patient-records-e784cb"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/us-stocks-to-trade-nearly-24-hours-what-asian-investors-need-to-know",
-        "source": "Bloomberg",
-        "published": "2026-12-06 01:00",
-        "title": "US Stock Exchanges Move Toward Nearly 24-Hour Trading Access",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Major American exchanges are expanding their schedules to permit trading nearly around the clock. This shift aims to simplify direct market participation for Asian investors who historically faced timing barriers.",
-        "market_impact": "Boosts trading access",
-        "key_facts": [
-            "Asian investors previously had to work around Wall Street's hours or use alternative trading venues.",
-            "Investors in Asia historically utilized proxy bets via related Asian shares for US exposure."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 270,
-        "analysis": "The most relevant development is that major US exchanges are pushing trading hours to nearly 24 hours per day. This expansion may increase liquidity and participation from overseas market participants, though the text does not name which exchanges are leading the change or provide an exact rollout date.",
-        "what_to_watch": "",
-        "content": "<p>The most relevant development is that major US exchanges are pushing trading hours to nearly 24 hours per day. This expansion may increase liquidity and participation from overseas market participants, though the text does not name which exchanges are leading the change or provide an exact rollout date.</p>",
-        "slug": "us-stock-exchanges-move-toward-nearly-24-hour-trading-access-cf773d"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/iran-to-lose-all-oil-revenue-by-end-of-year-cia-chief-says",
-        "source": "Bloomberg",
-        "published": "2026-12-06 00:13",
-        "title": "CIA Director Projects Iran Oil Revenue to Cease by Year-End",
-        "tag": "COMMODITIES",
-        "sentiment": "BULLISH",
-        "ai_summary": "CIA Director John Ratcliffe stated that Iran's income from oil is set to drop to zero by the end of the year, which would mark a 47-year first. He indicated that this economic strain aims to compel Iranian leaders to yield to US demands.",
-        "market_impact": "Tightens oil supply",
-        "key_facts": [
-            "The loss of oil income would be Iran's first in 47 years.",
-            "The projected economic pressure is intended to push Iran's leadership to agree to US demands."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 233,
-        "analysis": "The primary fact is Ratcliffe's assertion that Iran will be stripped of all oil revenue by year-end due to heightened economic pressure. Such an outcome could reduce global petroleum supplies, though the text does not detail what specific enforcement mechanisms or policies will cause this cutoff.",
-        "what_to_watch": "",
-        "content": "<p>The primary fact is Ratcliffe&#x27;s assertion that Iran will be stripped of all oil revenue by year-end due to heightened economic pressure. Such an outcome could reduce global petroleum supplies, though the text does not detail what specific enforcement mechanisms or policies will cause this cutoff.</p>",
-        "slug": "cia-director-projects-iran-oil-revenue-to-cease-by-year-end-81bc83"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/china-s-top-fund-managers-pivot-beyond-ai-after-painful-reversal",
-        "source": "Bloomberg",
-        "published": "2026-12-06 00:00",
-        "title": "Top Chinese Fund Managers Diversify Holdings After AI Volatility",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Top-performing fund managers in China are broadening their portfolios beyond artificial intelligence following significant market swings. Even while diversifying, these managers continue to expect the technology to generate successful investments.",
-        "market_impact": "Portfolio diversification",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 169,
-        "analysis": "The pivotal detail is that prominent Chinese fund managers are actively spreading their bets outside of AI after a difficult year of booms and busts. This reallocation suggests shifting capital flows within Chinese equities, but the text does not identify specific sectors receiving the redirected funds or particular managers involved.",
-        "what_to_watch": "",
-        "content": "<p>The pivotal detail is that prominent Chinese fund managers are actively spreading their bets outside of AI after a difficult year of booms and busts. This reallocation suggests shifting capital flows within Chinese equities, but the text does not identify specific sectors receiving the redirected funds or particular managers involved.</p>",
-        "slug": "top-chinese-fund-managers-diversify-holdings-after-ai-377276"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-05/old-bitcoin-wallets-move-1-2-billion-rattling-crypto-market",
-        "source": "Bloomberg",
-        "published": "2026-12-05 16:00",
-        "title": "Transfer of $1.2 Billion in Dormant Bitcoin Roils Cryptocurrency Market",
-        "tag": "CRYPTO",
-        "sentiment": "BEARISH",
-        "ai_summary": "Some of the oldest existing Bitcoin addresses recently transferred roughly $1.2 billion worth of coins. The abrupt transfers have unsettled an asset class already coping with concerns regarding artificial intelligence risks.",
-        "market_impact": "crypto volatility",
-        "key_facts": [
-            "The crypto market was already under pressure from emerging artificial intelligence threats"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 202,
-        "analysis": "The primary catalyst is the unexpected movement of $1.2 billion worth of long-dormant Bitcoin. This could heighten near-term selling pressure and security questions in crypto markets, though the snippet does not identify the owner or the destination of the coins.",
-        "what_to_watch": "",
-        "content": "<p>The primary catalyst is the unexpected movement of $1.2 billion worth of long-dormant Bitcoin. This could heighten near-term selling pressure and security questions in crypto markets, though the snippet does not identify the owner or the destination of the coins.</p>",
-        "slug": "transfer-of-1-2-billion-in-dormant-bitcoin-roils-5f0511"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/05/bitcoin-ai-encryption-quantum-risk.html",
-        "source": "CNBC",
-        "published": "2026-12-05 15:23",
-        "title": "Bitcoin Drops Below $41,000 Amid Worries Over AI Cracking Encryption",
-        "tag": "CRYPTO",
-        "sentiment": "BEARISH",
-        "ai_summary": "The price of the digital token has fallen by 50% over the course of a single month. Continuing weekend pressure follows heightened concern that advancements in artificial intelligence could compromise its underlying security.",
-        "market_impact": "crypto selloff",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 159,
-        "analysis": "The central driver is the steep monthly decline driven by worries over AI threats to Bitcoin encryption. These concerns could continue weighing on cryptocurrency valuations, although the provided text does not confirm any verified security breaches.",
-        "what_to_watch": "",
-        "content": "<p>The central driver is the steep monthly decline driven by worries over AI threats to Bitcoin encryption. These concerns could continue weighing on cryptocurrency valuations, although the provided text does not confirm any verified security breaches.</p>",
-        "slug": "bitcoin-drops-below-41-000-amid-worries-over-ai-cracking-b61a4d"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-        "source": "CNBC",
-        "published": "2026-12-05 13:54",
-        "title": "Trump Signs Legislation Intended to Accelerate Federal Energy Permitting",
-        "tag": "ECONOMY",
-        "sentiment": "BULLISH",
-        "ai_summary": "President Donald Trump has enacted legislation designed to compress the timeline required for federal permitting of energy projects. The law is anticipated to provide advantages to specific commercial and consumer groups.",
-        "market_impact": "faster project approvals",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 147,
-        "analysis": "The primary fact is the enactment of a law aimed at shortening the federal permitting timeline for energy developments. This may accelerate project development for energy companies and customers, though the text does not identify which specific sectors or businesses will benefit.",
-        "what_to_watch": "",
-        "content": "<p>The primary fact is the enactment of a law aimed at shortening the federal permitting timeline for energy developments. This may accelerate project development for energy companies and customers, though the text does not identify which specific sectors or businesses will benefit.</p>",
-        "slug": "trump-signs-legislation-intended-to-accelerate-federal-4ddbfa"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/05/nvidia-ceo-huang-said-he-couldnt-recall-key-details-about-megaspeed.html",
-        "source": "CNBC",
-        "published": "2026-12-05 13:52",
-        "title": "Nvidia CEO Huang Repeatedly Claimed Lack of Recall on Megaspeed in Hearing",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Transcripts from a closed-door congressional hearing reveal that Nvidia's chief executive told House lawmakers he could not recall key facts regarding Megaspeed. During the session, he stated he did not recall nearly 140 times and answered that he did not know on more than 120 occasions.",
-        "market_impact": "scrutiny on Nvidia",
-        "key_facts": [
-            "Huang said 'I do not recall' nearly 140 times during the testimony",
-            "He answered 'I don't know' over 120 times according to the hearing transcripts"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 154,
-        "analysis": "The key detail is the CEO's frequent inability to provide specifics about Megaspeed during closed-door testimony before House lawmakers. This could attract further regulatory attention to Nvidia, but the snippet does not reveal the substance of the Megaspeed probe or any legal consequences.",
-        "what_to_watch": "",
-        "content": "<p>The key detail is the CEO&#x27;s frequent inability to provide specifics about Megaspeed during closed-door testimony before House lawmakers. This could attract further regulatory attention to Nvidia, but the snippet does not reveal the substance of the Megaspeed probe or any legal consequences.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "nvidia-ceo-huang-repeatedly-claimed-lack-of-recall-on-1011bb"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-05 13:31",
-        "title": "Fund Manager Focuses on Chokepoint Stocks for AI Infrastructure Buildout",
-        "tag": "TECH",
-        "sentiment": "BULLISH",
-        "ai_summary": "A portfolio manager is targeting four specific supply-chain stocks to navigate market volatility in the artificial intelligence sector. The selections encompass Taiwan Semiconductor Manufacturing Co. along with two lesser-known Japanese robotics firms.",
-        "market_impact": "focus on suppliers",
-        "key_facts": [
-            "The fund manager's approach targets physical AI infrastructure buildout"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 128,
-        "analysis": "The defining point is the fund manager's focus on essential physical component and robotics suppliers involved in AI infrastructure. This highlights investor attention on hardware bottlenecks, though the excerpt does not name the two Japanese firms or detail performance figures.",
-        "what_to_watch": "",
-        "content": "<p>The defining point is the fund manager&#x27;s focus on essential physical component and robotics suppliers involved in AI infrastructure. This highlights investor attention on hardware bottlenecks, though the excerpt does not name the two Japanese firms or detail performance figures.</p>",
-        "tickers": [
-            "TSM"
-        ],
-        "slug": "fund-manager-focuses-on-chokepoint-stocks-for-ai-26d1f1"
     }
 ]

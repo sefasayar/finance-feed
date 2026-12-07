@@ -1,5 +1,160 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
+        "source": "CNBC",
+        "published": "2026-12-07 04:36",
+        "title": "US Stock Exchanges Extend Hours to Attract Global Capital",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Competition for international investment is expanding beyond normal operating schedules. American bourses are pushing trading hours to accommodate participants in different regional time zones.",
+        "market_impact": "Expands market access",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 159,
+        "analysis": "Exchanges are broadening active hours to capture investment flows from international markets. This expansion may increase liquidity across varied time zones, though the snippet does not detail the exact operating schedule or targeted assets.",
+        "what_to_watch": "",
+        "content": "<p>Exchanges are broadening active hours to capture investment flows from international markets. This expansion may increase liquidity across varied time zones, though the snippet does not detail the exact operating schedule or targeted assets.</p>",
+        "slug": "us-stock-exchanges-extend-hours-to-attract-global-capital-020326"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-07/nyse-president-on-23-hour-trading-day-video",
+        "source": "Bloomberg",
+        "published": "2026-12-07 03:49",
+        "title": "NYSE President Discusses Launch of 23-Hour Overnight Trading",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "NYSE Group President Lynn Martin addressed Wall Street's new overnight trading session during an appearance on Bloomberg: The China Show. The extended schedule made its debut in Asia on Monday.",
+        "market_impact": "Lengthens trading hours",
+        "key_facts": [
+            "The overnight trading session debuted in Asia on a Monday.",
+            "Lynn Martin discussed the rollout on Bloomberg: The China Show with David Ingles and Yvonne Man."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 221,
+        "analysis": "The formal launch of a 23-hour trading schedule marks a structural change in how US equities are accessed globally. This development may influence trading volumes across international desks, though the snippet does not disclose volume metrics or user adoption rates.",
+        "what_to_watch": "",
+        "content": "<p>The formal launch of a 23-hour trading schedule marks a structural change in how US equities are accessed globally. This development may influence trading volumes across international desks, though the snippet does not disclose volume metrics or user adoption rates.</p>",
+        "slug": "nyse-president-discusses-launch-of-23-hour-overnight-trading-6ae856"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
+        "source": "CNBC",
+        "published": "2026-12-07 03:22",
+        "title": "Bitcoin Recovers Above $46,000 Following Encryption Panic Relief",
+        "tag": "CRYPTO",
+        "sentiment": "BULLISH",
+        "ai_summary": "The digital token rebounded over the $46,000 threshold after artificial intelligence research labs alleviated market worries regarding encryption. Market analysts anticipate potential volatile conditions following a prior drop to historic oversold conditions.",
+        "market_impact": "Relief rally seen",
+        "key_facts": [
+            "The token previously dropped to its most oversold levels on record.",
+            "Analysts forecast a short-term relief rally accompanied by choppy trading."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 135,
+        "analysis": "Bitcoin's bounce was supported by reassuring statements from AI labs and a technical rebound from historic oversold conditions. The recovery may offer temporary support for digital assets, though the snippet does not guarantee lasting upside or specify which AI labs intervened.",
+        "what_to_watch": "",
+        "content": "<p>Bitcoin&#x27;s bounce was supported by reassuring statements from AI labs and a technical rebound from historic oversold conditions. The recovery may offer temporary support for digital assets, though the snippet does not guarantee lasting upside or specify which AI labs intervened.</p>",
+        "slug": "bitcoin-recovers-above-46-000-following-encryption-panic-249648"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+        "source": "CNBC",
+        "published": "2026-12-07 02:47",
+        "title": "US Disables Tanker Attempting to Breach Iran Blockade",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "American forces incapacitated a commercial vessel that sought to bypass a blockade on Iranian ports. The move occurred while Gulf mediators faced difficulties restarting stalled peace negotiations.",
+        "market_impact": "Raises supply risk",
+        "key_facts": [
+            "The disabled vessel was a commercial tanker attempting to enter Iranian ports."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 148,
+        "analysis": "The disabling of a commercial tanker highlights rising security tensions around Iranian shipping routes. Heightened friction may disrupt maritime logistics and pressure energy markets, but the text does not reveal the tanker's flag or the status of regional shipping traffic.",
+        "what_to_watch": "",
+        "content": "<p>The disabling of a commercial tanker highlights rising security tensions around Iranian shipping routes. Heightened friction may disrupt maritime logistics and pressure energy markets, but the text does not reveal the tanker&#x27;s flag or the status of regional shipping traffic.</p>",
+        "slug": "us-disables-tanker-attempting-to-breach-iran-blockade-82f24d"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-07 02:37",
+        "title": "Micron Faces Downgrade Warning Over Memory Chip Exposure",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "Bernstein cautioned that Micron Technology's competitive position in the memory-chip sector could reverse. The company's significant reliance on traditional dynamic random-access memory risks shifting from an asset to a headwind.",
+        "market_impact": "Pressures Micron stock",
+        "key_facts": [
+            "Micron has held a relatively high exposure to conventional dynamic random-access memory.",
+            "That exposure had previously worked in the semiconductor company's favor."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 169,
+        "analysis": "Bernstein highlighted that Micron's strong exposure to standard dynamic random-access memory may soon turn into a strategic disadvantage. This shift could weigh on the company's valuation, though the snippet does not specify when this change may materialize.",
+        "what_to_watch": "",
+        "content": "<p>Bernstein highlighted that Micron&#x27;s strong exposure to standard dynamic random-access memory may soon turn into a strategic disadvantage. This shift could weigh on the company&#x27;s valuation, though the snippet does not specify when this change may materialize.</p>",
+        "tickers": [
+            "MU"
+        ],
+        "slug": "micron-faces-downgrade-warning-over-memory-chip-exposure-ed768a"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
+        "source": "Bloomberg",
+        "published": "2026-12-06 23:03",
+        "title": "Crude Oil Advances as Middle East Tensions Threaten Supply",
+        "tag": "COMMODITIES",
+        "sentiment": "BULLISH",
+        "ai_summary": "Crude prices climbed, reversing a preceding two-day slide amid persistent regional fighting. Escalating friction in the Middle East has generated worries over potential interruptions to global crude deliveries.",
+        "market_impact": "Lifts crude prices",
+        "key_facts": [
+            "The gain followed a two-day price decline for oil.",
+            "Market participants are concerned that Middle East hostilities could escalate and disrupt supplies."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 141,
+        "analysis": "Ongoing conflict in the Middle East is driving fears that regional hostilities could impair the flow of crude supplies. These concerns may sustain upward price pressure on energy benchmarks, though the snippet does not state the scale of the price rise or specific supply disruptions.",
+        "what_to_watch": "",
+        "content": "<p>Ongoing conflict in the Middle East is driving fears that regional hostilities could impair the flow of crude supplies. These concerns may sustain upward price pressure on energy benchmarks, though the snippet does not state the scale of the price rise or specific supply disruptions.</p>",
+        "slug": "crude-oil-advances-as-middle-east-tensions-threaten-supply-e9ab1d"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
+        "source": "Bloomberg",
+        "published": "2026-12-06 23:00",
+        "title": "Wall Street Launches 23-Hour Trading Session Across Asia",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "US exchanges inaugurated an overnight trading system that allows Asian participants to trade during their local business day. The 23-hour setup marks the first time investors in the region can access major American bourses during standard local hours.",
+        "market_impact": "Expands Asian access",
+        "key_facts": [
+            "The overnight session started on Monday in the Asia region.",
+            "Asian investors can now buy and sell US shares during their regular business hours."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 212,
+        "analysis": "Enabling Asian investors to transact US shares during their regular working day removes historical time-zone constraints. This availability could support liquidity for American shares overseas, but the snippet does not identify which specific equities or brokerages are participating.",
+        "what_to_watch": "",
+        "content": "<p>Enabling Asian investors to transact US shares during their regular working day removes historical time-zone constraints. This availability could support liquidity for American shares overseas, but the snippet does not identify which specific equities or brokerages are participating.</p>",
+        "slug": "wall-street-launches-23-hour-trading-session-across-asia-9062f2"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
         "source": "Bloomberg",
         "published": "2026-12-06 22:12",
@@ -392,176 +547,5 @@
             "TSM"
         ],
         "slug": "fund-manager-focuses-on-chokepoint-stocks-for-ai-26d1f1"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/05/ai-job-market-hiring-workplace-changes.html",
-        "source": "CNBC",
-        "published": "2026-12-05 13:00",
-        "title": "AI Transforms Labor Dynamics Without Triggering Massive Job Cuts",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Artificial intelligence has avoided sparking widespread American joblessness so far according to recent data. However, the technology is reshaping recruitment processes, career searches, and daily employee tasks.",
-        "market_impact": "Neutral labor effect",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 128,
-        "analysis": "The data indicates that AI is shifting workplace responsibilities and hiring methods rather than causing mass unemployment. This suggests companies may adapt workflows around AI tools, though the text does not quantify the specific industries most affected.",
-        "what_to_watch": "",
-        "content": "<p>The data indicates that AI is shifting workplace responsibilities and hiring methods rather than causing mass unemployment. This suggests companies may adapt workflows around AI tools, though the text does not quantify the specific industries most affected.</p>",
-        "slug": "ai-transforms-labor-dynamics-without-triggering-massive-job-568315"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
-        "source": "CNBC",
-        "published": "2026-12-05 12:00",
-        "title": "Jensen Huang's Washington Troubles Raise Concerns for Open-Source AI",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "Nvidia chief executive Jensen Huang has faced criticism in Washington, unsettling developers within the open-source artificial intelligence sector. Community members now express worry about the broader path forward for open-source AI technology.",
-        "market_impact": "Open-source AI concerns",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 131,
-        "analysis": "The central issue is the reported scandal and political difficulties facing Huang, who has historically served as a champion of open-source AI. This could cloud regulatory prospects for open-source AI, though the text leaves unclear what specific scandal occurred or what formal actions Washington may take.",
-        "what_to_watch": "",
-        "content": "<p>The central issue is the reported scandal and political difficulties facing Huang, who has historically served as a champion of open-source AI. This could cloud regulatory prospects for open-source AI, though the text leaves unclear what specific scandal occurred or what formal actions Washington may take.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "jensen-huang-s-washington-troubles-raise-concerns-for-open-8b4d2f"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers",
-        "source": "Bloomberg",
-        "published": "2026-12-05 03:15",
-        "title": "Bank of America Sees Financial Firm Influx Sustaining Miami Office Tower Growth",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "A senior executive at the bank anticipates sustained financial sector expansion in Miami across the coming years. The city has seen strong interest from hedge funds and asset managers since the pandemic.",
-        "market_impact": "Miami real estate watch",
-        "key_facts": [
-            "The growth trend has attracted hedge funds and asset managers since the pandemic.",
-            "The outlook comes from Bank of America executive Kiremidjian.",
-            "New towers are expected to be filled in the coming years."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 208,
-        "analysis": "The core observation is Bank of America's assessment that finance-driven commercial growth in Miami will persist beyond its post-pandemic boom. This suggests ongoing local leasing demand from asset managers and hedge funds, though the snippet does not disclose specific absorption rates or square footage figures.",
-        "what_to_watch": "",
-        "content": "<p>The core observation is Bank of America&#x27;s assessment that finance-driven commercial growth in Miami will persist beyond its post-pandemic boom. This suggests ongoing local leasing demand from asset managers and hedge funds, though the snippet does not disclose specific absorption rates or square footage figures.</p>",
-        "tickers": [
-            "BAC"
-        ],
-        "slug": "bank-of-america-sees-financial-firm-influx-sustaining-miami-c76af5"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/jensen-huang-said-i-do-not-recall-more-than-100-times-in-house-testimony-and-other-new-takeaways-3fbb2560?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-05 03:07",
-        "title": "House Releases Nvidia CEO Testimony Transcript Following Delayed Company Filing",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "A transcript of the chief executive's closed-door testimony was published immediately after the firm acknowledged postponing a key filing. In the released remarks, the chief executive detailed the reasons for ending contact with Alice Huang.",
-        "market_impact": "Nvidia volatility elevates",
-        "key_facts": [
-            "The hearing was conducted behind closed doors.",
-            "The CEO explained why he severed contact with Alice Huang.",
-            "Nvidia acknowledged a delay in submitting a key regulatory filing."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 99,
-        "analysis": "The notable development is the swift public disclosure of the congressional testimony immediately after the company confirmed the delay of a key filing. This points to ongoing regulatory and legal scrutiny around the CEO and company reporting, though the transcript's full legal repercussions are not specified.",
-        "what_to_watch": "",
-        "content": "<p>The notable development is the swift public disclosure of the congressional testimony immediately after the company confirmed the delay of a key filing. This points to ongoing regulatory and legal scrutiny around the CEO and company reporting, though the transcript&#x27;s full legal repercussions are not specified.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "house-releases-nvidia-ceo-testimony-transcript-following-6a420f"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/you-will-soon-be-able-to-trade-stocks-almost-all-day-long-what-to-know-about-the-new-23-5-trading-ed3cc239?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-05 02:02",
-        "title": "Nasdaq and NYSE Arca to Expand Stock Trading to 23 Hours on Weekdays",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The major stock exchanges are introducing an overnight trading window that extends market access across 23 hours a day, five days a week. The new framework will permit retail and institutional market participants to execute trades almost continuously.",
-        "market_impact": "Market access expands",
-        "key_facts": [
-            "Trading will run for 23 hours five days a week.",
-            "An overnight session is being added by both Nasdaq and NYSE Arca."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 81,
-        "analysis": "The most significant detail is the joint move by Nasdaq and NYSE Arca to introduce an overnight session covering 23 hours of daily trading. This shift will alter equity market structure and round-the-clock trading access, though the snippet does not detail the official launch date or expected volume.",
-        "what_to_watch": "",
-        "content": "<p>The most significant detail is the joint move by Nasdaq and NYSE Arca to introduce an overnight session covering 23 hours of daily trading. This shift will alter equity market structure and round-the-clock trading access, though the snippet does not detail the official launch date or expected volume.</p>",
-        "slug": "nasdaq-and-nyse-arca-to-expand-stock-trading-to-23-hours-on-06df6c"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
-        "source": "CNBC",
-        "published": "2026-12-04 22:49",
-        "title": "Nvidia CEO Jensen Huang Scheduled for House Intelligence Testimony on Dec. 10",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "The executive faces scrutiny regarding a reported affair with an executive at Megaspeed, who is suspected of being a Chinese spy. The related entity Megaspeed is identified as a customer of the chipmaker.",
-        "market_impact": "Nvidia shares pressured",
-        "key_facts": [
-            "The individual involved was an executive at Megaspeed.",
-            "Megaspeed is a customer of Nvidia."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 147,
-        "analysis": "The central issue is the scheduled congressional inquiry into the CEO's interactions with an executive of a customer company suspected of espionage. This development introduces headline and governance risks for Nvidia, though the snippet does not detail any formal findings or operational penalties.",
-        "what_to_watch": "Watch for Jensen Huang's testimony before the House Intelligence committee on Dec. 10.",
-        "content": "<p>The central issue is the scheduled congressional inquiry into the CEO&#x27;s interactions with an executive of a customer company suspected of espionage. This development introduces headline and governance risks for Nvidia, though the snippet does not detail any formal findings or operational penalties.</p><p><strong>What to watch:</strong> Watch for Jensen Huang&#x27;s testimony before the House Intelligence committee on Dec. 10.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "nvidia-ceo-jensen-huang-scheduled-for-house-intelligence-fe8f1a"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
-        "source": "Bloomberg",
-        "published": "2026-12-04 21:54",
-        "title": "Nvidia Delays Quarterly SEC Filing Citing Internal Control Weaknesses",
-        "tag": "EARNINGS",
-        "sentiment": "BEARISH",
-        "ai_summary": "The semiconductor maker failed to submit its scheduled quarterly report to regulators over concerns regarding internal financial controls. The delay deepens existing corporate governance scrutiny facing the chief executive.",
-        "market_impact": "Nvidia shares drop",
-        "key_facts": [
-            "Concerns involve material weaknesses in internal controls.",
-            "The filing had been long-awaited before being delayed.",
-            "The setback widens an ongoing crisis surrounding Chief Executive Officer Jensen Huang."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 200,
-        "analysis": "The primary operational fact is Nvidia's delay of its quarterly filing because of identified material weaknesses in internal controls. This signals potential accounting or reporting issues within the firm, though the snippet does not establish whether any prior financial statements will require restatement.",
-        "what_to_watch": "",
-        "content": "<p>The primary operational fact is Nvidia&#x27;s delay of its quarterly filing because of identified material weaknesses in internal controls. This signals potential accounting or reporting issues within the firm, though the snippet does not establish whether any prior financial statements will require restatement.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "nvidia-delays-quarterly-sec-filing-citing-internal-control-9588e3"
     }
 ]

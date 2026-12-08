@@ -1,5 +1,185 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-08/schroders-boyden-on-investor-demand-for-alts-in-401-k-s-video",
+        "source": "Bloomberg",
+        "published": "2026-12-08 22:49",
+        "title": "Labor Rule Could Open Retirement Plans to Private Markets, Schroders Says",
+        "tag": "ECONOMY",
+        "sentiment": "BULLISH",
+        "ai_summary": "Deb Boyden of Schroders stated that a Department of Labor rule could enable workplace retirement accounts to include private-market investments. A company survey showed that 52% of defined contribution plan participants now seek access to private assets.",
+        "market_impact": "Alternative asset inflow",
+        "key_facts": [
+            "Retirement plan interest in private markets increased from 36% two years ago and 45% last year.",
+            "Permissible private-market investments could include private credit and infrastructure."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 487,
+        "analysis": "A regulatory shift by the Labor Department opens a path for workplace retirement plans to allocate into alternative investments amid rising participant demand. The snippet does not clarify the timeline for adoption by employers or which specific fund structures will qualify.",
+        "what_to_watch": "",
+        "content": "<p>A regulatory shift by the Labor Department opens a path for workplace retirement plans to allocate into alternative investments amid rising participant demand. The snippet does not clarify the timeline for adoption by employers or which specific fund structures will qualify.</p>",
+        "slug": "labor-rule-could-open-retirement-plans-to-private-markets-3474cd"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+        "source": "CNBC",
+        "published": "2026-12-08 22:40",
+        "title": "Lululemon to Stop Selling Footwear and Cut Staff as Sales Decline",
+        "tag": "EARNINGS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Lululemon announced Tuesday that it will exit the footwear market and lay off staff dedicated to that division. The operational shift arrives alongside a reported decrease in company sales.",
+        "market_impact": "Negative brand impact",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 123,
+        "analysis": "Lululemon is shutting down its footwear line and cutting related staff following a downturn in overall sales. The provided text does not disclose the financial costs of the closure or the magnitude of the sales decline.",
+        "what_to_watch": "",
+        "content": "<p>Lululemon is shutting down its footwear line and cutting related staff following a downturn in overall sales. The provided text does not disclose the financial costs of the closure or the magnitude of the sales decline.</p>",
+        "tickers": [
+            "LULU"
+        ],
+        "slug": "lululemon-to-stop-selling-footwear-and-cut-staff-as-sales-849bbd"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-08/jen-warns-ai-puts-china-on-path-toward-3-trillion-trade-surplus",
+        "source": "Bloomberg",
+        "published": "2026-12-08 22:40",
+        "title": "Analyst Warns Artificial Intelligence Could Expand China's Trade Surplus",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Stephen Jen warned that the artificial intelligence boom could elevate China to economic dominance alongside the United States. He noted that this development could drive Beijing's trade surplus toward $3 trillion and worsen international trade frictions.",
+        "market_impact": "Geopolitical trade risk",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 219,
+        "analysis": "The assessment projects that AI leadership could lift China's trade surplus to nearly $3 trillion while worsening existing international tensions. The snippet does not outline the timeframe for this surplus projection or provide the economic methodology behind the estimate.",
+        "what_to_watch": "",
+        "content": "<p>The assessment projects that AI leadership could lift China&#x27;s trade surplus to nearly $3 trillion while worsening existing international tensions. The snippet does not outline the timeframe for this surplus projection or provide the economic methodology behind the estimate.</p>",
+        "slug": "analyst-warns-artificial-intelligence-could-expand-china-s-d3fbd6"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+        "source": "CNBC",
+        "published": "2026-12-08 22:38",
+        "title": "Chinese Executive Charged With Scheme to Illegally Divert Nvidia GPUs",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "A Chinese chief executive has been federally indicted in New York for allegedly conspiring to redirect Nvidia technology to China. This action marks the first known criminal prosecution regarding the diversion of Nvidia GPUs to Chinese entities.",
+        "market_impact": "Export scrutiny reinforced",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 137,
+        "analysis": "The prosecution represents the first criminal case addressing the illicit diversion of Nvidia graphics processors to China. This underscores strict enforcement of tech export controls, though the snippet does not allege wrongdoing by Nvidia itself.",
+        "what_to_watch": "",
+        "content": "<p>The prosecution represents the first criminal case addressing the illicit diversion of Nvidia graphics processors to China. This underscores strict enforcement of tech export controls, though the snippet does not allege wrongdoing by Nvidia itself.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "chinese-executive-charged-with-scheme-to-illegally-divert-8433b2"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-08/bmo-us-president-on-4q-fed-preview-bank-outlook-video",
+        "source": "Bloomberg",
+        "published": "2026-12-08 22:28",
+        "title": "BMO US Reports Strong Momentum With Rising Revenue and ROE Gains",
+        "tag": "EARNINGS",
+        "sentiment": "BULLISH",
+        "ai_summary": "BMO US completed the year with 7% annual revenue growth and a 5% increase in commercial lending, according to division president Aron Levine. The unit also expanded its return on equity by 120 basis points to 10.4% alongside higher core operating deposits.",
+        "market_impact": "Strong bank earnings",
+        "key_facts": [
+            "Commercial and industrial lending pipelines are broader across regions and industries compared to last year.",
+            "Corporate borrowers are currently evaluating capital expenditures for hiring, expansion, and equipment."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 530,
+        "analysis": "Lending growth of 5% and a 120-basis-point increase in ROE indicate solid commercial banking momentum across the U.S. franchise. The text does not reveal overall net income or verify whether prospective client capital expenditures will translate into finalized loans.",
+        "what_to_watch": "",
+        "content": "<p>Lending growth of 5% and a 120-basis-point increase in ROE indicate solid commercial banking momentum across the U.S. franchise. The text does not reveal overall net income or verify whether prospective client capital expenditures will translate into finalized loans.</p>",
+        "tickers": [
+            "BMO"
+        ],
+        "slug": "bmo-us-reports-strong-momentum-with-rising-revenue-and-roe-cd1225"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-08 22:26",
+        "title": "Micron Preparing Major Stock Buyback, Melius Analyst Reports",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Melius analyst Ben Reitzes stated that Micron is planning an unprecedented stock repurchase push. Reitzes suggested that Micron's valuation could expand enough to lift the stock by 80% over the next two years.",
+        "market_impact": "Analyst optimism",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 131,
+        "analysis": "An analyst asserts that Micron is setting up a record share buyback that could support substantial valuation upside. However, the claim reflects analyst expectations rather than a confirmed corporate announcement or an authorized repurchase authorization from Micron.",
+        "what_to_watch": "",
+        "content": "<p>An analyst asserts that Micron is setting up a record share buyback that could support substantial valuation upside. However, the claim reflects analyst expectations rather than a confirmed corporate announcement or an authorized repurchase authorization from Micron.</p>",
+        "tickers": [
+            "MU"
+        ],
+        "slug": "micron-preparing-major-stock-buyback-melius-analyst-reports-04f59d"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-08 22:24",
+        "title": "SpaceX Set for Major Share Unlock as Lockup Period Concludes",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Hundreds of millions of SpaceX shares will become eligible for trading on Tuesday upon lockup expiration. An analyst noted that recent drops in share prices could curb aggressive selling by existing holders.",
+        "market_impact": "Potential share dilution",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 157,
+        "analysis": "The expiration frees hundreds of millions of previously restricted SpaceX shares for active market trading. The snippet does not indicate the current valuation of the equity or whether holders actually intend to liquidate positions.",
+        "what_to_watch": "",
+        "content": "<p>The expiration frees hundreds of millions of previously restricted SpaceX shares for active market trading. The snippet does not indicate the current valuation of the equity or whether holders actually intend to liquidate positions.</p>",
+        "slug": "spacex-set-for-major-share-unlock-as-lockup-period-concludes-6da034"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-08 22:20",
+        "title": "DOJ Indicts Three Non-Employees for Smuggling Nvidia Chips to China",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "The Justice Department filed charges against three individuals accused of illegally transporting restricted Nvidia chips to China. Authorities confirmed that none of the three charged individuals were employees of the semiconductor company.",
+        "market_impact": "Chip enforcement ongoing",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 203,
+        "analysis": "Federal authorities charged three outside actors with violating export restrictions on Nvidia chips. The action clarifies that internal Nvidia staff were not implicated, though the text does not detail any direct operational repercussions for the chipmaker.",
+        "what_to_watch": "",
+        "content": "<p>Federal authorities charged three outside actors with violating export restrictions on Nvidia chips. The action clarifies that internal Nvidia staff were not implicated, though the text does not detail any direct operational repercussions for the chipmaker.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "doj-indicts-three-non-employees-for-smuggling-nvidia-chips-7e84b9"
+    },
+    {
         "original_link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "published": "2026-12-07 21:11",
@@ -379,177 +559,5 @@
             "NVDA"
         ],
         "slug": "attorney-general-says-probe-continues-but-no-crime-found-by-48638c"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net",
-        "source": "Bloomberg",
-        "published": "2026-12-06 19:53",
-        "title": "Bond Investors Show Widest Disagreement on Fed Rates Since 2023",
-        "tag": "FED",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Bond traders heading into a new year are experiencing their deepest division over the future path of US interest rates since 2023. The split stems from growing uncertainty over whether the Federal Reserve can lower inflation without causing an economic downturn.",
-        "market_impact": "Elevates rate uncertainty",
-        "key_facts": [
-            "Division among bond traders regarding rate trajectory is at its highest level entering a new year since 2023."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 227,
-        "analysis": "The critical takeaway is that bond market participants are sharply divided over the path of US policy rates heading into a new year, reaching divergence unseen since 2023. This division highlights concerns over the Fed balancing inflation control against recession risks, but the text does not indicate what rate path traders expect.",
-        "what_to_watch": "",
-        "content": "<p>The critical takeaway is that bond market participants are sharply divided over the path of US policy rates heading into a new year, reaching divergence unseen since 2023. This division highlights concerns over the Fed balancing inflation control against recession risks, but the text does not indicate what rate path traders expect.</p>",
-        "slug": "bond-investors-show-widest-disagreement-on-fed-rates-since-d2fb4f"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/slovenians-reject-plan-to-ease-tax-burden-on-richest-citizens",
-        "source": "Bloomberg",
-        "published": "2026-12-06 19:26",
-        "title": "Slovenian Voters Reject Measure to Lower Taxes on Wealthiest Citizens",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Voters in Slovenia rejected a proposal that would have lowered taxes and social contributions for wealthier citizens. The outcome marks a political setback for Prime Minister Janez Jansa's legislative program.",
-        "market_impact": "Fiscal policy setback",
-        "key_facts": [
-            "The referendum outcome deals a blow to Prime Minister Janez Jansa's central agenda."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 174,
-        "analysis": "The core fact is that voters defeated a plan designed to reduce tax and social contributions for higher-income individuals. This result prevents an easing of wealthy tax burdens in Slovenia, though the text does not detail any wider macroeconomic effects.",
-        "what_to_watch": "",
-        "content": "<p>The core fact is that voters defeated a plan designed to reduce tax and social contributions for higher-income individuals. This result prevents an easing of wealthy tax burdens in Slovenia, though the text does not detail any wider macroeconomic effects.</p>",
-        "slug": "slovenian-voters-reject-measure-to-lower-taxes-on-f4472f"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-06 17:32",
-        "title": "Stock Trading Expands to 23 Hours as Overnight Markets Grow",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Trading is extending to 23 hours as overnight market access develops for participants. The report examines how extended trading is currently functioning for individual retail investors.",
-        "market_impact": "Lengthens trading windows",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 118,
-        "analysis": "The key detail is the lengthening of the trading window to 23 hours for retail investors. This could alter how individual investors interact with overnight liquidity, but the snippet does not provide performance metrics or trading volume data.",
-        "what_to_watch": "",
-        "content": "<p>The key detail is the lengthening of the trading window to 23 hours for retail investors. This could alter how individual investors interact with overnight liquidity, but the snippet does not provide performance metrics or trading volume data.</p>",
-        "slug": "stock-trading-expands-to-23-hours-as-overnight-markets-grow-f65949"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/06/nasdaq-nyse-arca-23-5-trading.html",
-        "source": "CNBC",
-        "published": "2026-12-06 14:19",
-        "title": "US Exchanges Launch 23/5 Equity Trading to Deepen Continuous Market Access",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Nasdaq and NYSE Arca are introducing overnight sessions that start Sunday at 9 p.m. ET. The change allows equities to trade 23 hours a day, five days a week as competition to attract liquidity rises.",
-        "market_impact": "Expands trading hours",
-        "key_facts": [
-            "New sessions launch on Sunday at 9 p.m. ET."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 131,
-        "analysis": "The critical detail is that two major US exchanges are formally extending equity access to 23 hours a day starting at 9 p.m. ET on Sundays. This may shift how overnight liquidity is handled across platforms, but the snippet does not provide volume expectations or specific operational effects.",
-        "what_to_watch": "",
-        "content": "<p>The critical detail is that two major US exchanges are formally extending equity access to 23 hours a day starting at 9 p.m. ET on Sundays. This may shift how overnight liquidity is handled across platforms, but the snippet does not provide volume expectations or specific operational effects.</p>",
-        "slug": "us-exchanges-launch-23-5-equity-trading-to-deepen-e7fa91"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/china-regulator-pushes-return-of-19-6-billion-yuan-in-firm-funds",
-        "source": "Bloomberg",
-        "published": "2026-12-06 10:47",
-        "title": "China Forces Return of 19.6 Billion Yuan in Misused Corporate Funds",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "The Chinese securities watchdog compelled key shareholders across 37 publicly traded entities to repay over 19.6 billion yuan ($2.9 billion) this year. The action comes amid broader efforts by officials to tighten corporate governance rules.",
-        "market_impact": "Improved corporate governance",
-        "key_facts": [
-            "The enforcement targeted improperly used funds across 37 listed companies."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 244,
-        "analysis": "The regulator recovered over 19.6 billion yuan of improperly allocated capital from major shareholders across 37 listed businesses. This demonstrates stricter regulatory enforcement on domestic balance sheets, but the report does not indicate which specific firms were involved.",
-        "what_to_watch": "",
-        "content": "<p>The regulator recovered over 19.6 billion yuan of improperly allocated capital from major shareholders across 37 listed businesses. This demonstrates stricter regulatory enforcement on domestic balance sheets, but the report does not indicate which specific firms were involved.</p>",
-        "slug": "china-forces-return-of-19-6-billion-yuan-in-misused-9cea3e"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html",
-        "source": "CNBC",
-        "published": "2026-12-06 10:24",
-        "title": "OpenAI and Anthropic Accelerate Work to Defend Internet Cryptography",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Researchers at the two artificial intelligence developers discovered flaws in internet-protecting cryptographic systems while evaluating unreleased models. Both companies are now speeding up measures to guard against potential cyberattacks stemming from these vulnerabilities.",
-        "market_impact": "Cybersecurity focus",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 146,
-        "analysis": "The critical revelation is that tests on unreleased AI models exposed vulnerabilities in standard internet cryptographic systems. This could prompt greater collaboration or defensive measures across the tech sector, although the text does not describe the specific methods needed to patch the weaknesses.",
-        "what_to_watch": "",
-        "content": "<p>The critical revelation is that tests on unreleased AI models exposed vulnerabilities in standard internet cryptographic systems. This could prompt greater collaboration or defensive measures across the tech sector, although the text does not describe the specific methods needed to patch the weaknesses.</p>",
-        "slug": "openai-and-anthropic-accelerate-work-to-defend-internet-fc008f"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/uk-homebuilder-selloff-nets-short-sellers-192-million-in-a-week",
-        "source": "Bloomberg",
-        "published": "2026-12-06 09:50",
-        "title": "UK Homebuilder Decline Yields £192 Million for Short Sellers in One Week",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Bearish investors secured £192 million in gains over seven days as shares across the UK housing construction industry fell sharply. The downturn was fueled by a series of corporate warnings and deepening unease regarding the broader housing market.",
-        "market_impact": "Homebuilders under pressure",
-        "key_facts": [
-            "A series of company warnings weighed heavily on the sector.",
-            "Mounting concerns regarding the housing market contributed to the selloff."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 165,
-        "analysis": "Short sellers realized £192 million in profit after a wave of company warnings pressured the UK homebuilder sector. This indicates elevated operational and demand risks for builders, though the snippet does not state which homebuilders issued warnings.",
-        "what_to_watch": "",
-        "content": "<p>Short sellers realized £192 million in profit after a wave of company warnings pressured the UK homebuilder sector. This indicates elevated operational and demand risks for builders, though the snippet does not state which homebuilders issued warnings.</p>",
-        "slug": "uk-homebuilder-decline-yields-192-million-for-short-sellers-cd3926"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html",
-        "source": "CNBC",
-        "published": "2026-12-06 06:00",
-        "title": "Healthcare Cyberattacks Threaten Sensitive Patient Records",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "Cyber incidents this year have targeted a broad range of medical organizations including pharmaceutical firms and fertility clinics. These breaches frequently expose private patient documentation even while daily business operations continue uninterrupted.",
-        "market_impact": "Healthcare security concerns",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 160,
-        "analysis": "Breaches continue to expose sensitive medical records across various organizations despite ongoing business operations. This could increase regulatory scrutiny or security expenses for the healthcare industry, but the snippet does not detail the financial damages incurred.",
-        "what_to_watch": "",
-        "content": "<p>Breaches continue to expose sensitive medical records across various organizations despite ongoing business operations. This could increase regulatory scrutiny or security expenses for the healthcare industry, but the snippet does not detail the financial damages incurred.</p>",
-        "slug": "healthcare-cyberattacks-threaten-sensitive-patient-records-e784cb"
     }
 ]

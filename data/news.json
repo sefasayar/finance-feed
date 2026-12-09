@@ -1,5 +1,167 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+        "source": "CNBC",
+        "published": "2026-12-09 08:47",
+        "title": "FBI Warns AI Tools Allow Hackers to Launch Attacks Within Hours",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Cybercriminals are increasingly leveraging artificial intelligence to execute intrusions in less than three hours. An FBI official stressed the critical need for automated defensive measures to counter accelerated attack speeds.",
+        "market_impact": "Cybersecurity demand watch",
+        "key_facts": [
+            "Attacks can now be launched in under three hours due to artificial intelligence.",
+            "FBI Cyber Division Deputy Assistant Director Jason Bilnoski stated defenses must operate at machine speed."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 142,
+        "analysis": "Rapid attack deployment driven by AI is identified as a rising threat requiring machine-speed security responses. This dynamic could encourage greater corporate cybersecurity spending, but the snippet does not measure specific commercial impact or identify targeted sectors.",
+        "what_to_watch": "",
+        "content": "<p>Rapid attack deployment driven by AI is identified as a rising threat requiring machine-speed security responses. This dynamic could encourage greater corporate cybersecurity spending, but the snippet does not measure specific commercial impact or identify targeted sectors.</p>",
+        "slug": "fbi-warns-ai-tools-allow-hackers-to-launch-attacks-within-9fe289"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-09/aware-super-ceo-urges-selective-data-center-investment-video",
+        "source": "Bloomberg",
+        "published": "2026-12-09 08:38",
+        "title": "Aware Super Pursues Long-Term Data Center and AI Investments",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "The chief executive of Aware Super advocated for a disciplined and selective strategy regarding artificial intelligence and cloud facilities. The fund treats data center assets as multi-year holdings rather than short-term trading opportunities.",
+        "market_impact": "Disciplined capital allocation",
+        "key_facts": [
+            "Deanne Stewart noted that the fund views data centers as long-term investments rather than multi-year trades.",
+            "The comments were delivered ahead of the Bloomberg Women, Money & Power conference in London."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 390,
+        "analysis": "Aware Super's commitment emphasizes long-term institutional capital deployment in cloud and data infrastructure. This highlights sustained investment interest, but the text does not disclose any specific target amounts or planned facility locations.",
+        "what_to_watch": "",
+        "content": "<p>Aware Super&#x27;s commitment emphasizes long-term institutional capital deployment in cloud and data infrastructure. This highlights sustained investment interest, but the text does not disclose any specific target amounts or planned facility locations.</p>",
+        "slug": "aware-super-pursues-long-term-data-center-and-ai-investments-4a42e7"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
+        "source": "CNBC",
+        "published": "2026-12-09 06:24",
+        "title": "Houthi Strike Hits Riyadh Tower as US Bolsters Iran Oil Sanctions",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "A projectile launched by Houthis hit the Kingdom Centre landmark in Riyadh, causing injuries to 13 people. The incident occurs alongside increased US enforcement efforts directed at Iranian oil sales.",
+        "market_impact": "Oil supply concerns",
+        "key_facts": [
+            "The strike represents an escalation in the ongoing fight involving Saudi Arabia.",
+            "The targeted landmark was Riyadh's Kingdom Centre tower."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 124,
+        "analysis": "The physical strike in Saudi Arabia and tightened sanctions mark an intensification of regional tensions. These factors may increase risk premiums in energy markets, although the report does not indicate direct damage to oil infrastructure.",
+        "what_to_watch": "",
+        "content": "<p>The physical strike in Saudi Arabia and tightened sanctions mark an intensification of regional tensions. These factors may increase risk premiums in energy markets, although the report does not indicate direct damage to oil infrastructure.</p>",
+        "slug": "houthi-strike-hits-riyadh-tower-as-us-bolsters-iran-oil-c31c71"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
+        "source": "CNBC",
+        "published": "2026-12-09 03:01",
+        "title": "Trump Aide Natalie Harp Pressures Fed Board for Rate Cuts",
+        "tag": "FED",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "An aide to Donald Trump contacted Federal Reserve board members directly to relay his preferences for lower borrowing costs. The correspondence marks an escalated attempt by the president to sway monetary policymaking.",
+        "market_impact": "Political pressure scrutinized",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 149,
+        "analysis": "The communication highlights direct administrative outreach to central bank governors regarding rate cuts. This may heighten focus on Fed independence, though the text does not detail any response from the board or subsequent policy changes.",
+        "what_to_watch": "",
+        "content": "<p>The communication highlights direct administrative outreach to central bank governors regarding rate cuts. This may heighten focus on Fed independence, though the text does not detail any response from the board or subsequent policy changes.</p>",
+        "slug": "trump-aide-natalie-harp-pressures-fed-board-for-rate-cuts-88fe12"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-09 01:03",
+        "title": "Lululemon Cuts Full-Year Outlook Following Slower Holiday Sales",
+        "tag": "EARNINGS",
+        "sentiment": "BEARISH",
+        "ai_summary": "The athletic apparel retailer lowered its annual guidance after encountering sluggish demand during the Cyber Five shopping window. Management acknowledged that some of its core legacy products have grown stale.",
+        "market_impact": "Shares pressured downward",
+        "key_facts": [
+            "The yoga-wear maker noted that its iconic products had become stale.",
+            "Sales weakness was specifically observed across the Cyber Five period."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 110,
+        "analysis": "The downward revision to full-year guidance reflects immediate soft performance during a key promotional period. While this suggests consumer demand for signature items has weakened, the provided text does not quantify the revised financial targets.",
+        "what_to_watch": "",
+        "content": "<p>The downward revision to full-year guidance reflects immediate soft performance during a key promotional period. While this suggests consumer demand for signature items has weakened, the provided text does not quantify the revised financial targets.</p>",
+        "tickers": [
+            "LULU"
+        ],
+        "slug": "lululemon-cuts-full-year-outlook-following-slower-holiday-7dfc06"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-09/philippines-vista-land-bonds-halted-pending-payment-disclosure",
+        "source": "Bloomberg",
+        "published": "2026-12-09 00:48",
+        "title": "Billionaire Villar's Vista Land at Risk of Missing Bond Deadline",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Philippine developer Vista Land faces possible default on a debt payment that matured earlier this week. The liquidity trouble mirrors broader difficulties across the local real estate sector.",
+        "market_impact": "Credit default concern",
+        "key_facts": [
+            "The bond payment in question matured earlier in the week."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 234,
+        "analysis": "The impending risk of a missed bond obligation highlights critical liquidity pressures at Manuel Villar's real estate firm. The development reflects industry-wide distress in the Philippines, though the snippet does not reveal the size of the payment or credit rating actions.",
+        "what_to_watch": "",
+        "content": "<p>The impending risk of a missed bond obligation highlights critical liquidity pressures at Manuel Villar&#x27;s real estate firm. The development reflects industry-wide distress in the Philippines, though the snippet does not reveal the size of the payment or credit rating actions.</p>",
+        "slug": "billionaire-villar-s-vista-land-at-risk-of-missing-bond-c9cfc7"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-08 23:15",
+        "title": "Analyst Warns Tesla Could Drop 26% After SpaceX Deal Talks End",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Tesla shares face further downside according to an analyst following the collapse of a potential transaction with SpaceX. The automaker has shed over $180 billion in valuation since discussions between the entities concluded.",
+        "market_impact": "Valuation decline risk",
+        "key_facts": [
+            "An analyst projects Tesla stock could decline by an additional 26%.",
+            "More than $180 billion in market value has been lost since talks ended."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 92,
+        "analysis": "The termination of potential deal talks with SpaceX coincided with a loss of over $180 billion in market value. This suggests continued negative sentiment could weigh on the stock, though the snippet does not provide the methodology behind the projected 26% drop.",
+        "what_to_watch": "",
+        "content": "<p>The termination of potential deal talks with SpaceX coincided with a loss of over $180 billion in market value. This suggests continued negative sentiment could weigh on the stock, though the snippet does not provide the methodology behind the projected 26% drop.</p>",
+        "tickers": [
+            "TSLA"
+        ],
+        "slug": "analyst-warns-tesla-could-drop-26-after-spacex-deal-talks-51b643"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/videos/2026-12-08/schroders-boyden-on-investor-demand-for-alts-in-401-k-s-video",
         "source": "Bloomberg",
         "published": "2026-12-08 22:49",
@@ -178,6 +340,31 @@
             "NVDA"
         ],
         "slug": "doj-indicts-three-non-employees-for-smuggling-nvidia-chips-7e84b9"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
+        "source": "Bloomberg",
+        "published": "2026-12-08 22:08",
+        "title": "Tech Stocks Slide as Investors Await Fed Decision and Earnings",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Equity markets retreated as renewed selling across technology shares weighed on sentiment prior to a Federal Reserve rate announcement. Market participants monitored forthcoming updates from Nvidia and Broadcom to help clear up near-term uncertainty.",
+        "market_impact": "Tech equities drop",
+        "key_facts": [
+            "Selling pressure was led by the technology sector ahead of the Fed interest rate decision.",
+            "Investors are looking toward Nvidia's filing and Broadcom's earnings for directional clarity."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 218,
+        "analysis": "Tech sector pullbacks and anticipation surrounding US monetary policy are driving market declines. These factors point to near-term caution for tech equities, though the snippet does not confirm the Fed's ultimate interest rate decision.",
+        "what_to_watch": "Traders are waiting for Nvidia Corp.'s quarterly filing and Broadcom Inc. earnings.",
+        "content": "<p>Tech sector pullbacks and anticipation surrounding US monetary policy are driving market declines. These factors point to near-term caution for tech equities, though the snippet does not confirm the Fed&#x27;s ultimate interest rate decision.</p><p><strong>What to watch:</strong> Traders are waiting for Nvidia Corp.&#x27;s quarterly filing and Broadcom Inc. earnings.</p>",
+        "tickers": [
+            "NVDA",
+            "AVGO"
+        ],
+        "slug": "tech-stocks-slide-as-investors-await-fed-decision-and-6c874e"
     },
     {
         "original_link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
@@ -377,187 +564,5 @@
         "what_to_watch": "",
         "content": "<p>The formal launch of a 23-hour trading schedule marks a structural change in how US equities are accessed globally. This development may influence trading volumes across international desks, though the snippet does not disclose volume metrics or user adoption rates.</p>",
         "slug": "nyse-president-discusses-launch-of-23-hour-overnight-trading-6ae856"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-        "source": "CNBC",
-        "published": "2026-12-07 03:22",
-        "title": "Bitcoin Recovers Above $46,000 Following Encryption Panic Relief",
-        "tag": "CRYPTO",
-        "sentiment": "BULLISH",
-        "ai_summary": "The digital token rebounded over the $46,000 threshold after artificial intelligence research labs alleviated market worries regarding encryption. Market analysts anticipate potential volatile conditions following a prior drop to historic oversold conditions.",
-        "market_impact": "Relief rally seen",
-        "key_facts": [
-            "The token previously dropped to its most oversold levels on record.",
-            "Analysts forecast a short-term relief rally accompanied by choppy trading."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 135,
-        "analysis": "Bitcoin's bounce was supported by reassuring statements from AI labs and a technical rebound from historic oversold conditions. The recovery may offer temporary support for digital assets, though the snippet does not guarantee lasting upside or specify which AI labs intervened.",
-        "what_to_watch": "",
-        "content": "<p>Bitcoin&#x27;s bounce was supported by reassuring statements from AI labs and a technical rebound from historic oversold conditions. The recovery may offer temporary support for digital assets, though the snippet does not guarantee lasting upside or specify which AI labs intervened.</p>",
-        "slug": "bitcoin-recovers-above-46-000-following-encryption-panic-249648"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-        "source": "CNBC",
-        "published": "2026-12-07 02:47",
-        "title": "US Disables Tanker Attempting to Breach Iran Blockade",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "American forces incapacitated a commercial vessel that sought to bypass a blockade on Iranian ports. The move occurred while Gulf mediators faced difficulties restarting stalled peace negotiations.",
-        "market_impact": "Raises supply risk",
-        "key_facts": [
-            "The disabled vessel was a commercial tanker attempting to enter Iranian ports."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 148,
-        "analysis": "The disabling of a commercial tanker highlights rising security tensions around Iranian shipping routes. Heightened friction may disrupt maritime logistics and pressure energy markets, but the text does not reveal the tanker's flag or the status of regional shipping traffic.",
-        "what_to_watch": "",
-        "content": "<p>The disabling of a commercial tanker highlights rising security tensions around Iranian shipping routes. Heightened friction may disrupt maritime logistics and pressure energy markets, but the text does not reveal the tanker&#x27;s flag or the status of regional shipping traffic.</p>",
-        "slug": "us-disables-tanker-attempting-to-breach-iran-blockade-82f24d"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-07 02:37",
-        "title": "Micron Faces Downgrade Warning Over Memory Chip Exposure",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "Bernstein cautioned that Micron Technology's competitive position in the memory-chip sector could reverse. The company's significant reliance on traditional dynamic random-access memory risks shifting from an asset to a headwind.",
-        "market_impact": "Pressures Micron stock",
-        "key_facts": [
-            "Micron has held a relatively high exposure to conventional dynamic random-access memory.",
-            "That exposure had previously worked in the semiconductor company's favor."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 169,
-        "analysis": "Bernstein highlighted that Micron's strong exposure to standard dynamic random-access memory may soon turn into a strategic disadvantage. This shift could weigh on the company's valuation, though the snippet does not specify when this change may materialize.",
-        "what_to_watch": "",
-        "content": "<p>Bernstein highlighted that Micron&#x27;s strong exposure to standard dynamic random-access memory may soon turn into a strategic disadvantage. This shift could weigh on the company&#x27;s valuation, though the snippet does not specify when this change may materialize.</p>",
-        "tickers": [
-            "MU"
-        ],
-        "slug": "micron-faces-downgrade-warning-over-memory-chip-exposure-ed768a"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/gold-steadies-as-traders-assess-fed-s-appetite-for-rate-hikes",
-        "source": "Bloomberg",
-        "published": "2026-12-06 23:32",
-        "title": "Gold prices dip as investors weigh Federal Reserve policy",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "Gold prices retreated after a three-day rally as equity markets lost momentum. Investors are evaluating the likelihood of further interest rate hikes.",
-        "market_impact": "Lower gold demand",
-        "key_facts": [
-            "Gold had experienced a three-day gain prior to this decline.",
-            "The price movement occurred as stocks lost momentum."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 178,
-        "analysis": "The decline in gold reflects investor caution ahead of the Federal Reserve's final meeting of the year. The text does not establish a direct causal link between the stock market's performance and gold's price movement.",
-        "what_to_watch": "The Federal Reserve's final meeting of the year.",
-        "content": "<p>The decline in gold reflects investor caution ahead of the Federal Reserve&#x27;s final meeting of the year. The text does not establish a direct causal link between the stock market&#x27;s performance and gold&#x27;s price movement.</p><p><strong>What to watch:</strong> The Federal Reserve&#x27;s final meeting of the year.</p>",
-        "slug": "gold-prices-dip-as-investors-weigh-federal-reserve-policy-d4c965"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
-        "source": "Bloomberg",
-        "published": "2026-12-06 23:03",
-        "title": "Crude Oil Advances as Middle East Tensions Threaten Supply",
-        "tag": "COMMODITIES",
-        "sentiment": "BULLISH",
-        "ai_summary": "Crude prices climbed, reversing a preceding two-day slide amid persistent regional fighting. Escalating friction in the Middle East has generated worries over potential interruptions to global crude deliveries.",
-        "market_impact": "Lifts crude prices",
-        "key_facts": [
-            "The gain followed a two-day price decline for oil.",
-            "Market participants are concerned that Middle East hostilities could escalate and disrupt supplies."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 141,
-        "analysis": "Ongoing conflict in the Middle East is driving fears that regional hostilities could impair the flow of crude supplies. These concerns may sustain upward price pressure on energy benchmarks, though the snippet does not state the scale of the price rise or specific supply disruptions.",
-        "what_to_watch": "",
-        "content": "<p>Ongoing conflict in the Middle East is driving fears that regional hostilities could impair the flow of crude supplies. These concerns may sustain upward price pressure on energy benchmarks, though the snippet does not state the scale of the price rise or specific supply disruptions.</p>",
-        "slug": "crude-oil-advances-as-middle-east-tensions-threaten-supply-e9ab1d"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
-        "source": "Bloomberg",
-        "published": "2026-12-06 23:00",
-        "title": "Wall Street Launches 23-Hour Trading Session Across Asia",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "US exchanges inaugurated an overnight trading system that allows Asian participants to trade during their local business day. The 23-hour setup marks the first time investors in the region can access major American bourses during standard local hours.",
-        "market_impact": "Expands Asian access",
-        "key_facts": [
-            "The overnight session started on Monday in the Asia region.",
-            "Asian investors can now buy and sell US shares during their regular business hours."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 212,
-        "analysis": "Enabling Asian investors to transact US shares during their regular working day removes historical time-zone constraints. This availability could support liquidity for American shares overseas, but the snippet does not identify which specific equities or brokerages are participating.",
-        "what_to_watch": "",
-        "content": "<p>Enabling Asian investors to transact US shares during their regular working day removes historical time-zone constraints. This availability could support liquidity for American shares overseas, but the snippet does not identify which specific equities or brokerages are participating.</p>",
-        "slug": "wall-street-launches-23-hour-trading-session-across-asia-9062f2"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
-        "source": "Bloomberg",
-        "published": "2026-12-06 22:12",
-        "title": "Asian Stocks May Fall Following US Declines Tied to Jobs Data and AI Jitters",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Asian equity markets could open lower on Monday following negative sessions across US peers. Weak employment figures and renewed concerns regarding artificial intelligence have reduced optimism for a year-end rally.",
-        "market_impact": "Negative for Asia",
-        "key_facts": [
-            "Asian equities face downward pressure tracking US market losses ahead of Monday's open.",
-            "Diminished expectations for a year-end rally follow weak jobs figures and AI trade concerns."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 176,
-        "analysis": "The most decision-relevant point is that weak US jobs figures and AI trade worries are dampening prospects for a year-end advance. This setup may pressure Asian equity openings on Monday, but the snippet does not state specific loss amounts or market forecasts.",
-        "what_to_watch": "",
-        "content": "<p>The most decision-relevant point is that weak US jobs figures and AI trade worries are dampening prospects for a year-end advance. This setup may pressure Asian equity openings on Monday, but the snippet does not state specific loss amounts or market forecasts.</p>",
-        "slug": "asian-stocks-may-fall-following-us-declines-tied-to-jobs-4ae12d"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-        "source": "CNBC",
-        "published": "2026-12-06 20:23",
-        "title": "Attorney General Says Probe Continues but No Crime Found by Nvidia or Huang",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Attorney General Todd Blanche stated that prosecutors have uncovered no evidence of a crime by Nvidia or its CEO, Jensen Huang. The investigation remains ongoing, though Blanche noted the chipmaker has acted as a good corporate citizen to date.",
-        "market_impact": "Neutral to relief",
-        "key_facts": [
-            "Blanche characterized Nvidia as having been a good corporate citizen to date."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 112,
-        "analysis": "The central fact is that investigators have found no evidence of criminal behavior by Huang or Nvidia so far, even as the probe proceeds. This status may ease immediate legal worries for the company, but the text does not reveal the subject of the investigation or when it will finish.",
-        "what_to_watch": "",
-        "content": "<p>The central fact is that investigators have found no evidence of criminal behavior by Huang or Nvidia so far, even as the probe proceeds. This status may ease immediate legal worries for the company, but the text does not reveal the subject of the investigation or when it will finish.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "attorney-general-says-probe-continues-but-no-crime-found-by-48638c"
     }
 ]

@@ -1,5 +1,184 @@
 [
     {
+        "original_link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-10 01:05",
+        "title": "Nvidia Warns of Possible Lawsuits and Volatility Upon Submitting Form 10-Q",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "The chipmaker cautioned that it may face heightened share price swings and shareholder litigation. The statement accompanied the successful delivery of its quarterly filing right before the extended cutoff passed.",
+        "market_impact": "Increased stock volatility",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 80,
+        "analysis": "Nvidia formally cautioned investors about the potential for shareholder legal action alongside ongoing equity fluctuations. Such disclosures could weigh on investor sentiment, though the excerpt does not quantify the likelihood or potential scale of any lawsuits.",
+        "what_to_watch": "",
+        "content": "<p>Nvidia formally cautioned investors about the potential for shareholder legal action alongside ongoing equity fluctuations. Such disclosures could weigh on investor sentiment, though the excerpt does not quantify the likelihood or potential scale of any lawsuits.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "nvidia-warns-of-possible-lawsuits-and-volatility-upon-ecbea2"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-10 01:04",
+        "title": "Broadcom Gains as Forecast Points to Doubling Revenue Led by AI Chips",
+        "tag": "TECH",
+        "sentiment": "BULLISH",
+        "ai_summary": "Shares moved higher after the company projected that its revenue could double. The optimistic outlook follows a recent period where quarterly AI chip sales surged 245%.",
+        "market_impact": "Boosts semiconductor sentiment",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 120,
+        "analysis": "Broadcom delivered a projection that top-line sales could double, supported by massive quarterly momentum in its artificial intelligence semiconductor segment. This indicates strong ongoing demand for its specialized hardware, although the text does not detail the total revenue dollar amount or the full-year margin outlook.",
+        "what_to_watch": "",
+        "content": "<p>Broadcom delivered a projection that top-line sales could double, supported by massive quarterly momentum in its artificial intelligence semiconductor segment. This indicates strong ongoing demand for its specialized hardware, although the text does not detail the total revenue dollar amount or the full-year margin outlook.</p>",
+        "tickers": [
+            "AVGO"
+        ],
+        "slug": "broadcom-gains-as-forecast-points-to-doubling-revenue-led-a0a933"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+        "source": "CNBC",
+        "published": "2026-12-10 00:08",
+        "title": "Senate Funding Talks Falter Ahead of Looming Government Shutdown Deadline",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "Lawmakers are rushing to approve a stopgap extension before federal spending authority expires at the close of Friday. Progress encountered hurdles in the Senate as the deadline to avert a shutdown rapidly approaches.",
+        "market_impact": "Policy uncertainty rising",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 124,
+        "analysis": "Current government operations face an imminent funding lapse at the end of the week if negotiations stall further. This raises the risk of federal disruptions, though the snippet does not confirm whether a compromise bill will be reached in time.",
+        "what_to_watch": "",
+        "content": "<p>Current government operations face an imminent funding lapse at the end of the week if negotiations stall further. This raises the risk of federal disruptions, though the snippet does not confirm whether a compromise bill will be reached in time.</p>",
+        "slug": "senate-funding-talks-falter-ahead-of-looming-government-ad09d6"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+        "source": "CNBC",
+        "published": "2026-12-09 23:53",
+        "title": "Nvidia Discloses Federal Inquiries Over Megaspeed in Delayed Quarterly Filing",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "Multiple government agencies including the SEC, DOJ, and Commerce Department are investigating matters connected to Megaspeed and other entities. The company's finance staff worked through the night to ensure the 10-Q report met its required submission deadline.",
+        "market_impact": "Negative for Nvidia",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts",
+            "analysis_not_specific_enough_to_source"
+        ],
+        "source_description_chars": 122,
+        "analysis": "The disclosure confirms regulatory and legal inquiries from three separate federal agencies regarding specific business relationships. This could increase legal and compliance scrutiny for Nvidia, though the report does not provide details on the nature of the allegations or any potential penalties.",
+        "what_to_watch": "",
+        "content": "<p>The disclosure confirms regulatory and legal inquiries from three separate federal agencies regarding specific business relationships. This could increase legal and compliance scrutiny for Nvidia, though the report does not provide details on the nature of the allegations or any potential penalties.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "nvidia-discloses-federal-inquiries-over-megaspeed-in-e35a23"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+        "source": "Bloomberg",
+        "published": "2026-12-09 23:05",
+        "title": "US Stock Futures Fall While Treasuries Gain as Inflation Relief Fades",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Index futures gave up earlier session gains that had been driven by expectations that central bank tightening could remain limited while managing inflation. At the same time, government bonds extended their price advance.",
+        "market_impact": "Equities drop, bonds rise",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 179,
+        "analysis": "Equity futures reversed course despite earlier sentiment that rate increases might not need to be substantially higher. The shift reflects softening investor optimism for stocks alongside demand for government paper, but the text does not name the immediate trigger for the reversal.",
+        "what_to_watch": "",
+        "content": "<p>Equity futures reversed course despite earlier sentiment that rate increases might not need to be substantially higher. The shift reflects softening investor optimism for stocks alongside demand for government paper, but the text does not name the immediate trigger for the reversal.</p>",
+        "slug": "us-stock-futures-fall-while-treasuries-gain-as-inflation-7be23c"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10",
+        "source": "Bloomberg",
+        "published": "2026-12-09 23:02",
+        "title": "Crude Prices Slide for Second Day Amid Strong Supply Despite Tanker Strikes",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "Crude oil retreated for two consecutive trading sessions as ample global supply expectations countered Middle East tensions. Escalating attacks on regional shipping vessels failed to halt the downward price momentum.",
+        "market_impact": "Downward pressure on oil",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 123,
+        "analysis": "The oil market prioritized a strong supply outlook over geopolitical risks generated by shipping attacks in the Middle East. This shows supply fundamentals are temporarily eclipsing transit disruption fears, although the text does not provide specific production or inventory figures.",
+        "what_to_watch": "",
+        "content": "<p>The oil market prioritized a strong supply outlook over geopolitical risks generated by shipping attacks in the Middle East. This shows supply fundamentals are temporarily eclipsing transit disruption fears, although the text does not provide specific production or inventory figures.</p>",
+        "slug": "crude-prices-slide-for-second-day-amid-strong-supply-7a46ce"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
+        "source": "CNBC",
+        "published": "2026-12-09 22:10",
+        "title": "Federal Reserve Implements Quarter-Point Rate Hike as Warsh Speaks",
+        "tag": "FED",
+        "sentiment": "BEARISH",
+        "ai_summary": "The central bank enacted a quarter-percentage-point increase to its benchmark interest rate on Wednesday. The move was paired with a subsequent press conference led by Warsh.",
+        "market_impact": "Tighter policy pressure",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 86,
+        "analysis": "The central bank proceeded with a 25-basis-point policy tightening at its midweek meeting. The immediate borrowing environment faces incremental tightening, but the provided text does not describe the specific takeaways or future policy guidance from the press briefing.",
+        "what_to_watch": "",
+        "content": "<p>The central bank proceeded with a 25-basis-point policy tightening at its midweek meeting. The immediate borrowing environment faces incremental tightening, but the provided text does not describe the specific takeaways or future policy guidance from the press briefing.</p>",
+        "slug": "federal-reserve-implements-quarter-point-rate-hike-as-warsh-00fc80"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-09/jbs-national-beef-targeted-by-usda-in-new-meatpacker-probe",
+        "source": "Bloomberg",
+        "published": "2026-12-09 20:59",
+        "title": "USDA Investigates JBS and National Beef Over Elevated Consumer Beef Prices",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "The US Department of Agriculture launched inquiries into Brazilian-owned processors JBS and National Beef. The regulatory action represents the Trump administration's newest effort addressing elevated beef prices in the domestic market.",
+        "market_impact": "Regulatory headwind for meatpackers",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 194,
+        "analysis": "Federal agricultural regulators are directly investigating two foreign-owned meat processors as part of an official crackdown on high consumer prices. This introduces regulatory uncertainty and potential government scrutiny for the meatpacking sector, though the snippet does not describe specific enforcement measures or penalties.",
+        "what_to_watch": "",
+        "content": "<p>Federal agricultural regulators are directly investigating two foreign-owned meat processors as part of an official crackdown on high consumer prices. This introduces regulatory uncertainty and potential government scrutiny for the meatpacking sector, though the snippet does not describe specific enforcement measures or penalties.</p>",
+        "tickers": [
+            "JBS"
+        ],
+        "slug": "usda-investigates-jbs-and-national-beef-over-elevated-d09885"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
         "source": "CNBC",
         "published": "2026-12-09 08:47",
@@ -389,180 +568,5 @@
             "NVDA"
         ],
         "slug": "nvidia-shares-decline-amid-10-q-filing-delay-53b7d5"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-07/credit-spreads-not-blowing-out-newton-video",
-        "source": "Bloomberg",
-        "published": "2026-12-07 21:11",
-        "title": "Market strategist discusses 23-hour trading and AI trends",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Economic strategist Frances Newton reviewed the emergence of 23-hour trading sessions. The discussion also covered the current outlook for artificial intelligence investments.",
-        "market_impact": "Market sentiment shift",
-        "key_facts": [
-            "Frances Newton is the CIO at Tuttle Capital Management.",
-            "The discussion included the potential rebranding of the 'HALO' trade."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 284,
-        "analysis": "The commentary highlights ongoing structural changes in trading hours and evolving sentiment toward AI. The text does not provide a definitive outlook on the future performance of these sectors.",
-        "what_to_watch": "",
-        "content": "<p>The commentary highlights ongoing structural changes in trading hours and evolving sentiment toward AI. The text does not provide a definitive outlook on the future performance of these sectors.</p>",
-        "slug": "market-strategist-discusses-23-hour-trading-and-ai-trends-5c6b27"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-07/investors-seeking-income-turn-to-active-etfs-framsted-video",
-        "source": "Bloomberg",
-        "published": "2026-12-07 20:58",
-        "title": "Investors increasingly favor active ETFs for income",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Capital Group's Holly Framsted noted a growing investor preference for active exchange-traded funds. These products are being utilized to generate income.",
-        "market_impact": "Increased ETF inflows",
-        "key_facts": [
-            "Holly Framsted serves as head of global product strategy and development at Capital Group.",
-            "The discussion focused on the growth of active ETFs."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 199,
-        "analysis": "The shift toward active ETFs suggests a change in how investors seek yield in the current market environment. The text does not specify the scale of this growth or the specific funds involved.",
-        "what_to_watch": "",
-        "content": "<p>The shift toward active ETFs suggests a change in how investors seek yield in the current market environment. The text does not specify the scale of this growth or the specific funds involved.</p>",
-        "slug": "investors-increasingly-favor-active-etfs-for-income-7418f1"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/07/fed-rate-hike-december-2026-outlook.html",
-        "source": "CNBC",
-        "published": "2026-12-07 20:42",
-        "title": "Federal Reserve faces challenges beyond upcoming rate hike",
-        "tag": "FED",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The central bank is preparing for a potential interest rate increase. Future policy decisions may present greater complexity for officials.",
-        "market_impact": "Market uncertainty",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 82,
-        "analysis": "The upcoming interest rate decision is characterized as the most straightforward task for the Federal Reserve. The text does not specify what future challenges the central bank may encounter.",
-        "what_to_watch": "",
-        "content": "<p>The upcoming interest rate decision is characterized as the most straightforward task for the Federal Reserve. The text does not specify what future challenges the central bank may encounter.</p>",
-        "slug": "federal-reserve-faces-challenges-beyond-upcoming-rate-hike-280c6f"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-07 20:24",
-        "title": "Retirees report insufficient savings amid rising costs",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "A significant portion of retirees indicate they have not saved enough for their retirement needs. Increasing expenses are exacerbating financial pressure on this group.",
-        "market_impact": "Consumer spending pressure",
-        "key_facts": [
-            "35% of retirees reported saving much less than required.",
-            "Rising costs are negatively impacting the financial stability of retirees."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "analysis_not_specific_enough_to_source"
-        ],
-        "source_description_chars": 92,
-        "analysis": "The data suggests a widespread shortfall in retirement preparedness among a large segment of the population. The text does not establish how this trend will affect broader economic indicators.",
-        "what_to_watch": "",
-        "content": "<p>The data suggests a widespread shortfall in retirement preparedness among a large segment of the population. The text does not establish how this trend will affect broader economic indicators.</p>",
-        "slug": "retirees-report-insufficient-savings-amid-rising-costs-ce5e80"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
-        "source": "CNBC",
-        "published": "2026-12-07 19:41",
-        "title": "Congress considers tighter export controls following Jensen Huang hearing",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "Lawmakers are evaluating the effectiveness of current export regulations. Investigations into Nvidia and its CEO are expanding.",
-        "market_impact": "Regulatory pressure",
-        "key_facts": [
-            "The Trump administration's management of export controls is a point of concern for Congress.",
-            "Congressional investigations into Nvidia and Jensen Huang are widening."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 143,
-        "analysis": "The focus on export controls highlights potential legislative scrutiny regarding international trade compliance. This could affect Nvidia's operations, though the specific outcomes of the investigations remain unknown.",
-        "what_to_watch": "",
-        "content": "<p>The focus on export controls highlights potential legislative scrutiny regarding international trade compliance. This could affect Nvidia&#x27;s operations, though the specific outcomes of the investigations remain unknown.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "congress-considers-tighter-export-controls-following-jensen-0cdabb"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
-        "source": "CNBC",
-        "published": "2026-12-07 14:51",
-        "title": "Retail investors face potential risks as 24/7 trading nears",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The financial industry is moving closer to offering round-the-clock stock market access. This shift introduces new considerations for individual participants.",
-        "market_impact": "Market structure change",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 111,
-        "analysis": "The transition toward continuous trading hours represents a significant change in market accessibility. The text does not detail the specific risks retail investors might encounter.",
-        "what_to_watch": "",
-        "content": "<p>The transition toward continuous trading hours represents a significant change in market accessibility. The text does not detail the specific risks retail investors might encounter.</p>",
-        "slug": "retail-investors-face-potential-risks-as-24-7-trading-nears-fceef4"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/07/nasdaq-nyse-arca-23-5-trading-impact.html",
-        "source": "CNBC",
-        "published": "2026-12-07 04:36",
-        "title": "US Stock Exchanges Extend Hours to Attract Global Capital",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Competition for international investment is expanding beyond normal operating schedules. American bourses are pushing trading hours to accommodate participants in different regional time zones.",
-        "market_impact": "Expands market access",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 159,
-        "analysis": "Exchanges are broadening active hours to capture investment flows from international markets. This expansion may increase liquidity across varied time zones, though the snippet does not detail the exact operating schedule or targeted assets.",
-        "what_to_watch": "",
-        "content": "<p>Exchanges are broadening active hours to capture investment flows from international markets. This expansion may increase liquidity across varied time zones, though the snippet does not detail the exact operating schedule or targeted assets.</p>",
-        "slug": "us-stock-exchanges-extend-hours-to-attract-global-capital-020326"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-07/nyse-president-on-23-hour-trading-day-video",
-        "source": "Bloomberg",
-        "published": "2026-12-07 03:49",
-        "title": "NYSE President Discusses Launch of 23-Hour Overnight Trading",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "NYSE Group President Lynn Martin addressed Wall Street's new overnight trading session during an appearance on Bloomberg: The China Show. The extended schedule made its debut in Asia on Monday.",
-        "market_impact": "Lengthens trading hours",
-        "key_facts": [
-            "The overnight trading session debuted in Asia on a Monday.",
-            "Lynn Martin discussed the rollout on Bloomberg: The China Show with David Ingles and Yvonne Man."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 221,
-        "analysis": "The formal launch of a 23-hour trading schedule marks a structural change in how US equities are accessed globally. This development may influence trading volumes across international desks, though the snippet does not disclose volume metrics or user adoption rates.",
-        "what_to_watch": "",
-        "content": "<p>The formal launch of a 23-hour trading schedule marks a structural change in how US equities are accessed globally. This development may influence trading volumes across international desks, though the snippet does not disclose volume metrics or user adoption rates.</p>",
-        "slug": "nyse-president-discusses-launch-of-23-hour-overnight-trading-6ae856"
     }
 ]

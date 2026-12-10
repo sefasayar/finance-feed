@@ -1,5 +1,190 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
+        "source": "CNBC",
+        "published": "2026-12-10 19:05",
+        "title": "November 2026 CPI Drops on Cheaper Gasoline Despite Food Gains",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Cheaper gasoline drove an overall decline in the consumer price index during November. In contrast, household staples including food and electricity experienced price increases.",
+        "market_impact": "Mixed inflation picture",
+        "key_facts": [
+            "Gasoline prices led the November decrease in the consumer price index",
+            "Electricity and food costs rose during the same period"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 154,
+        "analysis": "The most notable data point is the headline CPI decline driven primarily by falling gasoline prices. This indicates headline easing, though rising food and electricity prices highlight persistent pressure in basic necessities that the snippet does not further quantify.",
+        "what_to_watch": "",
+        "content": "<p>The most notable data point is the headline CPI decline driven primarily by falling gasoline prices. This indicates headline easing, though rising food and electricity prices highlight persistent pressure in basic necessities that the snippet does not further quantify.</p>",
+        "slug": "november-2026-cpi-drops-on-cheaper-gasoline-despite-food-782460"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-10 19:03",
+        "title": "Yield Curve Flattens as Rate Hikes Continue and Bank Stocks Weaken",
+        "tag": "FED",
+        "sentiment": "BEARISH",
+        "ai_summary": "Federal Reserve interest rate increases are driving a flattening of the yield curve. Concurrently, weakness in bank equities is raising concerns about a potential inversion and economic downturn.",
+        "market_impact": "Recession warning signs",
+        "key_facts": [
+            "Bank equities have been weakening ahead of a possible inversion"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 89,
+        "analysis": "The core development is the flattening yield curve coupled with declining bank stock performance. This suggests rising recession worries in credit and financial markets, though the snippet does not confirm whether a full yield-curve inversion has occurred.",
+        "what_to_watch": "",
+        "content": "<p>The core development is the flattening yield curve coupled with declining bank stock performance. This suggests rising recession worries in credit and financial markets, though the snippet does not confirm whether a full yield-curve inversion has occurred.</p>",
+        "slug": "yield-curve-flattens-as-rate-hikes-continue-and-bank-stocks-ab450a"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-10/wall-street-whatsapp-retention-rules-to-get-sec-overhaul",
+        "source": "Bloomberg",
+        "published": "2026-12-10 18:57",
+        "title": "SEC Prepares Overhaul to Ease Wall Street WhatsApp Recordkeeping",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "The Securities and Exchange Commission is moving to significantly scale back messaging retention requirements for financial institutions. The change covers communications sent by brokers and advisers on WhatsApp and similar messaging applications.",
+        "market_impact": "Reduced compliance burden",
+        "key_facts": [
+            "The changes apply to brokers and advisers using WhatsApp and other communication tools"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 204,
+        "analysis": "The central fact is the SEC's plan to reduce tracking and retention mandates for broker and adviser communications on platforms like WhatsApp. This points to a potential easing of compliance burdens for financial institutions, though the text does not outline the exact implementation timeline or specific platform guidelines.",
+        "what_to_watch": "",
+        "content": "<p>The central fact is the SEC&#x27;s plan to reduce tracking and retention mandates for broker and adviser communications on platforms like WhatsApp. This points to a potential easing of compliance burdens for financial institutions, though the text does not outline the exact implementation timeline or specific platform guidelines.</p>",
+        "slug": "sec-prepares-overhaul-to-ease-wall-street-whatsapp-b4d5f7"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-10/energy-infrastructure-s-100-trillion-opportunity-video",
+        "source": "Bloomberg",
+        "published": "2026-12-10 18:53",
+        "title": "JPMorgan Asset Management Highlights Energy Infrastructure Opportunities",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Jed Laskowitz of JPMorgan Asset Management discussed why rising rates and inflation are turning investor focus toward energy infrastructure and AI-driven power demand. He also addressed the growth of private equity, inflation protection, and private market trends.",
+        "market_impact": "Private market focus",
+        "key_facts": [
+            "Jed Laskowitz highlighted that rising rates and inflation are altering investment approaches"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 399,
+        "analysis": "The primary focus is JPMorgan Asset Management highlighting energy infrastructure and AI power needs as critical private-market investment themes amid higher inflation and interest rates. This suggests sustained capital interest in private energy assets, but the text does not cite any specific investment deals or asset-level returns.",
+        "what_to_watch": "",
+        "content": "<p>The primary focus is JPMorgan Asset Management highlighting energy infrastructure and AI power needs as critical private-market investment themes amid higher inflation and interest rates. This suggests sustained capital interest in private energy assets, but the text does not cite any specific investment deals or asset-level returns.</p>",
+        "tickers": [
+            "JPM"
+        ],
+        "slug": "jpmorgan-asset-management-highlights-energy-infrastructure-9ef8f7"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-10 18:41",
+        "title": "Caterpillar Stock Slumps 50% From June High, Weighing on Dow",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Shares of Caterpillar have fallen 50% from their June peak, pressuring the Dow Jones Industrial Average. The decline reflects growing artificial intelligence pressures that reach beyond traditional tech sectors into industrial firms.",
+        "market_impact": "Weighs on Dow",
+        "key_facts": [
+            "Caterpillar shares have dropped 50% relative to their peak in June"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 101,
+        "analysis": "The most critical figure is Caterpillar's 50% stock price decline from its June high. This drop demonstrates significant valuation pressure on the industrial giant, though the snippet does not detail the exact nature of the AI pressures driving the stumble.",
+        "what_to_watch": "",
+        "content": "<p>The most critical figure is Caterpillar&#x27;s 50% stock price decline from its June high. This drop demonstrates significant valuation pressure on the industrial giant, though the snippet does not detail the exact nature of the AI pressures driving the stumble.</p>",
+        "tickers": [
+            "CAT"
+        ],
+        "slug": "caterpillar-stock-slumps-50-from-june-high-weighing-on-dow-b5b726"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+        "source": "CNBC",
+        "published": "2026-12-10 17:06",
+        "title": "Trump Comments on Fed Chair Warsh and Interest Rates",
+        "tag": "FED",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "President Trump expressed support for Federal Reserve Chairman Kevin Warsh despite hinting at discontent with interest rate policy. He commented that Warsh avoids confronting the central bank's board.",
+        "market_impact": "Federal Reserve scrutiny",
+        "key_facts": [
+            "Trump signaled hints of discontent regarding interest rate decisions",
+            "The comments indicate Warsh is seen as reluctant to challenge the Fed board"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 148,
+        "analysis": "The primary focus centers on Trump's public remarks regarding Fed Chair Kevin Warsh's dynamic with the Fed board. These comments suggest ongoing political pressure on interest rate decisions, though the snippet does not detail any policy changes or specific rate moves.",
+        "what_to_watch": "",
+        "content": "<p>The primary focus centers on Trump&#x27;s public remarks regarding Fed Chair Kevin Warsh&#x27;s dynamic with the Fed board. These comments suggest ongoing political pressure on interest rate decisions, though the snippet does not detail any policy changes or specific rate moves.</p>",
+        "slug": "trump-comments-on-fed-chair-warsh-and-interest-rates-1ab6b8"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
+        "source": "CNBC",
+        "published": "2026-12-10 16:53",
+        "title": "Congress Works to Advance Chip Export Controls Amid Session Logjam",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Lawmakers are attempting to enact chip export controls before the year concludes. The measures face legislative delays as Congress manages a heavy end-of-year workload.",
+        "market_impact": "Potential chip regulations",
+        "key_facts": [
+            "Legislation on chip export controls is caught in year-end delays"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 86,
+        "analysis": "The key fact is that chip export restrictions are currently caught in a congressional year-end logjam. This highlights potential regulatory uncertainty for semiconductor firms, though the snippet does not mention specific companies or the likelihood of final passage.",
+        "what_to_watch": "",
+        "content": "<p>The key fact is that chip export restrictions are currently caught in a congressional year-end logjam. This highlights potential regulatory uncertainty for semiconductor firms, though the snippet does not mention specific companies or the likelihood of final passage.</p>",
+        "slug": "congress-works-to-advance-chip-export-controls-amid-session-3b23d7"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-10/wheat-jumps-most-in-a-week-on-dip-buying-ahead-of-usda-report",
+        "source": "Bloomberg",
+        "published": "2026-12-10 04:52",
+        "title": "Soybean Gains Fade After Trump Claims China Will Boost Purchases",
+        "tag": "COMMODITIES",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Soybean prices briefly spiked following remarks from President Trump stating that an extended trade truce would lead China to buy significantly more soybeans. The price rally quickly faded because the announcement lacked supporting specifics.",
+        "market_impact": "Transient price spike",
+        "key_facts": [
+            "Trump announced the extension of a trade truce between the US and China"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 224,
+        "analysis": "The most critical factor is the absence of detailed terms following Trump's claim of an extended trade truce and increased Chinese purchases. This lack of confirmation quickly deflated the initial price bump, leaving the true volume and schedule of potential agricultural purchases unestablished.",
+        "what_to_watch": "",
+        "content": "<p>The most critical factor is the absence of detailed terms following Trump&#x27;s claim of an extended trade truce and increased Chinese purchases. This lack of confirmation quickly deflated the initial price bump, leaving the true volume and schedule of potential agricultural purchases unestablished.</p>",
+        "slug": "soybean-gains-fade-after-trump-claims-china-will-boost-3bb642"
+    },
+    {
         "original_link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "published": "2026-12-10 01:05",
@@ -384,189 +569,5 @@
             "LULU"
         ],
         "slug": "lululemon-to-stop-selling-footwear-and-cut-staff-as-sales-849bbd"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-08/jen-warns-ai-puts-china-on-path-toward-3-trillion-trade-surplus",
-        "source": "Bloomberg",
-        "published": "2026-12-08 22:40",
-        "title": "Analyst Warns Artificial Intelligence Could Expand China's Trade Surplus",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Stephen Jen warned that the artificial intelligence boom could elevate China to economic dominance alongside the United States. He noted that this development could drive Beijing's trade surplus toward $3 trillion and worsen international trade frictions.",
-        "market_impact": "Geopolitical trade risk",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 219,
-        "analysis": "The assessment projects that AI leadership could lift China's trade surplus to nearly $3 trillion while worsening existing international tensions. The snippet does not outline the timeframe for this surplus projection or provide the economic methodology behind the estimate.",
-        "what_to_watch": "",
-        "content": "<p>The assessment projects that AI leadership could lift China&#x27;s trade surplus to nearly $3 trillion while worsening existing international tensions. The snippet does not outline the timeframe for this surplus projection or provide the economic methodology behind the estimate.</p>",
-        "slug": "analyst-warns-artificial-intelligence-could-expand-china-s-d3fbd6"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-        "source": "CNBC",
-        "published": "2026-12-08 22:38",
-        "title": "Chinese Executive Charged With Scheme to Illegally Divert Nvidia GPUs",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "A Chinese chief executive has been federally indicted in New York for allegedly conspiring to redirect Nvidia technology to China. This action marks the first known criminal prosecution regarding the diversion of Nvidia GPUs to Chinese entities.",
-        "market_impact": "Export scrutiny reinforced",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 137,
-        "analysis": "The prosecution represents the first criminal case addressing the illicit diversion of Nvidia graphics processors to China. This underscores strict enforcement of tech export controls, though the snippet does not allege wrongdoing by Nvidia itself.",
-        "what_to_watch": "",
-        "content": "<p>The prosecution represents the first criminal case addressing the illicit diversion of Nvidia graphics processors to China. This underscores strict enforcement of tech export controls, though the snippet does not allege wrongdoing by Nvidia itself.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "chinese-executive-charged-with-scheme-to-illegally-divert-8433b2"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-08/bmo-us-president-on-4q-fed-preview-bank-outlook-video",
-        "source": "Bloomberg",
-        "published": "2026-12-08 22:28",
-        "title": "BMO US Reports Strong Momentum With Rising Revenue and ROE Gains",
-        "tag": "EARNINGS",
-        "sentiment": "BULLISH",
-        "ai_summary": "BMO US completed the year with 7% annual revenue growth and a 5% increase in commercial lending, according to division president Aron Levine. The unit also expanded its return on equity by 120 basis points to 10.4% alongside higher core operating deposits.",
-        "market_impact": "Strong bank earnings",
-        "key_facts": [
-            "Commercial and industrial lending pipelines are broader across regions and industries compared to last year.",
-            "Corporate borrowers are currently evaluating capital expenditures for hiring, expansion, and equipment."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 530,
-        "analysis": "Lending growth of 5% and a 120-basis-point increase in ROE indicate solid commercial banking momentum across the U.S. franchise. The text does not reveal overall net income or verify whether prospective client capital expenditures will translate into finalized loans.",
-        "what_to_watch": "",
-        "content": "<p>Lending growth of 5% and a 120-basis-point increase in ROE indicate solid commercial banking momentum across the U.S. franchise. The text does not reveal overall net income or verify whether prospective client capital expenditures will translate into finalized loans.</p>",
-        "tickers": [
-            "BMO"
-        ],
-        "slug": "bmo-us-reports-strong-momentum-with-rising-revenue-and-roe-cd1225"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-08 22:26",
-        "title": "Micron Preparing Major Stock Buyback, Melius Analyst Reports",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Melius analyst Ben Reitzes stated that Micron is planning an unprecedented stock repurchase push. Reitzes suggested that Micron's valuation could expand enough to lift the stock by 80% over the next two years.",
-        "market_impact": "Analyst optimism",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 131,
-        "analysis": "An analyst asserts that Micron is setting up a record share buyback that could support substantial valuation upside. However, the claim reflects analyst expectations rather than a confirmed corporate announcement or an authorized repurchase authorization from Micron.",
-        "what_to_watch": "",
-        "content": "<p>An analyst asserts that Micron is setting up a record share buyback that could support substantial valuation upside. However, the claim reflects analyst expectations rather than a confirmed corporate announcement or an authorized repurchase authorization from Micron.</p>",
-        "tickers": [
-            "MU"
-        ],
-        "slug": "micron-preparing-major-stock-buyback-melius-analyst-reports-04f59d"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-08 22:24",
-        "title": "SpaceX Set for Major Share Unlock as Lockup Period Concludes",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Hundreds of millions of SpaceX shares will become eligible for trading on Tuesday upon lockup expiration. An analyst noted that recent drops in share prices could curb aggressive selling by existing holders.",
-        "market_impact": "Potential share dilution",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 157,
-        "analysis": "The expiration frees hundreds of millions of previously restricted SpaceX shares for active market trading. The snippet does not indicate the current valuation of the equity or whether holders actually intend to liquidate positions.",
-        "what_to_watch": "",
-        "content": "<p>The expiration frees hundreds of millions of previously restricted SpaceX shares for active market trading. The snippet does not indicate the current valuation of the equity or whether holders actually intend to liquidate positions.</p>",
-        "slug": "spacex-set-for-major-share-unlock-as-lockup-period-concludes-6da034"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-08 22:20",
-        "title": "DOJ Indicts Three Non-Employees for Smuggling Nvidia Chips to China",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The Justice Department filed charges against three individuals accused of illegally transporting restricted Nvidia chips to China. Authorities confirmed that none of the three charged individuals were employees of the semiconductor company.",
-        "market_impact": "Chip enforcement ongoing",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 203,
-        "analysis": "Federal authorities charged three outside actors with violating export restrictions on Nvidia chips. The action clarifies that internal Nvidia staff were not implicated, though the text does not detail any direct operational repercussions for the chipmaker.",
-        "what_to_watch": "",
-        "content": "<p>Federal authorities charged three outside actors with violating export restrictions on Nvidia chips. The action clarifies that internal Nvidia staff were not implicated, though the text does not detail any direct operational repercussions for the chipmaker.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "doj-indicts-three-non-employees-for-smuggling-nvidia-chips-7e84b9"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates",
-        "source": "Bloomberg",
-        "published": "2026-12-08 22:08",
-        "title": "Tech Stocks Slide as Investors Await Fed Decision and Earnings",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Equity markets retreated as renewed selling across technology shares weighed on sentiment prior to a Federal Reserve rate announcement. Market participants monitored forthcoming updates from Nvidia and Broadcom to help clear up near-term uncertainty.",
-        "market_impact": "Tech equities drop",
-        "key_facts": [
-            "Selling pressure was led by the technology sector ahead of the Fed interest rate decision.",
-            "Investors are looking toward Nvidia's filing and Broadcom's earnings for directional clarity."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 218,
-        "analysis": "Tech sector pullbacks and anticipation surrounding US monetary policy are driving market declines. These factors point to near-term caution for tech equities, though the snippet does not confirm the Fed's ultimate interest rate decision.",
-        "what_to_watch": "Traders are waiting for Nvidia Corp.'s quarterly filing and Broadcom Inc. earnings.",
-        "content": "<p>Tech sector pullbacks and anticipation surrounding US monetary policy are driving market declines. These factors point to near-term caution for tech equities, though the snippet does not confirm the Fed&#x27;s ultimate interest rate decision.</p><p><strong>What to watch:</strong> Traders are waiting for Nvidia Corp.&#x27;s quarterly filing and Broadcom Inc. earnings.</p>",
-        "tickers": [
-            "NVDA",
-            "AVGO"
-        ],
-        "slug": "tech-stocks-slide-as-investors-await-fed-decision-and-6c874e"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-07 21:11",
-        "title": "Nvidia shares decline amid 10-Q filing delay",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Nvidia's stock price fell following a delay in the company's quarterly financial filing. Market participants are awaiting further disclosures.",
-        "market_impact": "Increased volatility",
-        "key_facts": [
-            "Analysts are monitoring the situation for additional financial disclosures.",
-            "Wednesday is the extended deadline for the company to submit its filing."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 158,
-        "analysis": "The delay in the 10-Q filing has prompted investor concern regarding potential new risk factors. The impact on the company's long-term valuation remains unclear until the disclosures are released.",
-        "what_to_watch": "Nvidia's extended deadline for its quarterly filing on Wednesday.",
-        "content": "<p>The delay in the 10-Q filing has prompted investor concern regarding potential new risk factors. The impact on the company&#x27;s long-term valuation remains unclear until the disclosures are released.</p><p><strong>What to watch:</strong> Nvidia&#x27;s extended deadline for its quarterly filing on Wednesday.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "nvidia-shares-decline-amid-10-q-filing-delay-53b7d5"
     }
 ]

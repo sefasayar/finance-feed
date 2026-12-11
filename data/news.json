@@ -1,5 +1,171 @@
 [
     {
+        "original_link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-11 09:32",
+        "title": "Bank of America warns popular defensive stocks face recession risks",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Strategists noted that investors may be overexposed to high-performing defensive names despite broader market drops since October. A basket of nine resilient equities could now be positioned for losses.",
+        "market_impact": "Pressures defensive shares",
+        "key_facts": [
+            "A group of nine equities has gained while the broader market declined since an October peak",
+            "Wall Street strategists argue recession risks remain underpriced by market participants"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 246,
+        "analysis": "Bank of America strategists argue that broader financial markets have not fully priced in looming recessionary probabilities. This suggests high-performing consumer and tech favorites might face downward revisions, although the snippet does not detail the full list of nine equities.",
+        "what_to_watch": "",
+        "content": "<p>Bank of America strategists argue that broader financial markets have not fully priced in looming recessionary probabilities. This suggests high-performing consumer and tech favorites might face downward revisions, although the snippet does not detail the full list of nine equities.</p>",
+        "tickers": [
+            "WMT",
+            "AAPL",
+            "COST"
+        ],
+        "slug": "bank-of-america-warns-popular-defensive-stocks-face-35839c"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+        "source": "CNBC",
+        "published": "2026-12-11 08:52",
+        "title": "Oil drops 5% on prospects of easing conflict with Iran",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "Crude benchmarks declined during Friday trading sessions. Traders responded to domestic governmental changes across the United States and Israel.",
+        "market_impact": "Lowers crude prices",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 133,
+        "analysis": "The decline was directly linked to growing expectations of diplomatic de-escalation surrounding Iran. This could lower risk premiums across the energy complex, though the snippet does not detail the specific political shifts or policy measures involved.",
+        "what_to_watch": "",
+        "content": "<p>The decline was directly linked to growing expectations of diplomatic de-escalation surrounding Iran. This could lower risk premiums across the energy complex, though the snippet does not detail the specific political shifts or policy measures involved.</p>",
+        "slug": "oil-drops-5-on-prospects-of-easing-conflict-with-iran-936afe"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears",
+        "source": "Bloomberg",
+        "published": "2026-12-11 08:20",
+        "title": "European equities hit largest slump since March on Fed and AI concerns",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Share benchmarks across Europe posted their sharpest retreat in several months. Market sentiment deteriorated amid rising concerns over tight US monetary policy and potential financing hurdles in artificial intelligence.",
+        "market_impact": "Broad equity selloff",
+        "key_facts": [
+            "The market decline marked the biggest single drop for European stocks since March"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 149,
+        "analysis": "The primary driver was twin anxiety over hawkish central bank policies and capital limitations within AI industries. This may restrict risk appetite across European sectors, though the text leaves out specific index performance numbers and company names.",
+        "what_to_watch": "",
+        "content": "<p>The primary driver was twin anxiety over hawkish central bank policies and capital limitations within AI industries. This may restrict risk appetite across European sectors, though the text leaves out specific index performance numbers and company names.</p>",
+        "slug": "european-equities-hit-largest-slump-since-march-on-fed-and-89d486"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-11/reliance-to-pay-india-govt-1-77b-to-settle-kg-basin-case",
+        "source": "Bloomberg",
+        "published": "2026-12-11 06:40",
+        "title": "Reliance Industries agrees to pay $1.77 billion to settle gas dispute",
+        "tag": "COMMODITIES",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "The conglomerate agreed to settle a decade-long legal issue with the Indian government for 163.7 billion rupees. The dispute concerned revenue from gas migrating into its area from adjacent fields operated by a state-owned peer.",
+        "market_impact": "Large cash outflow",
+        "key_facts": [
+            "The settlement amount is 163.7 billion rupees, equal to approximately $1.8 billion",
+            "The conflict involved migrated natural gas from adjoining blocks run by Oil & Natural Gas Corp."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 261,
+        "analysis": "The resolution requires Reliance to pay roughly $1.8 billion to clear historical claims over disputed gas migration. While the payment eliminates a decade-long legal uncertainty, the provided text does not clarify the payment structure or its impact on earnings.",
+        "what_to_watch": "",
+        "content": "<p>The resolution requires Reliance to pay roughly $1.8 billion to clear historical claims over disputed gas migration. While the payment eliminates a decade-long legal uncertainty, the provided text does not clarify the payment structure or its impact on earnings.</p>",
+        "slug": "reliance-industries-agrees-to-pay-1-77-billion-to-settle-7b20e1"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-11 00:16",
+        "title": "GameStop slides 13% after plan to more than double share count",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "The retailer announced intentions to significantly expand its total pool of common shares. Management indicated that raised capital could potentially be allocated toward pursuing an acquisition of eBay.",
+        "market_impact": "Dilutes equity value",
+        "key_facts": [
+            "The equity issuance would more than double the company's existing share count",
+            "Proceeds from the proposed share sale could help finance an acquisition bid for eBay"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 109,
+        "analysis": "A proposal to more than double total outstanding shares drove an immediate double-digit retreat in GameStop's equity. The potential use of proceeds includes bidding on eBay, but the text does not confirm whether any formal proposal has been made or accepted.",
+        "what_to_watch": "",
+        "content": "<p>A proposal to more than double total outstanding shares drove an immediate double-digit retreat in GameStop&#x27;s equity. The potential use of proceeds includes bidding on eBay, but the text does not confirm whether any formal proposal has been made or accepted.</p>",
+        "tickers": [
+            "GME",
+            "EBAY"
+        ],
+        "slug": "gamestop-slides-13-after-plan-to-more-than-double-share-dc14fb"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets",
+        "source": "Bloomberg",
+        "published": "2026-12-10 23:35",
+        "title": "Gold recovers as sliding tech shares drag Treasury yields lower",
+        "tag": "COMMODITIES",
+        "sentiment": "BULLISH",
+        "ai_summary": "Bullion recovered following its most severe single-day downturn since September. An equity selloff in technology companies spurred safe-haven demand and pulled the greenback downward.",
+        "market_impact": "Lifts gold prices",
+        "key_facts": [
+            "The tech stock rout led to lower Treasury yields and a weaker US dollar"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 152,
+        "analysis": "Falling yields on government debt and a softer dollar provided immediate support for precious metals. This dynamic could bolster defensive assets, but the snippet does not reveal the magnitude of the rebound or specific yield levels.",
+        "what_to_watch": "",
+        "content": "<p>Falling yields on government debt and a softer dollar provided immediate support for precious metals. This dynamic could bolster defensive assets, but the snippet does not reveal the magnitude of the rebound or specific yield levels.</p>",
+        "slug": "gold-recovers-as-sliding-tech-shares-drag-treasury-yields-71c5c5"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-10 23:32",
+        "title": "Costco cuts prices on steak and coffee using tariff refunds",
+        "tag": "EARNINGS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "The warehouse club has used tariff reimbursement money to discount groceries for shoppers. Management noted that the majority of expected funds have already arrived.",
+        "market_impact": "Margins face pressure",
+        "key_facts": [
+            "The company has collected $489 million in refunds under emergency-powers tariffs"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 129,
+        "analysis": "The key detail is that Costco has collected 90% of its anticipated $489 million in emergency tariff reimbursements. As these temporary inflows conclude, the retailer may struggle to sustain targeted food markdowns, though the text does not provide future pricing guidance.",
+        "what_to_watch": "",
+        "content": "<p>The key detail is that Costco has collected 90% of its anticipated $489 million in emergency tariff reimbursements. As these temporary inflows conclude, the retailer may struggle to sustain targeted food markdowns, though the text does not provide future pricing guidance.</p>",
+        "tickers": [
+            "COST"
+        ],
+        "slug": "costco-cuts-prices-on-steak-and-coffee-using-tariff-refunds-572a9c"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
         "source": "CNBC",
         "published": "2026-12-10 19:05",
@@ -406,168 +572,5 @@
         "what_to_watch": "",
         "content": "<p>Aware Super&#x27;s commitment emphasizes long-term institutional capital deployment in cloud and data infrastructure. This highlights sustained investment interest, but the text does not disclose any specific target amounts or planned facility locations.</p>",
         "slug": "aware-super-pursues-long-term-data-center-and-ai-investments-4a42e7"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/09/iran-trump-war-oil-hormuz.html",
-        "source": "CNBC",
-        "published": "2026-12-09 06:24",
-        "title": "Houthi Strike Hits Riyadh Tower as US Bolsters Iran Oil Sanctions",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "A projectile launched by Houthis hit the Kingdom Centre landmark in Riyadh, causing injuries to 13 people. The incident occurs alongside increased US enforcement efforts directed at Iranian oil sales.",
-        "market_impact": "Oil supply concerns",
-        "key_facts": [
-            "The strike represents an escalation in the ongoing fight involving Saudi Arabia.",
-            "The targeted landmark was Riyadh's Kingdom Centre tower."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 124,
-        "analysis": "The physical strike in Saudi Arabia and tightened sanctions mark an intensification of regional tensions. These factors may increase risk premiums in energy markets, although the report does not indicate direct damage to oil infrastructure.",
-        "what_to_watch": "",
-        "content": "<p>The physical strike in Saudi Arabia and tightened sanctions mark an intensification of regional tensions. These factors may increase risk premiums in energy markets, although the report does not indicate direct damage to oil infrastructure.</p>",
-        "slug": "houthi-strike-hits-riyadh-tower-as-us-bolsters-iran-oil-c31c71"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-        "source": "CNBC",
-        "published": "2026-12-09 03:01",
-        "title": "Trump Aide Natalie Harp Pressures Fed Board for Rate Cuts",
-        "tag": "FED",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "An aide to Donald Trump contacted Federal Reserve board members directly to relay his preferences for lower borrowing costs. The correspondence marks an escalated attempt by the president to sway monetary policymaking.",
-        "market_impact": "Political pressure scrutinized",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 149,
-        "analysis": "The communication highlights direct administrative outreach to central bank governors regarding rate cuts. This may heighten focus on Fed independence, though the text does not detail any response from the board or subsequent policy changes.",
-        "what_to_watch": "",
-        "content": "<p>The communication highlights direct administrative outreach to central bank governors regarding rate cuts. This may heighten focus on Fed independence, though the text does not detail any response from the board or subsequent policy changes.</p>",
-        "slug": "trump-aide-natalie-harp-pressures-fed-board-for-rate-cuts-88fe12"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-09 01:03",
-        "title": "Lululemon Cuts Full-Year Outlook Following Slower Holiday Sales",
-        "tag": "EARNINGS",
-        "sentiment": "BEARISH",
-        "ai_summary": "The athletic apparel retailer lowered its annual guidance after encountering sluggish demand during the Cyber Five shopping window. Management acknowledged that some of its core legacy products have grown stale.",
-        "market_impact": "Shares pressured downward",
-        "key_facts": [
-            "The yoga-wear maker noted that its iconic products had become stale.",
-            "Sales weakness was specifically observed across the Cyber Five period."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 110,
-        "analysis": "The downward revision to full-year guidance reflects immediate soft performance during a key promotional period. While this suggests consumer demand for signature items has weakened, the provided text does not quantify the revised financial targets.",
-        "what_to_watch": "",
-        "content": "<p>The downward revision to full-year guidance reflects immediate soft performance during a key promotional period. While this suggests consumer demand for signature items has weakened, the provided text does not quantify the revised financial targets.</p>",
-        "tickers": [
-            "LULU"
-        ],
-        "slug": "lululemon-cuts-full-year-outlook-following-slower-holiday-7dfc06"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-09/philippines-vista-land-bonds-halted-pending-payment-disclosure",
-        "source": "Bloomberg",
-        "published": "2026-12-09 00:48",
-        "title": "Billionaire Villar's Vista Land at Risk of Missing Bond Deadline",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Philippine developer Vista Land faces possible default on a debt payment that matured earlier this week. The liquidity trouble mirrors broader difficulties across the local real estate sector.",
-        "market_impact": "Credit default concern",
-        "key_facts": [
-            "The bond payment in question matured earlier in the week."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 234,
-        "analysis": "The impending risk of a missed bond obligation highlights critical liquidity pressures at Manuel Villar's real estate firm. The development reflects industry-wide distress in the Philippines, though the snippet does not reveal the size of the payment or credit rating actions.",
-        "what_to_watch": "",
-        "content": "<p>The impending risk of a missed bond obligation highlights critical liquidity pressures at Manuel Villar&#x27;s real estate firm. The development reflects industry-wide distress in the Philippines, though the snippet does not reveal the size of the payment or credit rating actions.</p>",
-        "slug": "billionaire-villar-s-vista-land-at-risk-of-missing-bond-c9cfc7"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-08 23:15",
-        "title": "Analyst Warns Tesla Could Drop 26% After SpaceX Deal Talks End",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Tesla shares face further downside according to an analyst following the collapse of a potential transaction with SpaceX. The automaker has shed over $180 billion in valuation since discussions between the entities concluded.",
-        "market_impact": "Valuation decline risk",
-        "key_facts": [
-            "An analyst projects Tesla stock could decline by an additional 26%.",
-            "More than $180 billion in market value has been lost since talks ended."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 92,
-        "analysis": "The termination of potential deal talks with SpaceX coincided with a loss of over $180 billion in market value. This suggests continued negative sentiment could weigh on the stock, though the snippet does not provide the methodology behind the projected 26% drop.",
-        "what_to_watch": "",
-        "content": "<p>The termination of potential deal talks with SpaceX coincided with a loss of over $180 billion in market value. This suggests continued negative sentiment could weigh on the stock, though the snippet does not provide the methodology behind the projected 26% drop.</p>",
-        "tickers": [
-            "TSLA"
-        ],
-        "slug": "analyst-warns-tesla-could-drop-26-after-spacex-deal-talks-51b643"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-08/schroders-boyden-on-investor-demand-for-alts-in-401-k-s-video",
-        "source": "Bloomberg",
-        "published": "2026-12-08 22:49",
-        "title": "Labor Rule Could Open Retirement Plans to Private Markets, Schroders Says",
-        "tag": "ECONOMY",
-        "sentiment": "BULLISH",
-        "ai_summary": "Deb Boyden of Schroders stated that a Department of Labor rule could enable workplace retirement accounts to include private-market investments. A company survey showed that 52% of defined contribution plan participants now seek access to private assets.",
-        "market_impact": "Alternative asset inflow",
-        "key_facts": [
-            "Retirement plan interest in private markets increased from 36% two years ago and 45% last year.",
-            "Permissible private-market investments could include private credit and infrastructure."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 487,
-        "analysis": "A regulatory shift by the Labor Department opens a path for workplace retirement plans to allocate into alternative investments amid rising participant demand. The snippet does not clarify the timeline for adoption by employers or which specific fund structures will qualify.",
-        "what_to_watch": "",
-        "content": "<p>A regulatory shift by the Labor Department opens a path for workplace retirement plans to allocate into alternative investments amid rising participant demand. The snippet does not clarify the timeline for adoption by employers or which specific fund structures will qualify.</p>",
-        "slug": "labor-rule-could-open-retirement-plans-to-private-markets-3474cd"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-        "source": "CNBC",
-        "published": "2026-12-08 22:40",
-        "title": "Lululemon to Stop Selling Footwear and Cut Staff as Sales Decline",
-        "tag": "EARNINGS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Lululemon announced Tuesday that it will exit the footwear market and lay off staff dedicated to that division. The operational shift arrives alongside a reported decrease in company sales.",
-        "market_impact": "Negative brand impact",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 123,
-        "analysis": "Lululemon is shutting down its footwear line and cutting related staff following a downturn in overall sales. The provided text does not disclose the financial costs of the closure or the magnitude of the sales decline.",
-        "what_to_watch": "",
-        "content": "<p>Lululemon is shutting down its footwear line and cutting related staff following a downturn in overall sales. The provided text does not disclose the financial costs of the closure or the magnitude of the sales decline.</p>",
-        "tickers": [
-            "LULU"
-        ],
-        "slug": "lululemon-to-stop-selling-footwear-and-cut-staff-as-sales-849bbd"
     }
 ]

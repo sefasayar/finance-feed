@@ -1,5 +1,199 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-12/china-orders-state-firms-to-back-property-push-reforms",
+        "source": "Bloomberg",
+        "published": "2026-12-12 03:33",
+        "title": "China Calls on State Enterprises to Aid Real Estate Recovery",
+        "tag": "ECONOMY",
+        "sentiment": "BULLISH",
+        "ai_summary": "Authorities are pushing state-run companies to support structural reforms across the nation's troubled real estate sector. The government directive aims to lift the industry out of its protracted crisis.",
+        "market_impact": "Aids property sector",
+        "key_facts": [
+            "State-owned firms were asked to help establish a new model for property development.",
+            "The initiative forms part of reforms designed to revive the crisis-hit industry."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 148,
+        "analysis": "China is urging state-owned enterprises to foster a new property development model to revitalize the troubled industry. This directive indicates state support for the sector, but the snippet does not define the new model or specify any financial commitments.",
+        "what_to_watch": "",
+        "content": "<p>China is urging state-owned enterprises to foster a new property development model to revitalize the troubled industry. This directive indicates state support for the sector, but the snippet does not define the new model or specify any financial commitments.</p>",
+        "slug": "china-calls-on-state-enterprises-to-aid-real-estate-recovery-a88349"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+        "source": "CNBC",
+        "published": "2026-12-12 02:05",
+        "title": "Senate Approves Government Funding Bill to Avert Shutdown",
+        "tag": "ECONOMY",
+        "sentiment": "BULLISH",
+        "ai_summary": "Lawmakers passed legislation with only hours to spare to avoid a partial closure of the federal government. The measure provides extended financing to ensure government operations remain active.",
+        "market_impact": "Averts shutdown risk",
+        "key_facts": [
+            "The legislation extends federal funding through March 2027."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 85,
+        "analysis": "The Senate passed a measure preventing an imminent government shutdown with only hours remaining. The bill secures federal operational continuity, though the text does not outline the broader macroeconomic impact of extending spending at current levels.",
+        "what_to_watch": "",
+        "content": "<p>The Senate passed a measure preventing an imminent government shutdown with only hours remaining. The bill secures federal operational continuity, though the text does not outline the broader macroeconomic impact of extending spending at current levels.</p>",
+        "slug": "senate-approves-government-funding-bill-to-avert-shutdown-e319cc"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-12/imf-approves-1-2-billion-in-loans-to-bolster-pakistan-finances",
+        "source": "Bloomberg",
+        "published": "2026-12-12 01:21",
+        "title": "Pakistan Secures $1.2 Billion in Loan Funding From IMF",
+        "tag": "ECONOMY",
+        "sentiment": "BULLISH",
+        "ai_summary": "The International Monetary Fund authorized a substantial financial transfer to strengthen Pakistan's sovereign balance sheet. The credit injection provides economic assistance to the South Asian country amidst regional geopolitical tensions.",
+        "market_impact": "Bolsters Pakistan finances",
+        "key_facts": [
+            "The approved loan disbursement amounts to $1.2 billion.",
+            "The financing helps Pakistan address economic difficulties caused by Middle East conflict."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 207,
+        "analysis": "The International Monetary Fund approved the release of $1.2 billion in loans to support Pakistan's finances amid fallout from conflict in the Middle East. The loan provides immediate external liquidity to the country, though the text does not outline the program's structural conditions or repayment terms.",
+        "what_to_watch": "",
+        "content": "<p>The International Monetary Fund approved the release of $1.2 billion in loans to support Pakistan&#x27;s finances amid fallout from conflict in the Middle East. The loan provides immediate external liquidity to the country, though the text does not outline the program&#x27;s structural conditions or repayment terms.</p>",
+        "slug": "pakistan-secures-1-2-billion-in-loan-funding-from-imf-edbdf4"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-12 01:02",
+        "title": "Netflix Expands Sports Push With Multi-Billion World Cup Deal",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "The streaming platform is committing substantial capital to acquire broadcast rights for international soccer tournaments. However, industry analysts have expressed doubts about whether the high-priced investment will generate sufficient financial returns.",
+        "market_impact": "Expands sports programming",
+        "key_facts": [
+            "The rights package covers upcoming men's World Cup tournaments in the U.S."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 170,
+        "analysis": "Netflix is reportedly committing at least $3.5 billion for U.S. broadcast rights to upcoming men's World Cup tournaments. This investment accelerates Netflix's sports expansion, but the snippet does not provide the duration of the contract or projected advertising revenues.",
+        "what_to_watch": "",
+        "content": "<p>Netflix is reportedly committing at least $3.5 billion for U.S. broadcast rights to upcoming men&#x27;s World Cup tournaments. This investment accelerates Netflix&#x27;s sports expansion, but the snippet does not provide the duration of the contract or projected advertising revenues.</p>",
+        "tickers": [
+            "NFLX"
+        ],
+        "slug": "netflix-expands-sports-push-with-multi-billion-world-cup-379364"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-12/modi-eyes-major-trade-deals-in-global-trip-as-us-talks-drag-on",
+        "source": "Bloomberg",
+        "published": "2026-12-12 01:00",
+        "title": "Modi Aims to Conclude Two Trade Pacts Amid Stalled U.S. Talks",
+        "tag": "ECONOMY",
+        "sentiment": "BULLISH",
+        "ai_summary": "Indian Prime Minister Narendra Modi is traveling abroad to finalize cross-border commercial arrangements and form new international partnerships. The diplomatic effort seeks to alter perceptions of domestic protectionism amidst unresolved negotiations with the United States.",
+        "market_impact": "Expands trade relations",
+        "key_facts": [
+            "The prime minister is seeking to complete two major trade deals in just over a week."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 214,
+        "analysis": "Prime Minister Narendra Modi is attempting to seal two major trade deals within slightly more than a week as talks with the U.S. drag on. Securing these agreements could expand India's trade access and counter protectionist perceptions, but the snippet does not identify the prospective partner nations or trade sectors involved.",
+        "what_to_watch": "",
+        "content": "<p>Prime Minister Narendra Modi is attempting to seal two major trade deals within slightly more than a week as talks with the U.S. drag on. Securing these agreements could expand India&#x27;s trade access and counter protectionist perceptions, but the snippet does not identify the prospective partner nations or trade sectors involved.</p>",
+        "slug": "modi-aims-to-conclude-two-trade-pacts-amid-stalled-u-s-talks-27a7c4"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/19-stocks-that-were-up-at-least-5-as-the-s-p-500-sank-this-week-db4f894e?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-11 22:33",
+        "title": "Nineteen Equities Gain 5% or More Despite Broad Market Fall",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "A select group of individual shares recorded advances of at least 5% over the week while the broader market declined. The gains occurred against the backdrop of a falling S&P 500 index.",
+        "market_impact": "Selective stock gains",
+        "key_facts": [
+            "Meta Platforms and Broadcom were among the stocks bucking the weekly downtrend.",
+            "Coinbase also recorded weekly gains of at least 5%."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 88,
+        "analysis": "Nineteen individual equities gained at least 5% during a week when the benchmark S&P 500 index declined. While names such as Meta Platforms, Broadcom, and Coinbase showed relative strength, the snippet does not mention what specific catalysts drove these individual price increases.",
+        "what_to_watch": "",
+        "content": "<p>Nineteen individual equities gained at least 5% during a week when the benchmark S&amp;P 500 index declined. While names such as Meta Platforms, Broadcom, and Coinbase showed relative strength, the snippet does not mention what specific catalysts drove these individual price increases.</p>",
+        "tickers": [
+            "META",
+            "AVGO",
+            "COIN"
+        ],
+        "slug": "nineteen-equities-gain-5-or-more-despite-broad-market-fall-386a15"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
+        "source": "CNBC",
+        "published": "2026-12-11 22:29",
+        "title": "Nvidia Faces Deepening Crisis With Delayed Quarterly Filing",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "The tech firm has postponed its quarterly financial submission as its internal crisis escalates. This development has triggered heightened scrutiny regarding political and executive dynamics.",
+        "market_impact": "Pressures tech sentiment",
+        "key_facts": [
+            "The renewed scrutiny centers on President Donald Trump's role in leadership decisions."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 120,
+        "analysis": "Nvidia has delayed its quarterly filing while scrutiny mounts over Donald Trump's connection to Jensen Huang returning as chief executive. This scrutiny could affect investor confidence in the company's governance and reporting, but the snippet does not provide the reasons for the filing delay or details of Trump's involvement.",
+        "what_to_watch": "",
+        "content": "<p>Nvidia has delayed its quarterly filing while scrutiny mounts over Donald Trump&#x27;s connection to Jensen Huang returning as chief executive. This scrutiny could affect investor confidence in the company&#x27;s governance and reporting, but the snippet does not provide the reasons for the filing delay or details of Trump&#x27;s involvement.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "nvidia-faces-deepening-crisis-with-delayed-quarterly-filing-e55af5"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+        "source": "CNBC",
+        "published": "2026-12-11 21:41",
+        "title": "Principal Outage Disrupts 401(k) Plans at Major Employers",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "American Express and McCormick warned staff about ongoing retirement plan system issues. The disruptions stem from a service breakdown affecting their shared benefits administrator.",
+        "market_impact": "Service disruptions ongoing",
+        "key_facts": [
+            "The technical disruptions originated from 401(k) provider Principal Financial Group.",
+            "Multiple employers issued notices to their staff regarding the ongoing outage."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 153,
+        "analysis": "Multiple corporations experienced disruptions due to an outage at their 401(k) provider, Principal Financial Group. The incident presents operational and reputational challenges for Principal Financial Group, but the snippet does not indicate the cause of the failure or when service will be restored.",
+        "what_to_watch": "",
+        "content": "<p>Multiple corporations experienced disruptions due to an outage at their 401(k) provider, Principal Financial Group. The incident presents operational and reputational challenges for Principal Financial Group, but the snippet does not indicate the cause of the failure or when service will be restored.</p>",
+        "tickers": [
+            "AXP",
+            "MKC",
+            "PFG"
+        ],
+        "slug": "principal-outage-disrupts-401-k-plans-at-major-employers-aa6c01"
+    },
+    {
         "original_link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "published": "2026-12-11 09:32",
@@ -397,180 +591,5 @@
             "AVGO"
         ],
         "slug": "broadcom-gains-as-forecast-points-to-doubling-revenue-led-a0a933"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-        "source": "CNBC",
-        "published": "2026-12-10 00:08",
-        "title": "Senate Funding Talks Falter Ahead of Looming Government Shutdown Deadline",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "Lawmakers are rushing to approve a stopgap extension before federal spending authority expires at the close of Friday. Progress encountered hurdles in the Senate as the deadline to avert a shutdown rapidly approaches.",
-        "market_impact": "Policy uncertainty rising",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 124,
-        "analysis": "Current government operations face an imminent funding lapse at the end of the week if negotiations stall further. This raises the risk of federal disruptions, though the snippet does not confirm whether a compromise bill will be reached in time.",
-        "what_to_watch": "",
-        "content": "<p>Current government operations face an imminent funding lapse at the end of the week if negotiations stall further. This raises the risk of federal disruptions, though the snippet does not confirm whether a compromise bill will be reached in time.</p>",
-        "slug": "senate-funding-talks-falter-ahead-of-looming-government-ad09d6"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-        "source": "CNBC",
-        "published": "2026-12-09 23:53",
-        "title": "Nvidia Discloses Federal Inquiries Over Megaspeed in Delayed Quarterly Filing",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "Multiple government agencies including the SEC, DOJ, and Commerce Department are investigating matters connected to Megaspeed and other entities. The company's finance staff worked through the night to ensure the 10-Q report met its required submission deadline.",
-        "market_impact": "Negative for Nvidia",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts",
-            "analysis_not_specific_enough_to_source"
-        ],
-        "source_description_chars": 122,
-        "analysis": "The disclosure confirms regulatory and legal inquiries from three separate federal agencies regarding specific business relationships. This could increase legal and compliance scrutiny for Nvidia, though the report does not provide details on the nature of the allegations or any potential penalties.",
-        "what_to_watch": "",
-        "content": "<p>The disclosure confirms regulatory and legal inquiries from three separate federal agencies regarding specific business relationships. This could increase legal and compliance scrutiny for Nvidia, though the report does not provide details on the nature of the allegations or any potential penalties.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "nvidia-discloses-federal-inquiries-over-megaspeed-in-e35a23"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
-        "source": "Bloomberg",
-        "published": "2026-12-09 23:05",
-        "title": "US Stock Futures Fall While Treasuries Gain as Inflation Relief Fades",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Index futures gave up earlier session gains that had been driven by expectations that central bank tightening could remain limited while managing inflation. At the same time, government bonds extended their price advance.",
-        "market_impact": "Equities drop, bonds rise",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 179,
-        "analysis": "Equity futures reversed course despite earlier sentiment that rate increases might not need to be substantially higher. The shift reflects softening investor optimism for stocks alongside demand for government paper, but the text does not name the immediate trigger for the reversal.",
-        "what_to_watch": "",
-        "content": "<p>Equity futures reversed course despite earlier sentiment that rate increases might not need to be substantially higher. The shift reflects softening investor optimism for stocks alongside demand for government paper, but the text does not name the immediate trigger for the reversal.</p>",
-        "slug": "us-stock-futures-fall-while-treasuries-gain-as-inflation-7be23c"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10",
-        "source": "Bloomberg",
-        "published": "2026-12-09 23:02",
-        "title": "Crude Prices Slide for Second Day Amid Strong Supply Despite Tanker Strikes",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "Crude oil retreated for two consecutive trading sessions as ample global supply expectations countered Middle East tensions. Escalating attacks on regional shipping vessels failed to halt the downward price momentum.",
-        "market_impact": "Downward pressure on oil",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 123,
-        "analysis": "The oil market prioritized a strong supply outlook over geopolitical risks generated by shipping attacks in the Middle East. This shows supply fundamentals are temporarily eclipsing transit disruption fears, although the text does not provide specific production or inventory figures.",
-        "what_to_watch": "",
-        "content": "<p>The oil market prioritized a strong supply outlook over geopolitical risks generated by shipping attacks in the Middle East. This shows supply fundamentals are temporarily eclipsing transit disruption fears, although the text does not provide specific production or inventory figures.</p>",
-        "slug": "crude-prices-slide-for-second-day-amid-strong-supply-7a46ce"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-        "source": "CNBC",
-        "published": "2026-12-09 22:10",
-        "title": "Federal Reserve Implements Quarter-Point Rate Hike as Warsh Speaks",
-        "tag": "FED",
-        "sentiment": "BEARISH",
-        "ai_summary": "The central bank enacted a quarter-percentage-point increase to its benchmark interest rate on Wednesday. The move was paired with a subsequent press conference led by Warsh.",
-        "market_impact": "Tighter policy pressure",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 86,
-        "analysis": "The central bank proceeded with a 25-basis-point policy tightening at its midweek meeting. The immediate borrowing environment faces incremental tightening, but the provided text does not describe the specific takeaways or future policy guidance from the press briefing.",
-        "what_to_watch": "",
-        "content": "<p>The central bank proceeded with a 25-basis-point policy tightening at its midweek meeting. The immediate borrowing environment faces incremental tightening, but the provided text does not describe the specific takeaways or future policy guidance from the press briefing.</p>",
-        "slug": "federal-reserve-implements-quarter-point-rate-hike-as-warsh-00fc80"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-09/jbs-national-beef-targeted-by-usda-in-new-meatpacker-probe",
-        "source": "Bloomberg",
-        "published": "2026-12-09 20:59",
-        "title": "USDA Investigates JBS and National Beef Over Elevated Consumer Beef Prices",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "The US Department of Agriculture launched inquiries into Brazilian-owned processors JBS and National Beef. The regulatory action represents the Trump administration's newest effort addressing elevated beef prices in the domestic market.",
-        "market_impact": "Regulatory headwind for meatpackers",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 194,
-        "analysis": "Federal agricultural regulators are directly investigating two foreign-owned meat processors as part of an official crackdown on high consumer prices. This introduces regulatory uncertainty and potential government scrutiny for the meatpacking sector, though the snippet does not describe specific enforcement measures or penalties.",
-        "what_to_watch": "",
-        "content": "<p>Federal agricultural regulators are directly investigating two foreign-owned meat processors as part of an official crackdown on high consumer prices. This introduces regulatory uncertainty and potential government scrutiny for the meatpacking sector, though the snippet does not describe specific enforcement measures or penalties.</p>",
-        "tickers": [
-            "JBS"
-        ],
-        "slug": "usda-investigates-jbs-and-national-beef-over-elevated-d09885"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
-        "source": "CNBC",
-        "published": "2026-12-09 08:47",
-        "title": "FBI Warns AI Tools Allow Hackers to Launch Attacks Within Hours",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Cybercriminals are increasingly leveraging artificial intelligence to execute intrusions in less than three hours. An FBI official stressed the critical need for automated defensive measures to counter accelerated attack speeds.",
-        "market_impact": "Cybersecurity demand watch",
-        "key_facts": [
-            "Attacks can now be launched in under three hours due to artificial intelligence.",
-            "FBI Cyber Division Deputy Assistant Director Jason Bilnoski stated defenses must operate at machine speed."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 142,
-        "analysis": "Rapid attack deployment driven by AI is identified as a rising threat requiring machine-speed security responses. This dynamic could encourage greater corporate cybersecurity spending, but the snippet does not measure specific commercial impact or identify targeted sectors.",
-        "what_to_watch": "",
-        "content": "<p>Rapid attack deployment driven by AI is identified as a rising threat requiring machine-speed security responses. This dynamic could encourage greater corporate cybersecurity spending, but the snippet does not measure specific commercial impact or identify targeted sectors.</p>",
-        "slug": "fbi-warns-ai-tools-allow-hackers-to-launch-attacks-within-9fe289"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-09/aware-super-ceo-urges-selective-data-center-investment-video",
-        "source": "Bloomberg",
-        "published": "2026-12-09 08:38",
-        "title": "Aware Super Pursues Long-Term Data Center and AI Investments",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The chief executive of Aware Super advocated for a disciplined and selective strategy regarding artificial intelligence and cloud facilities. The fund treats data center assets as multi-year holdings rather than short-term trading opportunities.",
-        "market_impact": "Disciplined capital allocation",
-        "key_facts": [
-            "Deanne Stewart noted that the fund views data centers as long-term investments rather than multi-year trades.",
-            "The comments were delivered ahead of the Bloomberg Women, Money & Power conference in London."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 390,
-        "analysis": "Aware Super's commitment emphasizes long-term institutional capital deployment in cloud and data infrastructure. This highlights sustained investment interest, but the text does not disclose any specific target amounts or planned facility locations.",
-        "what_to_watch": "",
-        "content": "<p>Aware Super&#x27;s commitment emphasizes long-term institutional capital deployment in cloud and data infrastructure. This highlights sustained investment interest, but the text does not disclose any specific target amounts or planned facility locations.</p>",
-        "slug": "aware-super-pursues-long-term-data-center-and-ai-investments-4a42e7"
     }
 ]

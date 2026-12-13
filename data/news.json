@@ -1,5 +1,68 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter",
+        "source": "Bloomberg",
+        "published": "2026-12-13 08:00",
+        "title": "European Power Markets Flash Winter Warning on Renewable Discrepancies",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "Renewable energy generation from wind and solar facilities diverged significantly from forecasted levels on Monday. The resulting market turbulence has prompted concerns over electricity grid stability for the winter.",
+        "market_impact": "Power price volatility",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 154,
+        "analysis": "The primary operational concern is the substantial deviation between forecast models and actual wind and solar power generation. Such discrepancies may trigger electricity market volatility during cold months, but the report does not provide specific price changes or regional grid metrics.",
+        "what_to_watch": "",
+        "content": "<p>The primary operational concern is the substantial deviation between forecast models and actual wind and solar power generation. Such discrepancies may trigger electricity market volatility during cold months, but the report does not provide specific price changes or regional grid metrics.</p>",
+        "slug": "european-power-markets-flash-winter-warning-on-renewable-602cdc"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
+        "source": "CNBC",
+        "published": "2026-12-13 06:00",
+        "title": "BP Evaluates Capital Allocation After Surviving Takeover Speculation",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Management is weighing how to direct surplus cash generated from the Iran conflict toward business expansion or debt reduction. The energy company is also considering a potential resumption of share buybacks.",
+        "market_impact": "Potential capital returns",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 152,
+        "analysis": "The primary decision-relevant factor is BP's assessment of whether to restart share repurchases or further reduce debt. These capital decisions could support shareholder value, but the snippet does not provide specific financial figures or a definitive timeframe.",
+        "what_to_watch": "",
+        "content": "<p>The primary decision-relevant factor is BP&#x27;s assessment of whether to restart share repurchases or further reduce debt. These capital decisions could support shareholder value, but the snippet does not provide specific financial figures or a definitive timeframe.</p>",
+        "tickers": [
+            "BP"
+        ],
+        "slug": "bp-evaluates-capital-allocation-after-surviving-takeover-7352ed"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
+        "source": "CNBC",
+        "published": "2026-12-13 06:00",
+        "title": "German Defense Sector Gains Workers Amid Automotive Slump",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "A downturn in Germany's auto industry is enabling defense manufacturers to recruit qualified technical personnel. Tank transmission supplier RENK indicated that this workforce shift comes as military producers accelerate output.",
+        "market_impact": "Labor reallocation",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 152,
+        "analysis": "The most critical detail is the movement of skilled manufacturing labor from the declining auto industry to expanding defense firms. This trend may ease production bottlenecks for defense contractors, though the text does not establish the broader financial impact on the companies involved.",
+        "what_to_watch": "",
+        "content": "<p>The most critical detail is the movement of skilled manufacturing labor from the declining auto industry to expanding defense firms. This trend may ease production bottlenecks for defense contractors, though the text does not establish the broader financial impact on the companies involved.</p>",
+        "slug": "german-defense-sector-gains-workers-amid-automotive-slump-618304"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
         "source": "CNBC",
         "published": "2026-12-12 22:01",
@@ -103,6 +166,27 @@
         "what_to_watch": "",
         "content": "<p>The most critical metric is the $2,340 average expense imposed on US families since the Iran war started. Ongoing inflation coupled with Federal Reserve interest-rate increases could further squeeze consumer budgets, though specific future policy moves are not detailed.</p>",
         "slug": "iran-war-adds-2-340-cost-to-us-households-as-fed-rates-weigh-d2bd2e"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
+        "source": "CNBC",
+        "published": "2026-12-12 18:00",
+        "title": "Janus Henderson Issues Bull Market Warning Amid Rising Growth Concerns",
+        "tag": "FED",
+        "sentiment": "BEARISH",
+        "ai_summary": "Michael Contopoulos warned that an emerging dilemma may confront the Federal Reserve as economic expansion worries mount. He noted, however, that current conditions do not justify extreme defensive panic among investors.",
+        "market_impact": "Fed policy caution",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 104,
+        "analysis": "The most relevant point is the caution from Janus Henderson regarding an impending dilemma for central bank policymakers. Growing growth fears could affect broader equity sentiment, but the text does not detail specific economic indicators or policy steps.",
+        "what_to_watch": "",
+        "content": "<p>The most relevant point is the caution from Janus Henderson regarding an impending dilemma for central bank policymakers. Growing growth fears could affect broader equity sentiment, but the text does not detail specific economic indicators or policy steps.</p>",
+        "slug": "janus-henderson-issues-bull-market-warning-amid-rising-d35b54"
     },
     {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy",
@@ -485,97 +569,5 @@
         "what_to_watch": "",
         "content": "<p>Falling yields on government debt and a softer dollar provided immediate support for precious metals. This dynamic could bolster defensive assets, but the snippet does not reveal the magnitude of the rebound or specific yield levels.</p>",
         "slug": "gold-recovers-as-sliding-tech-shares-drag-treasury-yields-71c5c5"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-10 23:32",
-        "title": "Costco cuts prices on steak and coffee using tariff refunds",
-        "tag": "EARNINGS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The warehouse club has used tariff reimbursement money to discount groceries for shoppers. Management noted that the majority of expected funds have already arrived.",
-        "market_impact": "Margins face pressure",
-        "key_facts": [
-            "The company has collected $489 million in refunds under emergency-powers tariffs"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 129,
-        "analysis": "The key detail is that Costco has collected 90% of its anticipated $489 million in emergency tariff reimbursements. As these temporary inflows conclude, the retailer may struggle to sustain targeted food markdowns, though the text does not provide future pricing guidance.",
-        "what_to_watch": "",
-        "content": "<p>The key detail is that Costco has collected 90% of its anticipated $489 million in emergency tariff reimbursements. As these temporary inflows conclude, the retailer may struggle to sustain targeted food markdowns, though the text does not provide future pricing guidance.</p>",
-        "tickers": [
-            "COST"
-        ],
-        "slug": "costco-cuts-prices-on-steak-and-coffee-using-tariff-refunds-572a9c"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/10/cpi-inflation-november-2026-in-one-chart.html",
-        "source": "CNBC",
-        "published": "2026-12-10 19:05",
-        "title": "November 2026 CPI Drops on Cheaper Gasoline Despite Food Gains",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Cheaper gasoline drove an overall decline in the consumer price index during November. In contrast, household staples including food and electricity experienced price increases.",
-        "market_impact": "Mixed inflation picture",
-        "key_facts": [
-            "Gasoline prices led the November decrease in the consumer price index",
-            "Electricity and food costs rose during the same period"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 154,
-        "analysis": "The most notable data point is the headline CPI decline driven primarily by falling gasoline prices. This indicates headline easing, though rising food and electricity prices highlight persistent pressure in basic necessities that the snippet does not further quantify.",
-        "what_to_watch": "",
-        "content": "<p>The most notable data point is the headline CPI decline driven primarily by falling gasoline prices. This indicates headline easing, though rising food and electricity prices highlight persistent pressure in basic necessities that the snippet does not further quantify.</p>",
-        "slug": "november-2026-cpi-drops-on-cheaper-gasoline-despite-food-782460"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-10 19:03",
-        "title": "Yield Curve Flattens as Rate Hikes Continue and Bank Stocks Weaken",
-        "tag": "FED",
-        "sentiment": "BEARISH",
-        "ai_summary": "Federal Reserve interest rate increases are driving a flattening of the yield curve. Concurrently, weakness in bank equities is raising concerns about a potential inversion and economic downturn.",
-        "market_impact": "Recession warning signs",
-        "key_facts": [
-            "Bank equities have been weakening ahead of a possible inversion"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 89,
-        "analysis": "The core development is the flattening yield curve coupled with declining bank stock performance. This suggests rising recession worries in credit and financial markets, though the snippet does not confirm whether a full yield-curve inversion has occurred.",
-        "what_to_watch": "",
-        "content": "<p>The core development is the flattening yield curve coupled with declining bank stock performance. This suggests rising recession worries in credit and financial markets, though the snippet does not confirm whether a full yield-curve inversion has occurred.</p>",
-        "slug": "yield-curve-flattens-as-rate-hikes-continue-and-bank-stocks-ab450a"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-10/wall-street-whatsapp-retention-rules-to-get-sec-overhaul",
-        "source": "Bloomberg",
-        "published": "2026-12-10 18:57",
-        "title": "SEC Prepares Overhaul to Ease Wall Street WhatsApp Recordkeeping",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "The Securities and Exchange Commission is moving to significantly scale back messaging retention requirements for financial institutions. The change covers communications sent by brokers and advisers on WhatsApp and similar messaging applications.",
-        "market_impact": "Reduced compliance burden",
-        "key_facts": [
-            "The changes apply to brokers and advisers using WhatsApp and other communication tools"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 204,
-        "analysis": "The central fact is the SEC's plan to reduce tracking and retention mandates for broker and adviser communications on platforms like WhatsApp. This points to a potential easing of compliance burdens for financial institutions, though the text does not outline the exact implementation timeline or specific platform guidelines.",
-        "what_to_watch": "",
-        "content": "<p>The central fact is the SEC&#x27;s plan to reduce tracking and retention mandates for broker and adviser communications on platforms like WhatsApp. This points to a potential easing of compliance burdens for financial institutions, though the text does not outline the exact implementation timeline or specific platform guidelines.</p>",
-        "slug": "sec-prepares-overhaul-to-ease-wall-street-whatsapp-b4d5f7"
     }
 ]

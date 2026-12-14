@@ -1,5 +1,122 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/newsletters/2026-12-14/india-stocks-in-focus-as-canada-trade-pact-us-talks-fuel-optimism",
+        "source": "Bloomberg",
+        "published": "2026-12-14 02:39",
+        "title": "Indian Equities Gain Attention from Trade Negotiations and Record IPOs",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Market optimism in India is being supported by a trade pact with Canada alongside ongoing bilateral discussions with the United States. Concurrently, capital raised through initial public offerings in the country has achieved an annual record for the third consecutive year.",
+        "market_impact": "Indian equities",
+        "key_facts": [
+            "Optimism is fueled by a Canada trade pact and discussions with the United States",
+            "Fundraising via initial public offerings in India reached a record for the third year in a row"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "analysis_not_specific_enough_to_source"
+        ],
+        "source_description_chars": 81,
+        "analysis": "Investor sentiment is benefiting from international trade negotiations alongside robust domestic primary market activity. The text does not disclose the financial scope of the trade arrangements or specific market indices affected.",
+        "what_to_watch": "",
+        "content": "<p>Investor sentiment is benefiting from international trade negotiations alongside robust domestic primary market activity. The text does not disclose the financial scope of the trade arrangements or specific market indices affected.</p>",
+        "slug": "indian-equities-gain-attention-from-trade-negotiations-and-772475"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-14/another-record-year-for-indian-ipos-video",
+        "source": "Bloomberg",
+        "published": "2026-12-14 02:25",
+        "title": "India Sets Third Consecutive Annual Record in IPO Fundraising",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Initial public offering proceeds in India have set an all-time record for the third straight year, with total issuance projected to expand further. The upcoming pipeline remains robust, featuring 116 firms cleared for listings and another 90 awaiting regulatory consent.",
+        "market_impact": "Indian equity markets",
+        "key_facts": [
+            "Total IPO fundraising is expected to increase further beyond the current record",
+            "Regulators have cleared 116 companies to go public for next year",
+            "Another 90 companies are currently awaiting approval to launch initial public offerings"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 328,
+        "analysis": "A documented pipeline of over 200 prospective public listings underscores strong domestic capital market activity. What the text does not establish is the actual valuation, timing, or performance of these future offerings.",
+        "what_to_watch": "",
+        "content": "<p>A documented pipeline of over 200 prospective public listings underscores strong domestic capital market activity. What the text does not establish is the actual valuation, timing, or performance of these future offerings.</p>",
+        "slug": "india-sets-third-consecutive-annual-record-in-ipo-ed22eb"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+        "source": "CNBC",
+        "published": "2026-12-13 23:00",
+        "title": "South Korean President Highlights Attractiveness of Domestic Equities",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "South Korean President Lee Jae Myung stated to CNBC that current conditions might represent the cheapest time to purchase the nation's equities. He also addressed ongoing measures targeted at reducing the longstanding Korea discount.",
+        "market_impact": "South Korean stocks",
+        "key_facts": [
+            "Remarks were delivered during an exclusive interview with CNBC's Lisa Kim"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 156,
+        "analysis": "The president explicitly targeted market undervaluation and government initiatives aimed at resolving the country's discounted equity valuations. While these comments highlight state focus on market reform, the text does not detail any specific regulatory or policy measures being implemented.",
+        "what_to_watch": "",
+        "content": "<p>The president explicitly targeted market undervaluation and government initiatives aimed at resolving the country&#x27;s discounted equity valuations. While these comments highlight state focus on market reform, the text does not detail any specific regulatory or policy measures being implemented.</p>",
+        "slug": "south-korean-president-highlights-attractiveness-of-6bb0d3"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-13 15:56",
+        "title": "Federal Reserve Toughens Stance on Inflation and Interest Rate Hikes",
+        "tag": "FED",
+        "sentiment": "BEARISH",
+        "ai_summary": "Federal Reserve policymakers have shifted toward aggressive rhetoric regarding rate increases following sustained high inflation in the United States. Officials reportedly altered their posture primarily due to persistent spillover effects across the economy.",
+        "market_impact": "interest rate outlook",
+        "key_facts": [
+            "The change in posture comes after more than twelve months of elevated U.S. inflation"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 168,
+        "analysis": "The Federal Reserve's pivot follows more than a year of stubbornly elevated inflation and growing concerns over broader economic spillovers. However, the text does not outline specific target rates or the timing of upcoming monetary policy moves.",
+        "what_to_watch": "",
+        "content": "<p>The Federal Reserve&#x27;s pivot follows more than a year of stubbornly elevated inflation and growing concerns over broader economic spillovers. However, the text does not outline specific target rates or the timing of upcoming monetary policy moves.</p>",
+        "slug": "federal-reserve-toughens-stance-on-inflation-and-interest-9d6963"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/micron-could-bump-nvidia-as-the-s-p-500s-top-profit-grower-this-year-its-next-big-test-is-this-week-314611cc?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-13 15:00",
+        "title": "Micron Approaches Quarterly Earnings Amid Memory Chip Supply Shortage",
+        "tag": "EARNINGS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Micron is positioned to potentially surpass Nvidia as the premier profit growth leader in the S&P 500 this year. The company is scheduled to report its latest quarterly financial results on Thursday during an industry-wide crunch in memory chips.",
+        "market_impact": "Semiconductor shares",
+        "key_facts": [
+            "Micron could replace Nvidia as the top profit grower in the S&P 500 index this year",
+            "The semiconductor sector is currently experiencing an ongoing memory-chip supply crunch"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 87,
+        "analysis": "Micron faces an immediate test with its quarterly report while operating in an environment of constrained memory-chip supply. The excerpt does not provide earnings projections or confirm whether profit growth will ultimately outpace Nvidia.",
+        "what_to_watch": "Micron reports quarterly results on Thursday.",
+        "content": "<p>Micron faces an immediate test with its quarterly report while operating in an environment of constrained memory-chip supply. The excerpt does not provide earnings projections or confirm whether profit growth will ultimately outpace Nvidia.</p><p><strong>What to watch:</strong> Micron reports quarterly results on Thursday.</p>",
+        "tickers": [
+            "MU",
+            "NVDA"
+        ],
+        "slug": "micron-approaches-quarterly-earnings-amid-memory-chip-c003d3"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter",
         "source": "Bloomberg",
         "published": "2026-12-13 08:00",
@@ -455,119 +572,5 @@
             "COST"
         ],
         "slug": "bank-of-america-warns-popular-defensive-stocks-face-35839c"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-        "source": "CNBC",
-        "published": "2026-12-11 08:52",
-        "title": "Oil drops 5% on prospects of easing conflict with Iran",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "Crude benchmarks declined during Friday trading sessions. Traders responded to domestic governmental changes across the United States and Israel.",
-        "market_impact": "Lowers crude prices",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 133,
-        "analysis": "The decline was directly linked to growing expectations of diplomatic de-escalation surrounding Iran. This could lower risk premiums across the energy complex, though the snippet does not detail the specific political shifts or policy measures involved.",
-        "what_to_watch": "",
-        "content": "<p>The decline was directly linked to growing expectations of diplomatic de-escalation surrounding Iran. This could lower risk premiums across the energy complex, though the snippet does not detail the specific political shifts or policy measures involved.</p>",
-        "slug": "oil-drops-5-on-prospects-of-easing-conflict-with-iran-936afe"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-11/european-stocks-fall-most-in-three-weeks-on-mounting-ai-fears",
-        "source": "Bloomberg",
-        "published": "2026-12-11 08:20",
-        "title": "European equities hit largest slump since March on Fed and AI concerns",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Share benchmarks across Europe posted their sharpest retreat in several months. Market sentiment deteriorated amid rising concerns over tight US monetary policy and potential financing hurdles in artificial intelligence.",
-        "market_impact": "Broad equity selloff",
-        "key_facts": [
-            "The market decline marked the biggest single drop for European stocks since March"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 149,
-        "analysis": "The primary driver was twin anxiety over hawkish central bank policies and capital limitations within AI industries. This may restrict risk appetite across European sectors, though the text leaves out specific index performance numbers and company names.",
-        "what_to_watch": "",
-        "content": "<p>The primary driver was twin anxiety over hawkish central bank policies and capital limitations within AI industries. This may restrict risk appetite across European sectors, though the text leaves out specific index performance numbers and company names.</p>",
-        "slug": "european-equities-hit-largest-slump-since-march-on-fed-and-89d486"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-11/reliance-to-pay-india-govt-1-77b-to-settle-kg-basin-case",
-        "source": "Bloomberg",
-        "published": "2026-12-11 06:40",
-        "title": "Reliance Industries agrees to pay $1.77 billion to settle gas dispute",
-        "tag": "COMMODITIES",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The conglomerate agreed to settle a decade-long legal issue with the Indian government for 163.7 billion rupees. The dispute concerned revenue from gas migrating into its area from adjacent fields operated by a state-owned peer.",
-        "market_impact": "Large cash outflow",
-        "key_facts": [
-            "The settlement amount is 163.7 billion rupees, equal to approximately $1.8 billion",
-            "The conflict involved migrated natural gas from adjoining blocks run by Oil & Natural Gas Corp."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 261,
-        "analysis": "The resolution requires Reliance to pay roughly $1.8 billion to clear historical claims over disputed gas migration. While the payment eliminates a decade-long legal uncertainty, the provided text does not clarify the payment structure or its impact on earnings.",
-        "what_to_watch": "",
-        "content": "<p>The resolution requires Reliance to pay roughly $1.8 billion to clear historical claims over disputed gas migration. While the payment eliminates a decade-long legal uncertainty, the provided text does not clarify the payment structure or its impact on earnings.</p>",
-        "slug": "reliance-industries-agrees-to-pay-1-77-billion-to-settle-7b20e1"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-11 00:16",
-        "title": "GameStop slides 13% after plan to more than double share count",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "The retailer announced intentions to significantly expand its total pool of common shares. Management indicated that raised capital could potentially be allocated toward pursuing an acquisition of eBay.",
-        "market_impact": "Dilutes equity value",
-        "key_facts": [
-            "The equity issuance would more than double the company's existing share count",
-            "Proceeds from the proposed share sale could help finance an acquisition bid for eBay"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 109,
-        "analysis": "A proposal to more than double total outstanding shares drove an immediate double-digit retreat in GameStop's equity. The potential use of proceeds includes bidding on eBay, but the text does not confirm whether any formal proposal has been made or accepted.",
-        "what_to_watch": "",
-        "content": "<p>A proposal to more than double total outstanding shares drove an immediate double-digit retreat in GameStop&#x27;s equity. The potential use of proceeds includes bidding on eBay, but the text does not confirm whether any formal proposal has been made or accepted.</p>",
-        "tickers": [
-            "GME",
-            "EBAY"
-        ],
-        "slug": "gamestop-slides-13-after-plan-to-more-than-double-share-dc14fb"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets",
-        "source": "Bloomberg",
-        "published": "2026-12-10 23:35",
-        "title": "Gold recovers as sliding tech shares drag Treasury yields lower",
-        "tag": "COMMODITIES",
-        "sentiment": "BULLISH",
-        "ai_summary": "Bullion recovered following its most severe single-day downturn since September. An equity selloff in technology companies spurred safe-haven demand and pulled the greenback downward.",
-        "market_impact": "Lifts gold prices",
-        "key_facts": [
-            "The tech stock rout led to lower Treasury yields and a weaker US dollar"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 152,
-        "analysis": "Falling yields on government debt and a softer dollar provided immediate support for precious metals. This dynamic could bolster defensive assets, but the snippet does not reveal the magnitude of the rebound or specific yield levels.",
-        "what_to_watch": "",
-        "content": "<p>Falling yields on government debt and a softer dollar provided immediate support for precious metals. This dynamic could bolster defensive assets, but the snippet does not reveal the magnitude of the rebound or specific yield levels.</p>",
-        "slug": "gold-recovers-as-sliding-tech-shares-drag-treasury-yields-71c5c5"
     }
 ]

@@ -1,5 +1,195 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-15/inside-the-birkin-fund-that-returned-24-video",
+        "source": "Bloomberg",
+        "published": "2026-12-15 17:40",
+        "title": "Birkin Luxury Resale Fund Reports 24% Return Over 15 Months",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "A luxury resale vehicle managed by LUXUS generated a return of almost 24% over a 15-month span focusing on Hermès Birkin and Kelly bags. The performance diverged from public luxury stocks, which experienced market difficulties during the period.",
+        "market_impact": "Luxury market divergence",
+        "key_facts": [
+            "The fund concentrates specifically on Hermès Birkin and Kelly handbags",
+            "LUXUS is considering broadening its investment strategy into jewelry"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 332,
+        "analysis": "The fund's 24% return over 15 months highlights resilience in specific ultra-luxury handbags even as public luxury equity benchmarks faced headwinds. LUXUS is contemplating an expansion into jewelry, though the snippet does not provide specific asset figures or verify if broader alternative luxury funds can replicate these returns.",
+        "what_to_watch": "",
+        "content": "<p>The fund&#x27;s 24% return over 15 months highlights resilience in specific ultra-luxury handbags even as public luxury equity benchmarks faced headwinds. LUXUS is contemplating an expansion into jewelry, though the snippet does not provide specific asset figures or verify if broader alternative luxury funds can replicate these returns.</p>",
+        "slug": "birkin-luxury-resale-fund-reports-24-return-over-15-months-e7aa32"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-15/trump-downplays-expectations-for-xi-dinner-at-g20-video",
+        "source": "Bloomberg",
+        "published": "2026-12-15 17:32",
+        "title": "Trump and Xi to Discuss AI Guardrails at G20 Dinner",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "President Trump stated he will meet Chinese President Xi for a dinner on Tuesday evening to discuss potential guardrails for artificial intelligence. However, White House officials have tamped down expectations regarding any formal breakthroughs or trade deals.",
+        "market_impact": "Low breakthrough likelihood",
+        "key_facts": [
+            "White House aides have tempered expectations for breakthroughs or negotiations"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 261,
+        "analysis": "The primary focus of the meeting between Trump and Xi is potential artificial intelligence guardrails. With the White House downplaying the likelihood of negotiations or breakthroughs, immediate economic or policy shifts remain uncertain.",
+        "what_to_watch": "Trump hosts Xi for dinner on Tuesday evening.",
+        "content": "<p>The primary focus of the meeting between Trump and Xi is potential artificial intelligence guardrails. With the White House downplaying the likelihood of negotiations or breakthroughs, immediate economic or policy shifts remain uncertain.</p><p><strong>What to watch:</strong> Trump hosts Xi for dinner on Tuesday evening.</p>",
+        "slug": "trump-and-xi-to-discuss-ai-guardrails-at-g20-dinner-5e7c8e"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-15/starlink-set-sights-on-wireless-market-video",
+        "source": "Bloomberg",
+        "published": "2026-12-15 17:30",
+        "title": "Elon Musk Targets Mobile Carrier Market Following Starlink Expansion",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Elon Musk is preparing to enter the mobile phone carrier industry, expanding beyond his current operations in space, automotive, and broadband connectivity. His existing businesses already include the social media platform X and the Starlink satellite network.",
+        "market_impact": "Telecom competition watch",
+        "key_facts": [
+            "Musk's current operations include Starlink broadband and the X platform"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 336,
+        "analysis": "The central development is Musk's reported ambition to offer mobile phone carrier services to consumers. This move could signal long-term competitive pressure for existing telecom carriers, though the snippet does not provide product timelines, commercial partners, or regulatory details.",
+        "what_to_watch": "",
+        "content": "<p>The central development is Musk&#x27;s reported ambition to offer mobile phone carrier services to consumers. This move could signal long-term competitive pressure for existing telecom carriers, though the snippet does not provide product timelines, commercial partners, or regulatory details.</p>",
+        "slug": "elon-musk-targets-mobile-carrier-market-following-starlink-590ddc"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+        "source": "CNBC",
+        "published": "2026-12-15 16:54",
+        "title": "GM Names Anderson as President and Shifts Reuss to Vice Chair",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "General Motors announced on Tuesday that product chief Sterling Anderson will take over the role of president from Mark Reuss. Reuss will transition to vice chair, with both appointments scheduled to take effect on Jan. 11.",
+        "market_impact": "Neutral leadership transition",
+        "key_facts": [
+            "Sterling Anderson was GM's product chief prior to the promotion",
+            "Executive changes take place amid broader speculation over Barra's succession"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 149,
+        "analysis": "The central development is GM's dual executive reshuffle promoting Anderson to president and Reuss to vice chair. The move comes amid speculation regarding Mary Barra's succession, though the snippet does not confirm any planned changes to the chief executive role.",
+        "what_to_watch": "Both executive leadership changes become effective on Jan. 11.",
+        "content": "<p>The central development is GM&#x27;s dual executive reshuffle promoting Anderson to president and Reuss to vice chair. The move comes amid speculation regarding Mary Barra&#x27;s succession, though the snippet does not confirm any planned changes to the chief executive role.</p><p><strong>What to watch:</strong> Both executive leadership changes become effective on Jan. 11.</p>",
+        "tickers": [
+            "GM"
+        ],
+        "slug": "gm-names-anderson-as-president-and-shifts-reuss-to-vice-3295b3"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
+        "source": "CNBC",
+        "published": "2026-12-15 16:53",
+        "title": "Lakers Allege Possible Theft After Charter Threatens Sports TV Contract",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "The Los Angeles Lakers sent a formal letter to Charter after the company threatened to end the team's regional sports network broadcast deal. In the communication, the basketball team accused Charter of potentially engaging in theft.",
+        "market_impact": "Charter dispute risks",
+        "key_facts": [
+            "Charter threatened to terminate the Lakers' regional sports network deal",
+            "The Lakers sent a formal letter responding to Charter's threat"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 160,
+        "analysis": "The critical fact is Charter's threat to shut down the Lakers' regional sports network, prompting sharp accusations of possible theft from the team. This dispute could disrupt regional broadcasting operations, though the snippet does not state whether legal action has been filed or when the contract ends.",
+        "what_to_watch": "",
+        "content": "<p>The critical fact is Charter&#x27;s threat to shut down the Lakers&#x27; regional sports network, prompting sharp accusations of possible theft from the team. This dispute could disrupt regional broadcasting operations, though the snippet does not state whether legal action has been filed or when the contract ends.</p>",
+        "tickers": [
+            "CHTR"
+        ],
+        "slug": "lakers-allege-possible-theft-after-charter-threatens-sports-9b7fdb"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-15 16:43",
+        "title": "Pfizer Shares Drop on Weaker-Than-Expected Sales Projections for Next Year",
+        "tag": "EARNINGS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Pfizer anticipates that its sales next year will fall short of expectations, driving its shares lower. The projection follows a period in which the pharmaceutical company deployed $80 billion to develop or acquire its next major drug.",
+        "market_impact": "Pfizer shares decline",
+        "key_facts": [
+            "Pfizer spent $80 billion in an effort to discover a new blockbuster drug",
+            "Pfizer stock is declining following the reduced sales outlook"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 83,
+        "analysis": "The drugmaker's projection of lower-than-anticipated sales next year represents the main headwind hurting investor sentiment. The update could weigh on Pfizer's near-term valuation, although the snippet does not provide the specific revenue target or the exact timeline for its 2027 outlook.",
+        "what_to_watch": "",
+        "content": "<p>The drugmaker&#x27;s projection of lower-than-anticipated sales next year represents the main headwind hurting investor sentiment. The update could weigh on Pfizer&#x27;s near-term valuation, although the snippet does not provide the specific revenue target or the exact timeline for its 2027 outlook.</p>",
+        "tickers": [
+            "PFE"
+        ],
+        "slug": "pfizer-shares-drop-on-weaker-than-expected-sales-6cccb6"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+        "source": "CNBC",
+        "published": "2026-12-15 16:42",
+        "title": "Gas Prices Drop to Early March Lows Despite Lingering Middle East Tension",
+        "tag": "COMMODITIES",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Fuel costs have declined recently but remain elevated compared to historical norms for mid-December. At the same time, regional supply conditions in the Middle East face risks due to ongoing attacks on tankers by Iran.",
+        "market_impact": "Mixed for energy",
+        "key_facts": [
+            "Prices are unusually elevated for the middle of December",
+            "Iranian tanker strikes are keeping Middle East supply conditions fragile"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 127,
+        "analysis": "Falling retail fuel prices suggest temporary relief for consumers, but continuing regional tanker strikes create persistent supply uncertainty. These conditions may limit further downside in oil prices, though the text does not quantify the specific price levels or supply losses.",
+        "what_to_watch": "",
+        "content": "<p>Falling retail fuel prices suggest temporary relief for consumers, but continuing regional tanker strikes create persistent supply uncertainty. These conditions may limit further downside in oil prices, though the text does not quantify the specific price levels or supply losses.</p>",
+        "slug": "gas-prices-drop-to-early-march-lows-despite-lingering-ae7779"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-15 15:47",
+        "title": "Principal Financial Restores 401(k) Service After Cyber Outage",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Principal Financial has restored online access to its retirement platforms after a cybersecurity incident locked thousands of customers out of their accounts. Following the resolution of the disruption, participants are once again permitted to complete transactions.",
+        "market_impact": "Operations restored",
+        "key_facts": [
+            "Thousands of account holders were locked out by the cybersecurity incident",
+            "Retirement plan participants are now able to complete transactions again"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 128,
+        "analysis": "The pivotal detail is that Principal Financial has resolved the cybersecurity incident and re-enabled customer transactions. While operational continuity is restored, the snippet does not clarify the root cause of the breach or whether any client data was compromised.",
+        "what_to_watch": "",
+        "content": "<p>The pivotal detail is that Principal Financial has resolved the cybersecurity incident and re-enabled customer transactions. While operational continuity is restored, the snippet does not clarify the root cause of the breach or whether any client data was compromised.</p>",
+        "tickers": [
+            "PFG"
+        ],
+        "slug": "principal-financial-restores-401-k-service-after-cyber-648bc9"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/videos/2026-12-14/goldman-etf-assets-boom-under-bryon-lake-video",
         "source": "Bloomberg",
         "published": "2026-12-14 20:02",
@@ -390,181 +580,5 @@
         "what_to_watch": "",
         "content": "<p>The most significant fact is the extension of federal agency financing through mid-March. This eliminates immediate shutdown disruptions for the public sector, but the snippet does not reveal whether a longer-term budget solution is in progress.</p>",
         "slug": "trump-signs-stopgap-bill-to-prevent-us-government-shutdown-3486e8"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period",
-        "source": "Bloomberg",
-        "published": "2026-12-12 20:45",
-        "title": "Peru Senate Terminates Informal Mining Permits With Grace Period",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "Lawmakers in Peru's Senate voted to cancel a contentious permit system that let informal gold and copper extractors operate under relaxed rules. The decision follows alerts that the informal operations were acting as cover for organized criminal networks.",
-        "market_impact": "Mining supply affected",
-        "key_facts": [
-            "The permits applied to informal extraction of both gold and copper.",
-            "Officials warned the permit system had been exploited to shield organized crime."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 212,
-        "analysis": "The primary fact is the legislative end to informal mining permits with a one-year transition period. This change could disrupt informal copper and gold output in Peru, although the full effect on total national mineral production is not established.",
-        "what_to_watch": "",
-        "content": "<p>The primary fact is the legislative end to informal mining permits with a one-year transition period. This change could disrupt informal copper and gold output in Peru, although the full effect on total national mineral production is not established.</p>",
-        "slug": "peru-senate-terminates-informal-mining-permits-with-grace-9e2da4"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
-        "source": "CNBC",
-        "published": "2026-12-12 20:28",
-        "title": "Trump Expected to Sign Vietnam Trade Pact and Meet China's Xi",
-        "tag": "ECONOMY",
-        "sentiment": "BULLISH",
-        "ai_summary": "President Donald Trump is scheduled to sign a trade agreement with Vietnam on Monday during the G20 summit in Florida. He is also anticipated to hold a meeting with Chinese President Xi Jinping at the event.",
-        "market_impact": "Trade sentiment boosts",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 108,
-        "analysis": "The central development is the planned signing of a bilateral trade pact alongside high-level diplomatic discussions between the US and China. This could signal easing trade barriers, though the text leaves the specific terms and scope of the agreement undisclosed.",
-        "what_to_watch": "Watch for the scheduled signing of the Vietnam trade deal on Monday at the G20 summit.",
-        "content": "<p>The central development is the planned signing of a bilateral trade pact alongside high-level diplomatic discussions between the US and China. This could signal easing trade barriers, though the text leaves the specific terms and scope of the agreement undisclosed.</p><p><strong>What to watch:</strong> Watch for the scheduled signing of the Vietnam trade deal on Monday at the G20 summit.</p>",
-        "slug": "trump-expected-to-sign-vietnam-trade-pact-and-meet-china-s-9fdb44"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly",
-        "source": "Bloomberg",
-        "published": "2026-12-12 20:00",
-        "title": "AI Potential Lifts Software Debt Even as Distressed Loans Swing",
-        "tag": "TECH",
-        "sentiment": "BULLISH",
-        "ai_summary": "Debt investors are showing increased interest in software corporate credit despite volatility in troubled loans. Market participants expect artificial intelligence to benefit select industry firms while hurting others.",
-        "market_impact": "Selective credit gains",
-        "key_facts": [
-            "Distressed loan prices in the software space have experienced swings.",
-            "Investors anticipate artificial intelligence will create distinct winners and losers."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 186,
-        "analysis": "The pivotal development is debt investors selectively acquiring software loans based on artificial intelligence positioning. This suggests credit performance across the software industry may diverge, though specific winning and losing issuers are not named.",
-        "what_to_watch": "",
-        "content": "<p>The pivotal development is debt investors selectively acquiring software loans based on artificial intelligence positioning. This suggests credit performance across the software industry may diverge, though specific winning and losing issuers are not named.</p>",
-        "slug": "ai-potential-lifts-software-debt-even-as-distressed-loans-437b57"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-12 19:50",
-        "title": "Iran War Adds $2,340 Cost to US Households as Fed Rates Weigh",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "American households are experiencing an estimated financial burden of $2,340 each following the onset of the war in Iran. The conflict has spurred price increases at fuel stations, supermarkets, and other retail sectors.",
-        "market_impact": "Inflation strain rises",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 117,
-        "analysis": "The most critical metric is the $2,340 average expense imposed on US families since the Iran war started. Ongoing inflation coupled with Federal Reserve interest-rate increases could further squeeze consumer budgets, though specific future policy moves are not detailed.",
-        "what_to_watch": "",
-        "content": "<p>The most critical metric is the $2,340 average expense imposed on US families since the Iran war started. Ongoing inflation coupled with Federal Reserve interest-rate increases could further squeeze consumer budgets, though specific future policy moves are not detailed.</p>",
-        "slug": "iran-war-adds-2-340-cost-to-us-households-as-fed-rates-weigh-d2bd2e"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/12/bull-market-warning-janus-henderson-reacts-to-fed-hikes-growth-scare.html",
-        "source": "CNBC",
-        "published": "2026-12-12 18:00",
-        "title": "Janus Henderson Issues Bull Market Warning Amid Rising Growth Concerns",
-        "tag": "FED",
-        "sentiment": "BEARISH",
-        "ai_summary": "Michael Contopoulos warned that an emerging dilemma may confront the Federal Reserve as economic expansion worries mount. He noted, however, that current conditions do not justify extreme defensive panic among investors.",
-        "market_impact": "Fed policy caution",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 104,
-        "analysis": "The most relevant point is the caution from Janus Henderson regarding an impending dilemma for central bank policymakers. Growing growth fears could affect broader equity sentiment, but the text does not detail specific economic indicators or policy steps.",
-        "what_to_watch": "",
-        "content": "<p>The most relevant point is the caution from Janus Henderson regarding an impending dilemma for central bank policymakers. Growing growth fears could affect broader equity sentiment, but the text does not detail specific economic indicators or policy steps.</p>",
-        "slug": "janus-henderson-issues-bull-market-warning-amid-rising-d35b54"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy",
-        "source": "Bloomberg",
-        "published": "2026-12-12 14:30",
-        "title": "Drops in US Bank Equities Signal Growing Concerns for Markets",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Declines in US banking shares are raising flags across financial markets due to the industry's widespread connections. Lenders play an integral role linking everyday consumers, corporate enterprises, and government regulators.",
-        "market_impact": "Broader market caution",
-        "key_facts": [
-            "US banks connect consumers, commercial businesses, and Washington policymakers."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 212,
-        "analysis": "The crucial observation is that sharp downturns in bank equities often serve as a leading warning sign for the wider financial system. Continued weakness may imply headwinds for broader economic activity, but specific banks and losses are not identified.",
-        "what_to_watch": "",
-        "content": "<p>The crucial observation is that sharp downturns in bank equities often serve as a leading warning sign for the wider financial system. Continued weakness may imply headwinds for broader economic activity, but specific banks and losses are not identified.</p>",
-        "slug": "drops-in-us-bank-equities-signal-growing-concerns-for-2df1eb"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
-        "source": "CNBC",
-        "published": "2026-12-12 12:00",
-        "title": "Manheim Invests to Defend Auto Auction Lead Against Rivals",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Nearly 12 million pre-owned vehicles are projected to pass through auction channels in 2026. Manheim, the top player in the space, is deploying capital to protect its market share against competitors such as Carvana.",
-        "market_impact": "Auto retail competition",
-        "key_facts": [
-            "Nearly 12 million used vehicles are expected to move through auctions in 2026.",
-            "Manheim is the largest player in the US used-car auction industry."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 136,
-        "analysis": "The key detail is Manheim's capital deployment aimed at countering competitive pressure from digital and physical rivals. This indicates heightened competition within wholesale vehicle channels, but the snippet does not provide specific investment figures or financial results.",
-        "what_to_watch": "",
-        "content": "<p>The key detail is Manheim&#x27;s capital deployment aimed at countering competitive pressure from digital and physical rivals. This indicates heightened competition within wholesale vehicle channels, but the snippet does not provide specific investment figures or financial results.</p>",
-        "tickers": [
-            "CVNA"
-        ],
-        "slug": "manheim-invests-to-defend-auto-auction-lead-against-rivals-b88e8d"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-12/china-orders-state-firms-to-back-property-push-reforms",
-        "source": "Bloomberg",
-        "published": "2026-12-12 03:33",
-        "title": "China Calls on State Enterprises to Aid Real Estate Recovery",
-        "tag": "ECONOMY",
-        "sentiment": "BULLISH",
-        "ai_summary": "Authorities are pushing state-run companies to support structural reforms across the nation's troubled real estate sector. The government directive aims to lift the industry out of its protracted crisis.",
-        "market_impact": "Aids property sector",
-        "key_facts": [
-            "State-owned firms were asked to help establish a new model for property development.",
-            "The initiative forms part of reforms designed to revive the crisis-hit industry."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 148,
-        "analysis": "China is urging state-owned enterprises to foster a new property development model to revitalize the troubled industry. This directive indicates state support for the sector, but the snippet does not define the new model or specify any financial commitments.",
-        "what_to_watch": "",
-        "content": "<p>China is urging state-owned enterprises to foster a new property development model to revitalize the troubled industry. This directive indicates state support for the sector, but the snippet does not define the new model or specify any financial commitments.</p>",
-        "slug": "china-calls-on-state-enterprises-to-aid-real-estate-recovery-a88349"
     }
 ]

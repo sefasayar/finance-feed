@@ -1,5 +1,150 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+        "source": "CNBC",
+        "published": "2026-12-16 20:33",
+        "title": "Principal Financial CEO Says AI Cyberattack Caused 12-Day Outage",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "Principal Financial Group suffered an operational disruption that lasted roughly 12 days. Chief Executive Officer Deanna Strable revealed indications that artificial intelligence was utilized in the cyber incident.",
+        "market_impact": "Cybersecurity Concerns Raised",
+        "key_facts": [
+            "Principal Financial Group operates as a 401(k) provider"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 153,
+        "analysis": "The central detail is the executive confirmation that artificial intelligence appears to have played a role in the 12-day shutdown. This disruption highlights technological risks for retirement administrators, but the snippet does not disclose any financial losses or data theft.",
+        "what_to_watch": "",
+        "content": "<p>The central detail is the executive confirmation that artificial intelligence appears to have played a role in the 12-day shutdown. This disruption highlights technological risks for retirement administrators, but the snippet does not disclose any financial losses or data theft.</p>",
+        "tickers": [
+            "PFG"
+        ],
+        "slug": "principal-financial-ceo-says-ai-cyberattack-caused-12-day-2b04c2"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-16/market-volatility-complicates-ipo-decisions-turturici-video",
+        "source": "Bloomberg",
+        "published": "2026-12-16 20:11",
+        "title": "Barclays ECM Head Warns Conditions Unfavorable for Initial Public Offerings",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Barclays executive Jamie Turturici stated that current conditions are challenging for private firms aiming to list publicly. The evaluation was shared during a discussion focusing on the IPO landscape approaching 2027.",
+        "market_impact": "Subdued IPO Activity",
+        "key_facts": [
+            "Jamie Turturici oversees TMT equity capital markets at Barclays"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 176,
+        "analysis": "The primary insight is an assessment from Barclays equity capital markets leadership that it is not an opportune time to launch new public listings. This points to subdued equity issuance in the near term, though specific pipeline metrics were not disclosed.",
+        "what_to_watch": "",
+        "content": "<p>The primary insight is an assessment from Barclays equity capital markets leadership that it is not an opportune time to launch new public listings. This points to subdued equity issuance in the near term, though specific pipeline metrics were not disclosed.</p>",
+        "tickers": [
+            "BCS"
+        ],
+        "slug": "barclays-ecm-head-warns-conditions-unfavorable-for-initial-6997df"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+        "source": "CNBC",
+        "published": "2026-12-16 19:37",
+        "title": "Bank ETFs Enter Bear Market After 12-Day Slump",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "A pair of banking exchange-traded funds declined across 12 consecutive trading days through Tuesday. Market participants reacted to threats stemming from cybersecurity issues alongside a flattening Treasury yield curve.",
+        "market_impact": "Bank Stocks Pressured",
+        "key_facts": [
+            "The losing streak extended through Tuesday's market close",
+            "Investor concerns centered on cybersecurity vulnerabilities and Treasury yield curve flattening"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 147,
+        "analysis": "The record 12-session slide has pushed the banking sector into formal bear market territory. The decline underscores sensitivity to a flatter yield curve and cyber threats, though the report does not name the specific funds involved.",
+        "what_to_watch": "",
+        "content": "<p>The record 12-session slide has pushed the banking sector into formal bear market territory. The decline underscores sensitivity to a flatter yield curve and cyber threats, though the report does not name the specific funds involved.</p>",
+        "slug": "bank-etfs-enter-bear-market-after-12-day-slump-1411a8"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-16 18:15",
+        "title": "Senate to Question Howard Lutnick Over Nvidia as Post Risks Emerge",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "The Senate is scheduled to question Commerce Secretary Howard Lutnick regarding chipmaker Nvidia. Lutnick faces broad speculation regarding the potential loss of his cabinet position.",
+        "market_impact": "Tech Policy Uncertainty",
+        "key_facts": [
+            "The Commerce Secretary is seen as vulnerable to being removed from office"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 89,
+        "analysis": "The primary development is tomorrow's congressional questioning of the Commerce Secretary regarding Nvidia. This scrutiny introduces regulatory uncertainty around government tech policy, though the snippet does not detail the specific accusations or policy targets.",
+        "what_to_watch": "The Senate will question Howard Lutnick tomorrow.",
+        "content": "<p>The primary development is tomorrow&#x27;s congressional questioning of the Commerce Secretary regarding Nvidia. This scrutiny introduces regulatory uncertainty around government tech policy, though the snippet does not detail the specific accusations or policy targets.</p><p><strong>What to watch:</strong> The Senate will question Howard Lutnick tomorrow.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "senate-to-question-howard-lutnick-over-nvidia-as-post-risks-10d3d7"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+        "source": "CNBC",
+        "published": "2026-12-16 15:27",
+        "title": "US Homebuilder Sentiment Drops to 15-Year Low in December",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "Industry sentiment fell to its weakest mark in 15 years during December. Construction companies are dealing with elevated borrowing costs alongside heightened economic uncertainty and rising expenses.",
+        "market_impact": "Housing Sector Weakness",
+        "key_facts": [
+            "Builders cite pressure from elevated interest rates and rising costs"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 147,
+        "analysis": "The critical takeaway is that sentiment has deteriorated to levels not seen in 15 years due to interest rates and costs. This weakness suggests persistent headwinds for residential construction, though the text does not clarify whether buyer demand has completely stopped.",
+        "what_to_watch": "",
+        "content": "<p>The critical takeaway is that sentiment has deteriorated to levels not seen in 15 years due to interest rates and costs. This weakness suggests persistent headwinds for residential construction, though the text does not clarify whether buyer demand has completely stopped.</p>",
+        "slug": "us-homebuilder-sentiment-drops-to-15-year-low-in-december-0b23b8"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade",
+        "source": "Bloomberg",
+        "published": "2026-12-16 12:57",
+        "title": "US Stocks Advance as Artificial Intelligence Trade Sentiment Rebounds",
+        "tag": "TECH",
+        "sentiment": "BULLISH",
+        "ai_summary": "American equities experienced a strong rally on Wednesday led by gains in technology shares. The turnaround followed weeks of selling as investor appetite for artificial intelligence assets improved.",
+        "market_impact": "Tech Equities Rally",
+        "key_facts": [
+            "The rally ended a weeks-long downturn in artificial intelligence assets"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 133,
+        "analysis": "The key development is Wednesday's rebound in US equity markets powered by a recovery in artificial intelligence sentiment. This suggests a reprieve for the technology sector, but the brief text does not establish the longevity of the buying trend.",
+        "what_to_watch": "",
+        "content": "<p>The key development is Wednesday&#x27;s rebound in US equity markets powered by a recovery in artificial intelligence sentiment. This suggests a reprieve for the technology sector, but the brief text does not establish the longevity of the buying trend.</p>",
+        "slug": "us-stocks-advance-as-artificial-intelligence-trade-6c4e41"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
         "source": "CNBC",
         "published": "2026-12-16 07:58",
@@ -448,139 +593,5 @@
             "ORCL"
         ],
         "slug": "oracle-faces-rising-capital-costs-ahead-of-post-market-e8af21"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-14/wheat-extends-drop-on-argentina-outlook-ukraine-holiday-truce",
-        "source": "Bloomberg",
-        "published": "2026-12-14 05:03",
-        "title": "Soybean Futures Drop Ahead of US-China Talks at G20 Summit",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "Soybean futures dropped as market participants anticipated potential agricultural policy signals from the Group of 20 summit in Miami. Traders are assessing bilateral trade conditions with China, which represents the largest purchaser of the agricultural commodity.",
-        "market_impact": "Soy prices slide",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 185,
-        "analysis": "Market participants are awaiting clarity on agricultural trade terms between the United States and China during the Miami summit. Ongoing trade uncertainty could dictate near-term export volumes, but the snippet does not establish whether any trade resolution will emerge.",
-        "what_to_watch": "The Group of 20 summit in Miami will be monitored for trade developments between the US and China.",
-        "content": "<p>Market participants are awaiting clarity on agricultural trade terms between the United States and China during the Miami summit. Ongoing trade uncertainty could dictate near-term export volumes, but the snippet does not establish whether any trade resolution will emerge.</p><p><strong>What to watch:</strong> The Group of 20 summit in Miami will be monitored for trade developments between the US and China.</p>",
-        "slug": "soybean-futures-drop-ahead-of-us-china-talks-at-g20-summit-29cdad"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/newsletters/2026-12-14/india-stocks-in-focus-as-canada-trade-pact-us-talks-fuel-optimism",
-        "source": "Bloomberg",
-        "published": "2026-12-14 02:39",
-        "title": "Indian Equities Gain Attention from Trade Negotiations and Record IPOs",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Market optimism in India is being supported by a trade pact with Canada alongside ongoing bilateral discussions with the United States. Concurrently, capital raised through initial public offerings in the country has achieved an annual record for the third consecutive year.",
-        "market_impact": "Indian equities",
-        "key_facts": [
-            "Optimism is fueled by a Canada trade pact and discussions with the United States",
-            "Fundraising via initial public offerings in India reached a record for the third year in a row"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "analysis_not_specific_enough_to_source"
-        ],
-        "source_description_chars": 81,
-        "analysis": "Investor sentiment is benefiting from international trade negotiations alongside robust domestic primary market activity. The text does not disclose the financial scope of the trade arrangements or specific market indices affected.",
-        "what_to_watch": "",
-        "content": "<p>Investor sentiment is benefiting from international trade negotiations alongside robust domestic primary market activity. The text does not disclose the financial scope of the trade arrangements or specific market indices affected.</p>",
-        "slug": "indian-equities-gain-attention-from-trade-negotiations-and-772475"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-14/another-record-year-for-indian-ipos-video",
-        "source": "Bloomberg",
-        "published": "2026-12-14 02:25",
-        "title": "India Sets Third Consecutive Annual Record in IPO Fundraising",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Initial public offering proceeds in India have set an all-time record for the third straight year, with total issuance projected to expand further. The upcoming pipeline remains robust, featuring 116 firms cleared for listings and another 90 awaiting regulatory consent.",
-        "market_impact": "Indian equity markets",
-        "key_facts": [
-            "Total IPO fundraising is expected to increase further beyond the current record",
-            "Regulators have cleared 116 companies to go public for next year",
-            "Another 90 companies are currently awaiting approval to launch initial public offerings"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 328,
-        "analysis": "A documented pipeline of over 200 prospective public listings underscores strong domestic capital market activity. What the text does not establish is the actual valuation, timing, or performance of these future offerings.",
-        "what_to_watch": "",
-        "content": "<p>A documented pipeline of over 200 prospective public listings underscores strong domestic capital market activity. What the text does not establish is the actual valuation, timing, or performance of these future offerings.</p>",
-        "slug": "india-sets-third-consecutive-annual-record-in-ipo-ed22eb"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
-        "source": "CNBC",
-        "published": "2026-12-13 23:00",
-        "title": "South Korean President Highlights Attractiveness of Domestic Equities",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "South Korean President Lee Jae Myung stated to CNBC that current conditions might represent the cheapest time to purchase the nation's equities. He also addressed ongoing measures targeted at reducing the longstanding Korea discount.",
-        "market_impact": "South Korean stocks",
-        "key_facts": [
-            "Remarks were delivered during an exclusive interview with CNBC's Lisa Kim"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 156,
-        "analysis": "The president explicitly targeted market undervaluation and government initiatives aimed at resolving the country's discounted equity valuations. While these comments highlight state focus on market reform, the text does not detail any specific regulatory or policy measures being implemented.",
-        "what_to_watch": "",
-        "content": "<p>The president explicitly targeted market undervaluation and government initiatives aimed at resolving the country&#x27;s discounted equity valuations. While these comments highlight state focus on market reform, the text does not detail any specific regulatory or policy measures being implemented.</p>",
-        "slug": "south-korean-president-highlights-attractiveness-of-6bb0d3"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
-        "source": "Bloomberg",
-        "published": "2026-12-13 22:06",
-        "title": "US Equities Decline as Investors Await Inflation Data and Earnings",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "American equities moved lower as a cautious tone took hold across financial markets. Investors refrained from risk-taking prior to after-hours earnings from Oracle Corp. and forthcoming inflation reports due later in the week.",
-        "market_impact": "US stocks drop",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 120,
-        "analysis": "Wall Street retreated as market participants positioned cautiously ahead of Oracle's post-market earnings and upcoming inflation readings. This risk-off stance suggests sensitivity to price pressures and tech earnings, but the snippet does not indicate the anticipated inflation numbers.",
-        "what_to_watch": "Oracle Corp. is scheduled to release earnings results after the market close, with additional inflation reports due later this week.",
-        "content": "<p>Wall Street retreated as market participants positioned cautiously ahead of Oracle&#x27;s post-market earnings and upcoming inflation readings. This risk-off stance suggests sensitivity to price pressures and tech earnings, but the snippet does not indicate the anticipated inflation numbers.</p><p><strong>What to watch:</strong> Oracle Corp. is scheduled to release earnings results after the market close, with additional inflation reports due later this week.</p>",
-        "tickers": [
-            "ORCL"
-        ],
-        "slug": "us-equities-decline-as-investors-await-inflation-data-and-291598"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-13 15:56",
-        "title": "Federal Reserve Toughens Stance on Inflation and Interest Rate Hikes",
-        "tag": "FED",
-        "sentiment": "BEARISH",
-        "ai_summary": "Federal Reserve policymakers have shifted toward aggressive rhetoric regarding rate increases following sustained high inflation in the United States. Officials reportedly altered their posture primarily due to persistent spillover effects across the economy.",
-        "market_impact": "interest rate outlook",
-        "key_facts": [
-            "The change in posture comes after more than twelve months of elevated U.S. inflation"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 168,
-        "analysis": "The Federal Reserve's pivot follows more than a year of stubbornly elevated inflation and growing concerns over broader economic spillovers. However, the text does not outline specific target rates or the timing of upcoming monetary policy moves.",
-        "what_to_watch": "",
-        "content": "<p>The Federal Reserve&#x27;s pivot follows more than a year of stubbornly elevated inflation and growing concerns over broader economic spillovers. However, the text does not outline specific target rates or the timing of upcoming monetary policy moves.</p>",
-        "slug": "federal-reserve-toughens-stance-on-inflation-and-interest-9d6963"
     }
 ]

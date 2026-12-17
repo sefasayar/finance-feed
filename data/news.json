@@ -1,5 +1,161 @@
 [
     {
+        "original_link": "https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-17 14:31",
+        "title": "Packaged Food Companies Reformulate Soups to Meet Rising Protein Demand",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Prominent packaged goods producers are adding protein and healthier components into canned soups. The strategy seeks to reposition the food category for broader, year-round consumer adoption.",
+        "market_impact": "Category revenue support",
+        "key_facts": [
+            "Brands aim to turn soup into an all-weather consumer option."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 158,
+        "analysis": "Consumer goods firms are specifically retooling product formulations to address strong demand for high-protein foods. This pivot could lift sales volumes in the soup aisle, though the text does not name specific corporate brands or financial forecasts.",
+        "what_to_watch": "",
+        "content": "<p>Consumer goods firms are specifically retooling product formulations to address strong demand for high-protein foods. This pivot could lift sales volumes in the soup aisle, though the text does not name specific corporate brands or financial forecasts.</p>",
+        "slug": "packaged-food-companies-reformulate-soups-to-meet-rising-e746b0"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-17/struggling-wittenberg-university-gets-bond-lifeline-with-strings-attached",
+        "source": "Bloomberg",
+        "published": "2026-12-17 14:30",
+        "title": "Wittenberg University Secures Financing Through Municipal Bond Offering",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Wittenberg University has obtained necessary funding by tapping the municipal debt market. The fresh financial backing arrives with explicit stipulations attached to the issuance.",
+        "market_impact": "Municipal debt issuance",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 81,
+        "analysis": "The transaction shows a distressed higher education borrower accessing capital through the municipal-bond market. While providing near-term liquidity, the snippet does not detail the exact restrictions, coupon rates, or total debt amount.",
+        "what_to_watch": "",
+        "content": "<p>The transaction shows a distressed higher education borrower accessing capital through the municipal-bond market. While providing near-term liquidity, the snippet does not detail the exact restrictions, coupon rates, or total debt amount.</p>",
+        "slug": "wittenberg-university-secures-financing-through-municipal-cffc61"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-17/julius-baer-settles-with-staffer-who-alleged-iran-russia-ties",
+        "source": "Bloomberg",
+        "published": "2026-12-17 14:18",
+        "title": "Julius Baer Settles Labor Lawsuit Over Iran and Russia Sanctions Allegations",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Julius Baer Group Ltd. resolved a legal dispute filed by a former staff member in a labor tribunal. The dismissed employee alleged retaliation after reporting potential sanctions infractions involving clients from Russia and Iran.",
+        "market_impact": "Settlement risk resolved",
+        "key_facts": [
+            "The alleged violations involved onboarding clients from Iran and Russia."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts",
+            "analysis_not_specific_enough_to_source"
+        ],
+        "source_description_chars": 216,
+        "analysis": "The bank chose to settle rather than litigate claims alleging illicit client onboarding tied to sanctioned nations. Resolving the lawsuit removes immediate legal exposure, though the snippet does not establish whether regulatory bodies are pursuing independent probes.",
+        "what_to_watch": "",
+        "content": "<p>The bank chose to settle rather than litigate claims alleging illicit client onboarding tied to sanctioned nations. Resolving the lawsuit removes immediate legal exposure, though the snippet does not establish whether regulatory bodies are pursuing independent probes.</p>",
+        "slug": "julius-baer-settles-labor-lawsuit-over-iran-and-russia-eb9d07"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-17 14:09",
+        "title": "Nvidia Scrutinized Over Singapore Chip Customer Following Washington Inquiries",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Questions have emerged regarding official communications between U.S. authorities and Nvidia before a Singapore client lost access to chips. Impending government testimony could provide further clarity on the situation.",
+        "market_impact": "Chip sector uncertainty",
+        "key_facts": [
+            "Nvidia severed supply to a chip customer based in Singapore.",
+            "Wall Street is also monitoring nervousness surrounding Micron's earnings."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 209,
+        "analysis": "The central issue involves regulatory interactions leading up to the severed supply to a Singapore chip customer. This development suggests potential compliance or export hurdles for Nvidia, though the text leaves unresolved what guidance Washington originally provided.",
+        "what_to_watch": "Howard Lutnick is expected to deliver testimony that could address communications with Nvidia.",
+        "content": "<p>The central issue involves regulatory interactions leading up to the severed supply to a Singapore chip customer. This development suggests potential compliance or export hurdles for Nvidia, though the text leaves unresolved what guidance Washington originally provided.</p><p><strong>What to watch:</strong> Howard Lutnick is expected to deliver testimony that could address communications with Nvidia.</p>",
+        "tickers": [
+            "NVDA",
+            "MU"
+        ],
+        "slug": "nvidia-scrutinized-over-singapore-chip-customer-following-339103"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+        "source": "CNBC",
+        "published": "2026-12-17 13:53",
+        "title": "Federal Reserve $5 Trillion Payment Network Faces Scrutiny Over Cyber Risks",
+        "tag": "FED",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Recent cyber breaches at financial entities have sparked fresh questions regarding security vulnerabilities within central bank networks. Concerns center around the Federal Reserve's core transaction infrastructure that handles up to $5 trillion daily.",
+        "market_impact": "Heightened cyber scrutiny",
+        "key_facts": [
+            "The Federal Reserve network processes approximately $5 trillion per day.",
+            "Scrutiny followed recent cyberattacks targeting other financial firms."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 154,
+        "analysis": "The text focuses on system security concerns across the central bank's massive daily settlement operations. Heightened attention to cyber resilience may influence financial institutions, but the snippet does not establish any confirmed system breaches or outages at the Fed.",
+        "what_to_watch": "",
+        "content": "<p>The text focuses on system security concerns across the central bank&#x27;s massive daily settlement operations. Heightened attention to cyber resilience may influence financial institutions, but the snippet does not establish any confirmed system breaches or outages at the Fed.</p>",
+        "slug": "federal-reserve-5-trillion-payment-network-faces-scrutiny-8df39a"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-17 13:06",
+        "title": "European Union Hits TikTok With $2 Billion Fine and Mandates End to Infinite Scroll",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "European Union regulators imposed a $2 billion penalty on TikTok under Digital Services Act regulations. The company was also instructed to eliminate its continuous scrolling feed design.",
+        "market_impact": "Regulatory headwind",
+        "key_facts": [
+            "The penalty represents the largest fine issued under the EU's Digital Services Act."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 121,
+        "analysis": "The key detail is the record $2 billion financial sanction accompanied by an operational mandate to remove infinite scroll. This requirement could curb user engagement metrics in Europe, but the snippet does not establish TikTok's planned legal response or timeline for compliance.",
+        "what_to_watch": "",
+        "content": "<p>The key detail is the record $2 billion financial sanction accompanied by an operational mandate to remove infinite scroll. This requirement could curb user engagement metrics in Europe, but the snippet does not establish TikTok&#x27;s planned legal response or timeline for compliance.</p>",
+        "slug": "european-union-hits-tiktok-with-2-billion-fine-and-mandates-19321c"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-17/buyout-bankers-limp-toward-2027-with-forecasts-fading-for-lbos",
+        "source": "Bloomberg",
+        "published": "2026-12-17 10:10",
+        "title": "Wall Street Buyout Forecasts Diminish as Dealmakers Lower M&A Expectations",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "Investment bankers are breaking with customary year-end optimism by expressing a downbeat outlook for leveraged buyouts. The subdued forecasts point toward sluggish deal volumes extending well past normal seasonal cycles.",
+        "market_impact": "Lower advisory revenue",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts",
+            "analysis_not_specific_enough_to_source"
+        ],
+        "source_description_chars": 195,
+        "analysis": "Dealmakers are exhibiting notable pessimism regarding private equity and merger volumes heading into future years. This posture suggests continued pressure on investment banking fee revenue, although the text does not outline specific economic factors depressing deal flow.",
+        "what_to_watch": "",
+        "content": "<p>Dealmakers are exhibiting notable pessimism regarding private equity and merger volumes heading into future years. This posture suggests continued pressure on investment banking fee revenue, although the text does not outline specific economic factors depressing deal flow.</p>",
+        "slug": "wall-street-buyout-forecasts-diminish-as-dealmakers-lower-m-dcc8e4"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
         "source": "CNBC",
         "published": "2026-12-17 03:52",
@@ -414,168 +570,5 @@
             "NVDA"
         ],
         "slug": "nvidia-shares-drop-50-in-fewer-than-50-trading-days-amid-11cb99"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates",
-        "source": "Bloomberg",
-        "published": "2026-12-15 22:06",
-        "title": "US Equity Futures Rebound Driven by Strength in Technology Shares",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "United States stock futures rose as technology shares initiated a renewed attempt to recover from recent declines. The upward movement follows two consecutive trading sessions where early market advances eventually ended in negative territory.",
-        "market_impact": "Supports morning open",
-        "key_facts": [
-            "Equity futures posted gains led specifically by technology stocks",
-            "Early market gains in each of the past two trading sessions ultimately reversed into losses",
-            "The move represents a fresh bid to mount an equity market recovery"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 154,
-        "analysis": "The primary takeaway is that technology shares are leading an advance in United States stock futures. While this points to a potential short-term rebound, the snippet does not establish whether the recovery attempt will hold through regular trading.",
-        "what_to_watch": "",
-        "content": "<p>The primary takeaway is that technology shares are leading an advance in United States stock futures. While this points to a potential short-term rebound, the snippet does not establish whether the recovery attempt will hold through regular trading.</p>",
-        "slug": "us-equity-futures-rebound-driven-by-strength-in-technology-3c8bb0"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-15/inside-the-birkin-fund-that-returned-24-video",
-        "source": "Bloomberg",
-        "published": "2026-12-15 17:40",
-        "title": "Birkin Luxury Resale Fund Reports 24% Return Over 15 Months",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "A luxury resale vehicle managed by LUXUS generated a return of almost 24% over a 15-month span focusing on Hermès Birkin and Kelly bags. The performance diverged from public luxury stocks, which experienced market difficulties during the period.",
-        "market_impact": "Luxury market divergence",
-        "key_facts": [
-            "The fund concentrates specifically on Hermès Birkin and Kelly handbags",
-            "LUXUS is considering broadening its investment strategy into jewelry"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 332,
-        "analysis": "The fund's 24% return over 15 months highlights resilience in specific ultra-luxury handbags even as public luxury equity benchmarks faced headwinds. LUXUS is contemplating an expansion into jewelry, though the snippet does not provide specific asset figures or verify if broader alternative luxury funds can replicate these returns.",
-        "what_to_watch": "",
-        "content": "<p>The fund&#x27;s 24% return over 15 months highlights resilience in specific ultra-luxury handbags even as public luxury equity benchmarks faced headwinds. LUXUS is contemplating an expansion into jewelry, though the snippet does not provide specific asset figures or verify if broader alternative luxury funds can replicate these returns.</p>",
-        "slug": "birkin-luxury-resale-fund-reports-24-return-over-15-months-e7aa32"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-15/trump-downplays-expectations-for-xi-dinner-at-g20-video",
-        "source": "Bloomberg",
-        "published": "2026-12-15 17:32",
-        "title": "Trump and Xi to Discuss AI Guardrails at G20 Dinner",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "President Trump stated he will meet Chinese President Xi for a dinner on Tuesday evening to discuss potential guardrails for artificial intelligence. However, White House officials have tamped down expectations regarding any formal breakthroughs or trade deals.",
-        "market_impact": "Low breakthrough likelihood",
-        "key_facts": [
-            "White House aides have tempered expectations for breakthroughs or negotiations"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 261,
-        "analysis": "The primary focus of the meeting between Trump and Xi is potential artificial intelligence guardrails. With the White House downplaying the likelihood of negotiations or breakthroughs, immediate economic or policy shifts remain uncertain.",
-        "what_to_watch": "Trump hosts Xi for dinner on Tuesday evening.",
-        "content": "<p>The primary focus of the meeting between Trump and Xi is potential artificial intelligence guardrails. With the White House downplaying the likelihood of negotiations or breakthroughs, immediate economic or policy shifts remain uncertain.</p><p><strong>What to watch:</strong> Trump hosts Xi for dinner on Tuesday evening.</p>",
-        "slug": "trump-and-xi-to-discuss-ai-guardrails-at-g20-dinner-5e7c8e"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-15/starlink-set-sights-on-wireless-market-video",
-        "source": "Bloomberg",
-        "published": "2026-12-15 17:30",
-        "title": "Elon Musk Targets Mobile Carrier Market Following Starlink Expansion",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Elon Musk is preparing to enter the mobile phone carrier industry, expanding beyond his current operations in space, automotive, and broadband connectivity. His existing businesses already include the social media platform X and the Starlink satellite network.",
-        "market_impact": "Telecom competition watch",
-        "key_facts": [
-            "Musk's current operations include Starlink broadband and the X platform"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 336,
-        "analysis": "The central development is Musk's reported ambition to offer mobile phone carrier services to consumers. This move could signal long-term competitive pressure for existing telecom carriers, though the snippet does not provide product timelines, commercial partners, or regulatory details.",
-        "what_to_watch": "",
-        "content": "<p>The central development is Musk&#x27;s reported ambition to offer mobile phone carrier services to consumers. This move could signal long-term competitive pressure for existing telecom carriers, though the snippet does not provide product timelines, commercial partners, or regulatory details.</p>",
-        "slug": "elon-musk-targets-mobile-carrier-market-following-starlink-590ddc"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-        "source": "CNBC",
-        "published": "2026-12-15 16:54",
-        "title": "GM Names Anderson as President and Shifts Reuss to Vice Chair",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "General Motors announced on Tuesday that product chief Sterling Anderson will take over the role of president from Mark Reuss. Reuss will transition to vice chair, with both appointments scheduled to take effect on Jan. 11.",
-        "market_impact": "Neutral leadership transition",
-        "key_facts": [
-            "Sterling Anderson was GM's product chief prior to the promotion",
-            "Executive changes take place amid broader speculation over Barra's succession"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 149,
-        "analysis": "The central development is GM's dual executive reshuffle promoting Anderson to president and Reuss to vice chair. The move comes amid speculation regarding Mary Barra's succession, though the snippet does not confirm any planned changes to the chief executive role.",
-        "what_to_watch": "Both executive leadership changes become effective on Jan. 11.",
-        "content": "<p>The central development is GM&#x27;s dual executive reshuffle promoting Anderson to president and Reuss to vice chair. The move comes amid speculation regarding Mary Barra&#x27;s succession, though the snippet does not confirm any planned changes to the chief executive role.</p><p><strong>What to watch:</strong> Both executive leadership changes become effective on Jan. 11.</p>",
-        "tickers": [
-            "GM"
-        ],
-        "slug": "gm-names-anderson-as-president-and-shifts-reuss-to-vice-3295b3"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
-        "source": "CNBC",
-        "published": "2026-12-15 16:53",
-        "title": "Lakers Allege Possible Theft After Charter Threatens Sports TV Contract",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "The Los Angeles Lakers sent a formal letter to Charter after the company threatened to end the team's regional sports network broadcast deal. In the communication, the basketball team accused Charter of potentially engaging in theft.",
-        "market_impact": "Charter dispute risks",
-        "key_facts": [
-            "Charter threatened to terminate the Lakers' regional sports network deal",
-            "The Lakers sent a formal letter responding to Charter's threat"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 160,
-        "analysis": "The critical fact is Charter's threat to shut down the Lakers' regional sports network, prompting sharp accusations of possible theft from the team. This dispute could disrupt regional broadcasting operations, though the snippet does not state whether legal action has been filed or when the contract ends.",
-        "what_to_watch": "",
-        "content": "<p>The critical fact is Charter&#x27;s threat to shut down the Lakers&#x27; regional sports network, prompting sharp accusations of possible theft from the team. This dispute could disrupt regional broadcasting operations, though the snippet does not state whether legal action has been filed or when the contract ends.</p>",
-        "tickers": [
-            "CHTR"
-        ],
-        "slug": "lakers-allege-possible-theft-after-charter-threatens-sports-9b7fdb"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-15 16:43",
-        "title": "Pfizer Shares Drop on Weaker-Than-Expected Sales Projections for Next Year",
-        "tag": "EARNINGS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Pfizer anticipates that its sales next year will fall short of expectations, driving its shares lower. The projection follows a period in which the pharmaceutical company deployed $80 billion to develop or acquire its next major drug.",
-        "market_impact": "Pfizer shares decline",
-        "key_facts": [
-            "Pfizer spent $80 billion in an effort to discover a new blockbuster drug",
-            "Pfizer stock is declining following the reduced sales outlook"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 83,
-        "analysis": "The drugmaker's projection of lower-than-anticipated sales next year represents the main headwind hurting investor sentiment. The update could weigh on Pfizer's near-term valuation, although the snippet does not provide the specific revenue target or the exact timeline for its 2027 outlook.",
-        "what_to_watch": "",
-        "content": "<p>The drugmaker&#x27;s projection of lower-than-anticipated sales next year represents the main headwind hurting investor sentiment. The update could weigh on Pfizer&#x27;s near-term valuation, although the snippet does not provide the specific revenue target or the exact timeline for its 2027 outlook.</p>",
-        "tickers": [
-            "PFE"
-        ],
-        "slug": "pfizer-shares-drop-on-weaker-than-expected-sales-6cccb6"
     }
 ]

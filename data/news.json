@@ -1,5 +1,185 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+        "source": "CNBC",
+        "published": "2026-12-17 03:52",
+        "title": "Singapore Non-Oil Domestic Export Expansion Slows Sharply in November",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "Trade data showed growth in Singapore non-oil shipments fell well short of economist projections during the month. The result reflects a sharp deceleration from the prior month's historic highs.",
+        "market_impact": "Weaker regional trade",
+        "key_facts": [
+            "Economists polled by Reuters had anticipated a 51.1% median increase.",
+            "October trade growth had previously reached a multi-decade record of 79.8%."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 146,
+        "analysis": "The headline figure missed the Reuters consensus estimate of 51.1% by a substantial margin. This indicates a sharp slowdown in outbound shipments relative to October's record pace, though the snippet does not reveal the exact November expansion rate or underlying category performance.",
+        "what_to_watch": "",
+        "content": "<p>The headline figure missed the Reuters consensus estimate of 51.1% by a substantial margin. This indicates a sharp slowdown in outbound shipments relative to October&#x27;s record pace, though the snippet does not reveal the exact November expansion rate or underlying category performance.</p>",
+        "slug": "singapore-non-oil-domestic-export-expansion-slows-sharply-266656"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-20-year-bond-sale-demand-weaker-than-12-month-average",
+        "source": "Bloomberg",
+        "published": "2026-12-17 03:39",
+        "title": "Japan 20-Year Bond Sale Sees Muted Demand Ahead of BOJ Rate Decision",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "An auction of long-term sovereign debt attracted softer participation compared to its rolling one-year performance. Lower prevailing yields and hesitation surrounding monetary policy weighed on bidding.",
+        "market_impact": "Soft sovereign demand",
+        "key_facts": [
+            "Auction demand fell slightly below the 12-month historical average.",
+            "A recent downward move in yields dampened investor interest.",
+            "Buyer caution was elevated ahead of the Bank of Japan's pending policy review."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 218,
+        "analysis": "The defining factor was the weaker-than-average investor appetite at the 20-year debt sale relative to the prior 12-month trend. This indicates buyer hesitance driven by falling yields and looming central bank guidance, though the text leaves out precise bid-to-cover metrics.",
+        "what_to_watch": "Watch for the upcoming Bank of Japan monetary policy decision.",
+        "content": "<p>The defining factor was the weaker-than-average investor appetite at the 20-year debt sale relative to the prior 12-month trend. This indicates buyer hesitance driven by falling yields and looming central bank guidance, though the text leaves out precise bid-to-cover metrics.</p><p><strong>What to watch:</strong> Watch for the upcoming Bank of Japan monetary policy decision.</p>",
+        "slug": "japan-20-year-bond-sale-sees-muted-demand-ahead-of-boj-rate-21f7f8"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-17/pboc-fixes-yuan-stronger-than-estimates-first-time-since-march",
+        "source": "Bloomberg",
+        "published": "2026-12-17 02:04",
+        "title": "PBOC Sets Stronger-Than-Expected Yuan Fixing in First Move Since March",
+        "tag": "FOREX",
+        "sentiment": "BULLISH",
+        "ai_summary": "China's central bank established its daily currency reference rate at a higher level than market models anticipated. The move represents an escalation in official efforts to support the domestic currency.",
+        "market_impact": "Yuan strength support",
+        "key_facts": [
+            "The reference point came in stronger than estimates from analysts and traders.",
+            "This marks the first stronger-than-expected daily fix by the PBOC since March."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 188,
+        "analysis": "The decision to fix the yuan daily benchmark above consensus forecasts marks the first such instance since March. This reflects official determination to lean against currency depreciation, though the snippet does not detail the exact fixing value or subsequent spot price action.",
+        "what_to_watch": "",
+        "content": "<p>The decision to fix the yuan daily benchmark above consensus forecasts marks the first such instance since March. This reflects official determination to lean against currency depreciation, though the snippet does not detail the exact fixing value or subsequent spot price action.</p>",
+        "slug": "pboc-sets-stronger-than-expected-yuan-fixing-in-first-move-e1ec4e"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
+        "source": "CNBC",
+        "published": "2026-12-17 01:34",
+        "title": "US and South Korea Deny Report of Washington Seeking Samsung Stake",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Both governments dismissed claims from a Financial Times article concerning an alleged equity pursuit. The report had suggested Washington aimed to acquire an interest in Samsung Electronics ahead of an August 2025 meeting.",
+        "market_impact": "Neutral for Samsung",
+        "key_facts": [
+            "The purported stake discussions were linked to a scheduled August 2025 summit."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 156,
+        "analysis": "The central detail is the explicit denial by officials from both nations regarding an equity acquisition attempt. This clarification reduces uncertainty over potential state ownership in the South Korean technology firm, though the snippet does not provide further details on bilateral trade talks.",
+        "what_to_watch": "",
+        "content": "<p>The central detail is the explicit denial by officials from both nations regarding an equity acquisition attempt. This clarification reduces uncertainty over potential state ownership in the South Korean technology firm, though the snippet does not provide further details on bilateral trade talks.</p>",
+        "slug": "us-and-south-korea-deny-report-of-washington-seeking-1d53bf"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+        "source": "CNBC",
+        "published": "2026-12-17 00:52",
+        "title": "US Senate Approves Legislation Banning Chinese Automakers Through 2042",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "Lawmakers have cleared a measure that prohibits Chinese vehicle manufacturers from operating in the domestic market until at least 2042. The legislation focuses on restrictions surrounding connected automobile systems and foreign technology.",
+        "market_impact": "Restricts market access",
+        "key_facts": [
+            "The legislation imposes restrictions running through at least 2042.",
+            "The bill addresses technology tied to China alongside other designated foreign adversaries."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 115,
+        "analysis": "The most significant fact is the legislative approval restricting Chinese automotive operations and connected technology through 2042. This could lock targeted international manufacturers out of the United States for an extended duration, though the text does not outline specific corporate responses or retaliatory measures.",
+        "what_to_watch": "",
+        "content": "<p>The most significant fact is the legislative approval restricting Chinese automotive operations and connected technology through 2042. This could lock targeted international manufacturers out of the United States for an extended duration, though the text does not outline specific corporate responses or retaliatory measures.</p>",
+        "slug": "us-senate-approves-legislation-banning-chinese-automakers-7d8e62"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-16 23:27",
+        "title": "Schwab Thinkorswim Platform Suffers Outage Disrupting Options Trading",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "A technical disruption hit the popular desktop application, prompting frustration among its user base. Options traders expressed difficulties managing active exposure during the system failure.",
+        "market_impact": "Execution disruption risks",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 98,
+        "analysis": "The key operational event was the system downtime affecting access on the Thinkorswim desktop trading software. This outage impaired trade monitoring for derivatives clients, but the snippet does not specify the duration of the failure or any financial liabilities incurred by the brokerage.",
+        "what_to_watch": "",
+        "content": "<p>The key operational event was the system downtime affecting access on the Thinkorswim desktop trading software. This outage impaired trade monitoring for derivatives clients, but the snippet does not specify the duration of the failure or any financial liabilities incurred by the brokerage.</p>",
+        "tickers": [
+            "SCHW"
+        ],
+        "slug": "schwab-thinkorswim-platform-suffers-outage-disrupting-37fab7"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-16 22:48",
+        "title": "Salesforce Risks Lagging Competitors as Budgets Favor AI and Security",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "An analyst warned that enterprise software spending could be diverted away from the customer relationship platform. Information technology departments are increasingly allocating capital toward artificial intelligence and cybersecurity.",
+        "market_impact": "Downside stock pressure",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 154,
+        "analysis": "The core issue highlighted is the potential reallocation of enterprise IT spending toward rival technology segments. Such a trend could dampen revenue momentum for Salesforce relative to industry peers, although the text does not quantify the projected budget reductions.",
+        "what_to_watch": "",
+        "content": "<p>The core issue highlighted is the potential reallocation of enterprise IT spending toward rival technology segments. Such a trend could dampen revenue momentum for Salesforce relative to industry peers, although the text does not quantify the projected budget reductions.</p>",
+        "tickers": [
+            "CRM"
+        ],
+        "slug": "salesforce-risks-lagging-competitors-as-budgets-favor-ai-c5af6b"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
+        "source": "Bloomberg",
+        "published": "2026-12-16 22:13",
+        "title": "Asian Equities Advance on Tech and AI Deals While Bond Prices Slide",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Regional stock indexes climbed following an influx of commercial agreements across the artificial intelligence landscape. Meanwhile, sovereign debt instruments retreated during the trading session.",
+        "market_impact": "Equity market gains",
+        "key_facts": [
+            "The stock rally was lifted by announcements involving AI collaboration and semiconductor financing."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 154,
+        "analysis": "The market rally was primarily driven by tech sector sentiment sparked by multiple partnership and financing transactions. While this boosted equity optimism across the region, the snippet does not name the specific firms or transaction sizes involved.",
+        "what_to_watch": "",
+        "content": "<p>The market rally was primarily driven by tech sector sentiment sparked by multiple partnership and financing transactions. While this boosted equity optimism across the region, the snippet does not name the specific firms or transaction sizes involved.</p>",
+        "slug": "asian-equities-advance-on-tech-and-ai-deals-while-bond-f23a81"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
         "source": "CNBC",
         "published": "2026-12-16 20:33",
@@ -397,201 +577,5 @@
             "PFE"
         ],
         "slug": "pfizer-shares-drop-on-weaker-than-expected-sales-6cccb6"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-        "source": "CNBC",
-        "published": "2026-12-15 16:42",
-        "title": "Gas Prices Drop to Early March Lows Despite Lingering Middle East Tension",
-        "tag": "COMMODITIES",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Fuel costs have declined recently but remain elevated compared to historical norms for mid-December. At the same time, regional supply conditions in the Middle East face risks due to ongoing attacks on tankers by Iran.",
-        "market_impact": "Mixed for energy",
-        "key_facts": [
-            "Prices are unusually elevated for the middle of December",
-            "Iranian tanker strikes are keeping Middle East supply conditions fragile"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 127,
-        "analysis": "Falling retail fuel prices suggest temporary relief for consumers, but continuing regional tanker strikes create persistent supply uncertainty. These conditions may limit further downside in oil prices, though the text does not quantify the specific price levels or supply losses.",
-        "what_to_watch": "",
-        "content": "<p>Falling retail fuel prices suggest temporary relief for consumers, but continuing regional tanker strikes create persistent supply uncertainty. These conditions may limit further downside in oil prices, though the text does not quantify the specific price levels or supply losses.</p>",
-        "slug": "gas-prices-drop-to-early-march-lows-despite-lingering-ae7779"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-15 15:47",
-        "title": "Principal Financial Restores 401(k) Service After Cyber Outage",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Principal Financial has restored online access to its retirement platforms after a cybersecurity incident locked thousands of customers out of their accounts. Following the resolution of the disruption, participants are once again permitted to complete transactions.",
-        "market_impact": "Operations restored",
-        "key_facts": [
-            "Thousands of account holders were locked out by the cybersecurity incident",
-            "Retirement plan participants are now able to complete transactions again"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 128,
-        "analysis": "The pivotal detail is that Principal Financial has resolved the cybersecurity incident and re-enabled customer transactions. While operational continuity is restored, the snippet does not clarify the root cause of the breach or whether any client data was compromised.",
-        "what_to_watch": "",
-        "content": "<p>The pivotal detail is that Principal Financial has resolved the cybersecurity incident and re-enabled customer transactions. While operational continuity is restored, the snippet does not clarify the root cause of the breach or whether any client data was compromised.</p>",
-        "tickers": [
-            "PFG"
-        ],
-        "slug": "principal-financial-restores-401-k-service-after-cyber-648bc9"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-14/goldman-etf-assets-boom-under-bryon-lake-video",
-        "source": "Bloomberg",
-        "published": "2026-12-14 20:02",
-        "title": "Goldman Sachs Sees Expansion in ETF Assets Under Bryon Lake",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Goldman Sachs Asset Management executive Bryon Lake appeared on Bloomberg ETF IQ to address the division's rapid fund growth. The discussion covered the expansion of Goldman's exchange-traded fund platform, income-focused funds, and overall portfolio strategy.",
-        "market_impact": "Asset growth positive",
-        "key_facts": [
-            "Bryon Lake serves as global co-head of third-party wealth at Goldman Sachs Asset Management.",
-            "Bryon Lake holds the role of chief transformation officer at the asset management division."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 288,
-        "analysis": "Goldman Sachs is experiencing asset growth across its suite of ETF offerings and income-generating funds. Continued expansion could bolster fee-related earnings for the division, though the snippet does not reveal specific asset totals or inflows.",
-        "what_to_watch": "",
-        "content": "<p>Goldman Sachs is experiencing asset growth across its suite of ETF offerings and income-generating funds. Continued expansion could bolster fee-related earnings for the division, though the snippet does not reveal specific asset totals or inflows.</p>",
-        "tickers": [
-            "GS"
-        ],
-        "slug": "goldman-sachs-sees-expansion-in-etf-assets-under-bryon-lake-90022a"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-        "source": "CNBC",
-        "published": "2026-12-14 19:41",
-        "title": "Google Revamps Gemini AI Agent with New Autonomous Features",
-        "tag": "TECH",
-        "sentiment": "BULLISH",
-        "ai_summary": "Google has upgraded its Gemini artificial intelligence agent to better rival competitors such as Muse and Dots. The updated tool can carry out phone calls to businesses and complete purchase transactions on behalf of users.",
-        "market_impact": "AI competition rises",
-        "key_facts": [
-            "The updated agent can proactively manage user schedules."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 122,
-        "analysis": "The overhaul equips Google's Gemini agent with direct transactional and calling capabilities to challenge rivals. These features may increase user utility in daily tasks, but the report does not state when these capabilities become widely available.",
-        "what_to_watch": "",
-        "content": "<p>The overhaul equips Google&#x27;s Gemini agent with direct transactional and calling capabilities to challenge rivals. These features may increase user utility in daily tasks, but the report does not state when these capabilities become widely available.</p>",
-        "tickers": [
-            "GOOGL"
-        ],
-        "slug": "google-revamps-gemini-ai-agent-with-new-autonomous-features-46f3f0"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-14 19:37",
-        "title": "US Senators Urge End to Nvidia AI Chip Sales in China and Southeast Asia",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "A bipartisan group of four lawmakers is seeking an immediate halt to certain export licenses granted to the chipmaker. The proposal aims to block shipments of artificial intelligence processors and server hardware to China and Southeast Asia.",
-        "market_impact": "Chip export risk",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 126,
-        "analysis": "Four senators have targeted the export licenses that allow Nvidia to deliver AI processors and server systems to Asian markets. Revoking these permits could reduce international revenue streams, but the snippet does not establish whether the proposal will be adopted into official trade policy.",
-        "what_to_watch": "",
-        "content": "<p>Four senators have targeted the export licenses that allow Nvidia to deliver AI processors and server systems to Asian markets. Revoking these permits could reduce international revenue streams, but the snippet does not establish whether the proposal will be adopted into official trade policy.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "us-senators-urge-end-to-nvidia-ai-chip-sales-in-china-and-7f12bf"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-14 19:15",
-        "title": "BofA Warns of 2008-Style Risks as AI Boom Expands",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "Bank of America indicated that financial risks reminiscent of 2008 may be developing during the ongoing artificial intelligence expansion. Additionally, J.P. Morgan Asset Management calculated that an equity bear market would erase approximately $25 trillion in wealth held by U.S. residents.",
-        "market_impact": "Equities face scrutiny",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 126,
-        "analysis": "J.P. Morgan Asset Management estimates a potential $25 trillion wealth decline for U.S. residents if a bear market takes hold. This projection outlines significant downside exposure for equity holders, though the snippet does not demonstrate that a market crash is imminent.",
-        "what_to_watch": "",
-        "content": "<p>J.P. Morgan Asset Management estimates a potential $25 trillion wealth decline for U.S. residents if a bear market takes hold. This projection outlines significant downside exposure for equity holders, though the snippet does not demonstrate that a market crash is imminent.</p>",
-        "tickers": [
-            "BAC",
-            "JPM"
-        ],
-        "slug": "bofa-warns-of-2008-style-risks-as-ai-boom-expands-45c41f"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
-        "source": "CNBC",
-        "published": "2026-12-14 17:51",
-        "title": "Stellantis Idles North American Plants to Lower Costs and Inventories",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Shares of the automaker fell following plans to temporarily suspend operations at regional assembly facilities. The factory shutdowns will occur over varying lengths of time as the firm seeks to trim expenses and clear excess inventory.",
-        "market_impact": "Automaker shares fall",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 146,
-        "analysis": "Stellantis is idling assembly lines across North America for varying periods to manage inventory and expenses. The decision suggests near-term vehicle oversupply in the region, but the snippet does not disclose which models are affected or the financial scale of the production halts.",
-        "what_to_watch": "",
-        "content": "<p>Stellantis is idling assembly lines across North America for varying periods to manage inventory and expenses. The decision suggests near-term vehicle oversupply in the region, but the snippet does not disclose which models are affected or the financial scale of the production halts.</p>",
-        "tickers": [
-            "STLA"
-        ],
-        "slug": "stellantis-idles-north-american-plants-to-lower-costs-and-82a6ce"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-        "source": "CNBC",
-        "published": "2026-12-14 17:00",
-        "title": "Oracle Faces Rising Capital Costs Ahead of Post-Market Earnings",
-        "tag": "EARNINGS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Oracle is scheduled to post its latest quarterly financial results following the close of regular trading. Investor sentiment has turned cautious due to a backdrop of increasing capital expenditures.",
-        "market_impact": "Tech earnings watched",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 88,
-        "analysis": "Oracle enters its quarterly earnings release amid market unease over climbing capital costs. Rising expenses may pressure profitability metrics, but the snippet does not quantify the cost increases or provide forward guidance figures.",
-        "what_to_watch": "Oracle reports its quarterly financial results after the closing bell.",
-        "content": "<p>Oracle enters its quarterly earnings release amid market unease over climbing capital costs. Rising expenses may pressure profitability metrics, but the snippet does not quantify the cost increases or provide forward guidance figures.</p><p><strong>What to watch:</strong> Oracle reports its quarterly financial results after the closing bell.</p>",
-        "tickers": [
-            "ORCL"
-        ],
-        "slug": "oracle-faces-rising-capital-costs-ahead-of-post-market-e8af21"
     }
 ]

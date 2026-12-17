@@ -1,5 +1,172 @@
 [
     {
+        "original_link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-17 20:06",
+        "title": "Commerce Chief Defends Handling of Nvidia Chips as Senate Backlash Mounts",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Commerce Secretary Howard Lutnick encountered bipartisan criticism during a Senate hearing regarding his management of advanced Nvidia semiconductors. During the session, he stated that an indictment of former Megaspeed executive Alice Huang is forthcoming.",
+        "market_impact": "Regulatory overhang persists",
+        "key_facts": [
+            "Lutnick faced bipartisan pushback at a Senate hearing",
+            "The Commerce secretary stated an indictment for Alice Huang is arriving very soon"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 103,
+        "analysis": "The Commerce Secretary faced bipartisan Senate scrutiny while overseeing export controls and oversight of high-end graphics chips. Heightened political scrutiny may increase regulatory uncertainty around advanced semiconductor exports, though the snippet does not detail any planned policy changes.",
+        "what_to_watch": "",
+        "content": "<p>The Commerce Secretary faced bipartisan Senate scrutiny while overseeing export controls and oversight of high-end graphics chips. Heightened political scrutiny may increase regulatory uncertainty around advanced semiconductor exports, though the snippet does not detail any planned policy changes.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "commerce-chief-defends-handling-of-nvidia-chips-as-senate-ab4ecc"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/newsletters/2026-12-17/blackrock-blk-hawks-powr-coffee-beans-soxx-potato-chips-in-new-york-pop-up",
+        "source": "Bloomberg",
+        "published": "2026-12-17 19:57",
+        "title": "BlackRock Promotes ETF Brand via Branded Food Pop-Up in New York",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Asset manager BlackRock distributed themed coffee beans and potato chips at a pop-up location in New York City. The unconventional marketing strategy mirrors consumer goods branding to differentiate its ETF offerings amidst broad competition.",
+        "market_impact": "Brand promotion",
+        "key_facts": [
+            "The firm offered POWR coffee beans and SOXX potato chips"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 155,
+        "analysis": "BlackRock is deploying consumer-style marketing tactics to stand out within an increasingly crowded exchange-traded fund landscape. While novel, the snippet does not demonstrate whether such promotions lead to measurable inflows into the referenced funds.",
+        "what_to_watch": "",
+        "content": "<p>BlackRock is deploying consumer-style marketing tactics to stand out within an increasingly crowded exchange-traded fund landscape. While novel, the snippet does not demonstrate whether such promotions lead to measurable inflows into the referenced funds.</p>",
+        "tickers": [
+            "BLK"
+        ],
+        "slug": "blackrock-promotes-etf-brand-via-branded-food-pop-up-in-new-54aa51"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-17 19:42",
+        "title": "Morgan Stanley Labels Microsoft a Top Software Selection for Upcoming Year",
+        "tag": "EARNINGS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Morgan Stanley identified Microsoft as a preferred software holding heading into next year despite widespread industry risks. The bank's analysts noted that upcoming software earnings carry significant potential for disappointment.",
+        "market_impact": "Software sentiment support",
+        "key_facts": [
+            "Analysts see a real risk of disappointment for the next batch of software earnings",
+            "The software sector as a whole is described as gloomy"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 158,
+        "analysis": "Morgan Stanley highlighted Microsoft as a potential outperformer despite elevated disappointment risks in upcoming software sector earnings. Relative positioning could favor the company over peers, but the snippet does not provide specific financial estimates or growth metrics.",
+        "what_to_watch": "",
+        "content": "<p>Morgan Stanley highlighted Microsoft as a potential outperformer despite elevated disappointment risks in upcoming software sector earnings. Relative positioning could favor the company over peers, but the snippet does not provide specific financial estimates or growth metrics.</p>",
+        "tickers": [
+            "MSFT"
+        ],
+        "slug": "morgan-stanley-labels-microsoft-a-top-software-selection-6225fc"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+        "source": "CNBC",
+        "published": "2026-12-17 19:40",
+        "title": "Chicago Fed's Goolsbee Cites AI as Inflation Risk as Other Price Pressures Fade",
+        "tag": "FED",
+        "sentiment": "BEARISH",
+        "ai_summary": "Chicago Federal Reserve President Austan Goolsbee warned that artificial intelligence presents a dangerous risk for inflation. Concurrently, he observed early indications that upward price pressures tied to tariffs and energy are starting to decelerate.",
+        "market_impact": "Monetary policy uncertainty",
+        "key_facts": [
+            "Signs show price increases from energy are starting to wane",
+            "Pressures from tariffs are also showing signs of easing"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 113,
+        "analysis": "A key central bank official highlighted artificial intelligence as an emerging hazard for persistent inflation. This perspective could complicate the Fed's rate path even as commodity and tariff pressures ease, but the text does not state what specific mechanism connects AI to higher prices.",
+        "what_to_watch": "",
+        "content": "<p>A key central bank official highlighted artificial intelligence as an emerging hazard for persistent inflation. This perspective could complicate the Fed&#x27;s rate path even as commodity and tariff pressures ease, but the text does not state what specific mechanism connects AI to higher prices.</p>",
+        "slug": "chicago-fed-s-goolsbee-cites-ai-as-inflation-risk-as-other-20f755"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
+        "source": "CNBC",
+        "published": "2026-12-17 19:19",
+        "title": "Nvidia Options Activity Shifts During Commerce Secretary Lutnick's Testimony",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Trading flows in Nvidia options showed a distinct pattern during Howard Lutnick's congressional remarks compared to Jensen Huang's appearance two weeks earlier. Market participants altered their positioning as the Commerce Secretary addressed lawmakers.",
+        "market_impact": "Volatile options positioning",
+        "key_facts": [
+            "Lutnick gave testimony to congress",
+            "The options activity contrasted with market responses to CEO Jensen Huang's testimony two weeks earlier"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 198,
+        "analysis": "Options flows for Nvidia shifted notably between the testimony of the Commerce Secretary and the CEO's appearance two weeks prior. This divergence indicates varying market interpretations of policy commentary, though the text does not detail the exact direction or volume of the trades.",
+        "what_to_watch": "",
+        "content": "<p>Options flows for Nvidia shifted notably between the testimony of the Commerce Secretary and the CEO&#x27;s appearance two weeks prior. This divergence indicates varying market interpretations of policy commentary, though the text does not detail the exact direction or volume of the trades.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "nvidia-options-activity-shifts-during-commerce-secretary-56de1d"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+        "source": "CNBC",
+        "published": "2026-12-17 16:17",
+        "title": "Charles Schwab Disables Thinkorswim Desktop App Following Cybersecurity Review",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Charles Schwab removed its Thinkorswim desktop application from service on Wednesday after identifying suspicious activity. The brokerage noted the situation required further investigation but has not disclosed specifics regarding the root cause.",
+        "market_impact": "Operational disruption concerns",
+        "key_facts": [
+            "The desktop application was taken offline on Wednesday",
+            "The company has not yet provided specific details about the underlying problem"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 157,
+        "analysis": "The desktop trading platform was taken offline directly due to activity flagged in an internal security assessment. This interruption may create operational friction for active traders, though the firm has not established the specific nature or scope of the underlying vulnerability.",
+        "what_to_watch": "",
+        "content": "<p>The desktop trading platform was taken offline directly due to activity flagged in an internal security assessment. This interruption may create operational friction for active traders, though the firm has not established the specific nature or scope of the underlying vulnerability.</p>",
+        "tickers": [
+            "SCHW"
+        ],
+        "slug": "charles-schwab-disables-thinkorswim-desktop-app-following-d0b80d"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-17/brazil-seeks-to-move-master-linked-liabilities-off-brb-s-books",
+        "source": "Bloomberg",
+        "published": "2026-12-17 15:25",
+        "title": "Brazil Proposes Removing Banco Master Liabilities From Banco de Brasilia",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "The Brazilian government proposed removing liabilities tied to Banco Master's collapse from Banco de Brasilia's balance sheet. The measure aims to stabilize the troubled institution without triggering a direct federal takeover.",
+        "market_impact": "Bank balance sheet restructuring",
+        "key_facts": [
+            "The liabilities stem from the collapse of Banco Master SA",
+            "The government aims to rescue the lender without resorting to a federal takeover"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 216,
+        "analysis": "Brazil is seeking to excise Banco Master collapse obligations to aid Banco de Brasilia without full state intervention. This plan may reduce distress at the regional lender, but the snippet does not specify the size of the obligations or regulatory approval requirements.",
+        "what_to_watch": "",
+        "content": "<p>Brazil is seeking to excise Banco Master collapse obligations to aid Banco de Brasilia without full state intervention. This plan may reduce distress at the regional lender, but the snippet does not specify the size of the obligations or regulatory approval requirements.</p>",
+        "slug": "brazil-proposes-removing-banco-master-liabilities-from-39f58e"
+    },
+    {
         "original_link": "https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "published": "2026-12-17 14:31",
@@ -133,6 +300,31 @@
         "what_to_watch": "",
         "content": "<p>The key detail is the record $2 billion financial sanction accompanied by an operational mandate to remove infinite scroll. This requirement could curb user engagement metrics in Europe, but the snippet does not establish TikTok&#x27;s planned legal response or timeline for compliance.</p>",
         "slug": "european-union-hits-tiktok-with-2-billion-fine-and-mandates-19321c"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-17/us-stock-futures-rally-as-tech-rebound-gathers-fresh-momentum",
+        "source": "Bloomberg",
+        "published": "2026-12-17 12:46",
+        "title": "Tech Equities Rally as Nvidia Advances and Artificial Intelligence Hopes Rebound",
+        "tag": "TECH",
+        "sentiment": "BULLISH",
+        "ai_summary": "United States equities moved sharply higher on Thursday driven by an accelerating recovery across the technology sector. A series of artificial intelligence developments helped revive market confidence alongside strong gains in Nvidia shares.",
+        "market_impact": "Broad tech rally",
+        "key_facts": [
+            "A rebound in technology shares gained momentum alongside climbing Nvidia stock"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 185,
+        "analysis": "Investor optimism returned to technology equities following positive updates regarding artificial intelligence and a rally in Nvidia. While sentiment has rebounded, the snippet does not identify which specific AI developments triggered the market upswing.",
+        "what_to_watch": "",
+        "content": "<p>Investor optimism returned to technology equities following positive updates regarding artificial intelligence and a rally in Nvidia. While sentiment has rebounded, the snippet does not identify which specific AI developments triggered the market upswing.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "tech-equities-rally-as-nvidia-advances-and-artificial-f9516b"
     },
     {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-17/buyout-bankers-limp-toward-2027-with-forecasts-fading-for-lbos",
@@ -384,191 +576,5 @@
             "BCS"
         ],
         "slug": "barclays-ecm-head-warns-conditions-unfavorable-for-initial-6997df"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-        "source": "CNBC",
-        "published": "2026-12-16 19:37",
-        "title": "Bank ETFs Enter Bear Market After 12-Day Slump",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "A pair of banking exchange-traded funds declined across 12 consecutive trading days through Tuesday. Market participants reacted to threats stemming from cybersecurity issues alongside a flattening Treasury yield curve.",
-        "market_impact": "Bank Stocks Pressured",
-        "key_facts": [
-            "The losing streak extended through Tuesday's market close",
-            "Investor concerns centered on cybersecurity vulnerabilities and Treasury yield curve flattening"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 147,
-        "analysis": "The record 12-session slide has pushed the banking sector into formal bear market territory. The decline underscores sensitivity to a flatter yield curve and cyber threats, though the report does not name the specific funds involved.",
-        "what_to_watch": "",
-        "content": "<p>The record 12-session slide has pushed the banking sector into formal bear market territory. The decline underscores sensitivity to a flatter yield curve and cyber threats, though the report does not name the specific funds involved.</p>",
-        "slug": "bank-etfs-enter-bear-market-after-12-day-slump-1411a8"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-16 18:15",
-        "title": "Senate to Question Howard Lutnick Over Nvidia as Post Risks Emerge",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "The Senate is scheduled to question Commerce Secretary Howard Lutnick regarding chipmaker Nvidia. Lutnick faces broad speculation regarding the potential loss of his cabinet position.",
-        "market_impact": "Tech Policy Uncertainty",
-        "key_facts": [
-            "The Commerce Secretary is seen as vulnerable to being removed from office"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 89,
-        "analysis": "The primary development is tomorrow's congressional questioning of the Commerce Secretary regarding Nvidia. This scrutiny introduces regulatory uncertainty around government tech policy, though the snippet does not detail the specific accusations or policy targets.",
-        "what_to_watch": "The Senate will question Howard Lutnick tomorrow.",
-        "content": "<p>The primary development is tomorrow&#x27;s congressional questioning of the Commerce Secretary regarding Nvidia. This scrutiny introduces regulatory uncertainty around government tech policy, though the snippet does not detail the specific accusations or policy targets.</p><p><strong>What to watch:</strong> The Senate will question Howard Lutnick tomorrow.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "senate-to-question-howard-lutnick-over-nvidia-as-post-risks-10d3d7"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
-        "source": "CNBC",
-        "published": "2026-12-16 15:27",
-        "title": "US Homebuilder Sentiment Drops to 15-Year Low in December",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "Industry sentiment fell to its weakest mark in 15 years during December. Construction companies are dealing with elevated borrowing costs alongside heightened economic uncertainty and rising expenses.",
-        "market_impact": "Housing Sector Weakness",
-        "key_facts": [
-            "Builders cite pressure from elevated interest rates and rising costs"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 147,
-        "analysis": "The critical takeaway is that sentiment has deteriorated to levels not seen in 15 years due to interest rates and costs. This weakness suggests persistent headwinds for residential construction, though the text does not clarify whether buyer demand has completely stopped.",
-        "what_to_watch": "",
-        "content": "<p>The critical takeaway is that sentiment has deteriorated to levels not seen in 15 years due to interest rates and costs. This weakness suggests persistent headwinds for residential construction, though the text does not clarify whether buyer demand has completely stopped.</p>",
-        "slug": "us-homebuilder-sentiment-drops-to-15-year-low-in-december-0b23b8"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-16/us-stock-futures-climb-as-anthropic-rally-energizes-ai-trade",
-        "source": "Bloomberg",
-        "published": "2026-12-16 12:57",
-        "title": "US Stocks Advance as Artificial Intelligence Trade Sentiment Rebounds",
-        "tag": "TECH",
-        "sentiment": "BULLISH",
-        "ai_summary": "American equities experienced a strong rally on Wednesday led by gains in technology shares. The turnaround followed weeks of selling as investor appetite for artificial intelligence assets improved.",
-        "market_impact": "Tech Equities Rally",
-        "key_facts": [
-            "The rally ended a weeks-long downturn in artificial intelligence assets"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 133,
-        "analysis": "The key development is Wednesday's rebound in US equity markets powered by a recovery in artificial intelligence sentiment. This suggests a reprieve for the technology sector, but the brief text does not establish the longevity of the buying trend.",
-        "what_to_watch": "",
-        "content": "<p>The key development is Wednesday&#x27;s rebound in US equity markets powered by a recovery in artificial intelligence sentiment. This suggests a reprieve for the technology sector, but the brief text does not establish the longevity of the buying trend.</p>",
-        "slug": "us-stocks-advance-as-artificial-intelligence-trade-6c4e41"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html",
-        "source": "CNBC",
-        "published": "2026-12-16 07:58",
-        "title": "Trump Expresses Willingness to Export More Chips to China in Discussion With Xi",
-        "tag": "TECH",
-        "sentiment": "BULLISH",
-        "ai_summary": "Donald Trump conveyed to Chinese leader Xi Jinping that the United States is open to exporting more semiconductor products to China. According to Chinese state media Xinhua, both leaders agreed to pursue cooperation within the chip sector.",
-        "market_impact": "Boosts semiconductor sentiment",
-        "key_facts": [
-            "Whether existing U.S. export regulations would change remains unspecified"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 140,
-        "analysis": "The key detail is an agreement to cooperate on chips between the leaders of the United States and China. However, the report does not clarify which chip products are included or whether existing United States export rules will be modified.",
-        "what_to_watch": "",
-        "content": "<p>The key detail is an agreement to cooperate on chips between the leaders of the United States and China. However, the report does not clarify which chip products are included or whether existing United States export rules will be modified.</p>",
-        "slug": "trump-expresses-willingness-to-export-more-chips-to-china-d8efcd"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-16/mark-walter-s-insurance-firms-no-longer-subject-of-doj-probe",
-        "source": "Bloomberg",
-        "published": "2026-12-16 07:37",
-        "title": "DOJ Closes Inquiry Into Guggenheim and Mark Walter's Insurance Firms",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Guggenheim Partners and insurance companies overseen by Mark Walter are no longer facing an investigation by federal prosecutors. The inquiry had focused on whether the entities failed to properly disclose billions of dollars in inter-company loans.",
-        "market_impact": "Eases regulatory overhang",
-        "key_facts": [
-            "The probe involved insurance entities controlled by Mark Walter",
-            "Federal prosecutors had been examining billions of dollars of inter-company loans"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 225,
-        "analysis": "The pivotal fact is that United States prosecutors have concluded their investigation into Guggenheim Partners and related insurers. This removes a significant legal risk regarding undisclosed inter-company lending, though the snippet does not provide the reasons for closing the probe.",
-        "what_to_watch": "",
-        "content": "<p>The pivotal fact is that United States prosecutors have concluded their investigation into Guggenheim Partners and related insurers. This removes a significant legal risk regarding undisclosed inter-company lending, though the snippet does not provide the reasons for closing the probe.</p>",
-        "slug": "doj-closes-inquiry-into-guggenheim-and-mark-walter-s-3e290f"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels",
-        "source": "Bloomberg",
-        "published": "2026-12-16 04:19",
-        "title": "Worldwide Stocks Approach Erasing 2026 Gains as AI Optimism Falters",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Global equity markets are close to wiping out all performance gains recorded during 2026 amid rising investor concerns. Weakening sentiment around artificial intelligence investments and broader economic growth has driven market downturns across the US, Europe, and Asia.",
-        "market_impact": "Broad market decline",
-        "key_facts": [
-            "Financial markets in the US, Europe, and Asia have all experienced turmoil",
-            "Investor concerns encompass both the artificial intelligence trade and broader economic growth"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 195,
-        "analysis": "The decision-relevant point is that worldwide stock indices are near erasing all 2026 advances. This indicates broadening market weakness across major geographic regions, though the text does not quantify the specific magnitude of the losses.",
-        "what_to_watch": "",
-        "content": "<p>The decision-relevant point is that worldwide stock indices are near erasing all 2026 advances. This indicates broadening market weakness across major geographic regions, though the text does not quantify the specific magnitude of the losses.</p>",
-        "slug": "worldwide-stocks-approach-erasing-2026-gains-as-ai-optimism-fde695"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-16 01:35",
-        "title": "Nvidia Shares Drop 50% in Fewer Than 50 Trading Days Amid Risk Concerns",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Nvidia's share price has halved in under 50 trading sessions following persistent downside pressure. Analysts cited in the report recommend exercising patience while the stock experiences volatility between corporate fundamentals and emerging risks.",
-        "market_impact": "Negative tech sentiment",
-        "key_facts": [
-            "Market analysts are recommending patience to investors",
-            "The stock is experiencing a conflict between risks and business fundamentals"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 116,
-        "analysis": "The critical figure is Nvidia's 50% decline over fewer than 50 trading sessions. This drop highlights significant valuation pressure on the chipmaker, although the text does not detail the specific underlying risks driving the selloff.",
-        "what_to_watch": "",
-        "content": "<p>The critical figure is Nvidia&#x27;s 50% decline over fewer than 50 trading sessions. This drop highlights significant valuation pressure on the chipmaker, although the text does not detail the specific underlying risks driving the selloff.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "nvidia-shares-drop-50-in-fewer-than-50-trading-days-amid-11cb99"
     }
 ]

@@ -1,5 +1,213 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+        "source": "CNBC",
+        "published": "2026-12-18 03:26",
+        "title": "Bank of Japan Hikes Interest Rates to 31-Year Peak as Inflation Rises",
+        "tag": "ECONOMY",
+        "sentiment": "BULLISH",
+        "ai_summary": "Japan boosted interest rates to their highest mark in 31 years following a rise in core inflation to a one-year high. Headline consumer inflation picked up to 2.5% from 2.3%.",
+        "market_impact": "Yen strength expected",
+        "key_facts": [
+            "Core inflation climbed to its highest level in a year",
+            "Core-core inflation excluding fresh food and energy held unchanged at 2.2%"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 156,
+        "analysis": "The Bank of Japan acted after inflation accelerated, bringing its benchmark rate to a three-decade high. This rate move could lift borrowing costs across the Japanese economy, though the snippet does not detail the size of the hike.",
+        "what_to_watch": "",
+        "content": "<p>The Bank of Japan acted after inflation accelerated, bringing its benchmark rate to a three-decade high. This rate move could lift borrowing costs across the Japanese economy, though the snippet does not detail the size of the hike.</p>",
+        "slug": "bank-of-japan-hikes-interest-rates-to-31-year-peak-as-dcd6a6"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-18/yen-pares-gains-after-boj-raises-rates-with-two-dissents",
+        "source": "Bloomberg",
+        "published": "2026-12-18 02:57",
+        "title": "Yen Extends Gains as Bank of Japan Raises Rates Despite Internal Dissents",
+        "tag": "FOREX",
+        "sentiment": "BULLISH",
+        "ai_summary": "The Japanese yen maintained its upward momentum against the US dollar following a central bank rate hike. The Bank of Japan's rate decision passed despite two policy board members voting against it.",
+        "market_impact": "Yen maintains strength",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 131,
+        "analysis": "The Bank of Japan increased interest rates even though two board members dissented. The rate decision supported the currency against the dollar, but the snippet does not reveal the revised interest rate level.",
+        "what_to_watch": "",
+        "content": "<p>The Bank of Japan increased interest rates even though two board members dissented. The rate decision supported the currency against the dollar, but the snippet does not reveal the revised interest rate level.</p>",
+        "slug": "yen-extends-gains-as-bank-of-japan-raises-rates-despite-cfa914"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-18 01:07",
+        "title": "Micron Shares Under Pressure Following Narrow Earnings Beat",
+        "tag": "EARNINGS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Micron delivered a financial forecast on Thursday that exceeded analyst projections by only a slim margin. The limited surprise has contributed to pressure on the memory chipmaker's equity valuation.",
+        "market_impact": "Stock under pressure",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 154,
+        "analysis": "The critical takeaway is that Micron's forward outlook surpassed market estimates by only a tight margin. This suggests that the magnitude of earnings outperformance may be moderating, though the text provides no specific financial figures.",
+        "what_to_watch": "",
+        "content": "<p>The critical takeaway is that Micron&#x27;s forward outlook surpassed market estimates by only a tight margin. This suggests that the magnitude of earnings outperformance may be moderating, though the text provides no specific financial figures.</p>",
+        "tickers": [
+            "MU"
+        ],
+        "slug": "micron-shares-under-pressure-following-narrow-earnings-beat-292c04"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-18/smbc-nikko-set-to-regain-top-yen-bond-ranking-after-six-years",
+        "source": "Bloomberg",
+        "published": "2026-12-18 00:09",
+        "title": "SMBC Nikko Poised to Reclaim Top Position in Yen Bond Underwriting",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Sumitomo Mitsui Financial Group's brokerage unit is on track to lead yen bond league tables for the first time since 2020. Rising activity among retail buyers and foreign issuers is propelling the firm's market ranking.",
+        "market_impact": "Underwriting share gains",
+        "key_facts": [
+            "Growth has been fueled by retail investors and international borrowers",
+            "Mizuho Securities is expected to drop to fourth place after leading for three years"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 265,
+        "analysis": "SMBC Nikko is positioned to overtake competitors and capture the top spot in yen debt rankings. This move threatens Mizuho Securities, which is slated to slide to fourth place after three years at the top, though total deal values are not provided.",
+        "what_to_watch": "",
+        "content": "<p>SMBC Nikko is positioned to overtake competitors and capture the top spot in yen debt rankings. This move threatens Mizuho Securities, which is slated to slide to fourth place after three years at the top, though total deal values are not provided.</p>",
+        "tickers": [
+            "SMFG"
+        ],
+        "slug": "smbc-nikko-poised-to-reclaim-top-position-in-yen-bond-cc5874"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+        "source": "CNBC",
+        "published": "2026-12-17 23:21",
+        "title": "Micron Shares Fall Despite Strong Earnings and Revenue Surge",
+        "tag": "EARNINGS",
+        "sentiment": "BEARISH",
+        "ai_summary": "The chipmaker saw its revenue expand by more than four times alongside an earnings beat. Despite these results, the company's shares experienced a decline.",
+        "market_impact": "Micron shares fall",
+        "key_facts": [
+            "The company is experiencing a growth surge powered by AI demand",
+            "Memory price hikes have contributed to the recent surge"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 85,
+        "analysis": "Micron's quarterly revenue more than quadrupled, yet the stock dropped. This divergence highlights that strong past growth may already be priced in, but the text leaves the specific reason for the market drop unexplained.",
+        "what_to_watch": "",
+        "content": "<p>Micron&#x27;s quarterly revenue more than quadrupled, yet the stock dropped. This divergence highlights that strong past growth may already be priced in, but the text leaves the specific reason for the market drop unexplained.</p>",
+        "tickers": [
+            "MU"
+        ],
+        "slug": "micron-shares-fall-despite-strong-earnings-and-revenue-surge-306072"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-17 23:11",
+        "title": "Semiconductor Index Begins Bull Market as Historical Trends Offer Mixed Signals",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "A prominent semiconductor index has moved out of bear-market territory to enter a new bull phase. Past performance points to subdued returns in the near term alongside stronger one-year gains.",
+        "market_impact": "Muted near-term gains",
+        "key_facts": [
+            "Muted performance typically follows in the weeks and months after exiting a bear market",
+            "Semiconductor stocks historically average more notable gains within a full year"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 170,
+        "analysis": "Historical data shows that exiting a bear market has typically led to muted semiconductor index returns over the subsequent weeks and months. The pattern suggests investors may see delayed momentum, though the text does not identify the specific index tracked.",
+        "what_to_watch": "",
+        "content": "<p>Historical data shows that exiting a bear market has typically led to muted semiconductor index returns over the subsequent weeks and months. The pattern suggests investors may see delayed momentum, though the text does not identify the specific index tracked.</p>",
+        "slug": "semiconductor-index-begins-bull-market-as-historical-trends-0e0196"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-17 23:07",
+        "title": "Novo Nordisk Introduces New Weight-Loss Treatment Targeting Dual Peptides",
+        "tag": "TECH",
+        "sentiment": "BULLISH",
+        "ai_summary": "Novo is preparing to offer American patients an alternative weight-loss injection called Glemway. The new therapeutic targets both the GLP-1 pathway and the peptide amylin.",
+        "market_impact": "Product portfolio expands",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 96,
+        "analysis": "Novo is expanding its obesity offerings with Glemway, which activates both GLP-1 and amylin. This may broaden treatment options alongside Wegovy, though the snippet does not indicate launch timing or regulatory approval status.",
+        "what_to_watch": "",
+        "content": "<p>Novo is expanding its obesity offerings with Glemway, which activates both GLP-1 and amylin. This may broaden treatment options alongside Wegovy, though the snippet does not indicate launch timing or regulatory approval status.</p>",
+        "tickers": [
+            "NVO"
+        ],
+        "slug": "novo-nordisk-introduces-new-weight-loss-treatment-targeting-e2205f"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
+        "source": "Bloomberg",
+        "published": "2026-12-17 22:19",
+        "title": "Asian Equities Advance and Yen Holds Firm Following BOJ Policy Hike",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Asian equity markets logged a second session of gains as regional traders brushed aside a weak sales outlook from Micron. Meanwhile, US equity index futures edged lower after a strong Thursday advance on Wall Street.",
+        "market_impact": "Asian shares advance",
+        "key_facts": [
+            "US equity futures slipped after a Wall Street rally on Thursday"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 210,
+        "analysis": "Regional equities gained ground despite an underwhelming revenue outlook from Micron Technology Inc. This shows resilient regional sentiment, though the report does not state which Asian indexes rose or provide specific future performance metrics.",
+        "what_to_watch": "",
+        "content": "<p>Regional equities gained ground despite an underwhelming revenue outlook from Micron Technology Inc. This shows resilient regional sentiment, though the report does not state which Asian indexes rose or provide specific future performance metrics.</p>",
+        "tickers": [
+            "MU"
+        ],
+        "slug": "asian-equities-advance-and-yen-holds-firm-following-boj-c6cfcf"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+        "source": "CNBC",
+        "published": "2026-12-17 21:15",
+        "title": "Commerce Secretary Lutnick Defends Actions at Senate Nvidia Probe",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "Commerce Secretary Howard Lutnick appeared before the Senate Banking Committee on Thursday during a hearing. The testimony occurred as part of an ongoing congressional investigation into the Nvidia scandal.",
+        "market_impact": "Potential policy scrutiny",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 151,
+        "analysis": "The central development is congressional scrutiny directed at Lutnick regarding Nvidia matters. This inquiry could heighten regulatory uncertainty around Nvidia, though the text does not detail any specific allegations or findings.",
+        "what_to_watch": "",
+        "content": "<p>The central development is congressional scrutiny directed at Lutnick regarding Nvidia matters. This inquiry could heighten regulatory uncertainty around Nvidia, though the text does not detail any specific allegations or findings.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "commerce-secretary-lutnick-defends-actions-at-senate-nvidia-316e1f"
+    },
+    {
         "original_link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "published": "2026-12-17 20:06",
@@ -369,212 +577,5 @@
         "what_to_watch": "",
         "content": "<p>The headline figure missed the Reuters consensus estimate of 51.1% by a substantial margin. This indicates a sharp slowdown in outbound shipments relative to October&#x27;s record pace, though the snippet does not reveal the exact November expansion rate or underlying category performance.</p>",
         "slug": "singapore-non-oil-domestic-export-expansion-slows-sharply-266656"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-20-year-bond-sale-demand-weaker-than-12-month-average",
-        "source": "Bloomberg",
-        "published": "2026-12-17 03:39",
-        "title": "Japan 20-Year Bond Sale Sees Muted Demand Ahead of BOJ Rate Decision",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "An auction of long-term sovereign debt attracted softer participation compared to its rolling one-year performance. Lower prevailing yields and hesitation surrounding monetary policy weighed on bidding.",
-        "market_impact": "Soft sovereign demand",
-        "key_facts": [
-            "Auction demand fell slightly below the 12-month historical average.",
-            "A recent downward move in yields dampened investor interest.",
-            "Buyer caution was elevated ahead of the Bank of Japan's pending policy review."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 218,
-        "analysis": "The defining factor was the weaker-than-average investor appetite at the 20-year debt sale relative to the prior 12-month trend. This indicates buyer hesitance driven by falling yields and looming central bank guidance, though the text leaves out precise bid-to-cover metrics.",
-        "what_to_watch": "Watch for the upcoming Bank of Japan monetary policy decision.",
-        "content": "<p>The defining factor was the weaker-than-average investor appetite at the 20-year debt sale relative to the prior 12-month trend. This indicates buyer hesitance driven by falling yields and looming central bank guidance, though the text leaves out precise bid-to-cover metrics.</p><p><strong>What to watch:</strong> Watch for the upcoming Bank of Japan monetary policy decision.</p>",
-        "slug": "japan-20-year-bond-sale-sees-muted-demand-ahead-of-boj-rate-21f7f8"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-17/pboc-fixes-yuan-stronger-than-estimates-first-time-since-march",
-        "source": "Bloomberg",
-        "published": "2026-12-17 02:04",
-        "title": "PBOC Sets Stronger-Than-Expected Yuan Fixing in First Move Since March",
-        "tag": "FOREX",
-        "sentiment": "BULLISH",
-        "ai_summary": "China's central bank established its daily currency reference rate at a higher level than market models anticipated. The move represents an escalation in official efforts to support the domestic currency.",
-        "market_impact": "Yuan strength support",
-        "key_facts": [
-            "The reference point came in stronger than estimates from analysts and traders.",
-            "This marks the first stronger-than-expected daily fix by the PBOC since March."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 188,
-        "analysis": "The decision to fix the yuan daily benchmark above consensus forecasts marks the first such instance since March. This reflects official determination to lean against currency depreciation, though the snippet does not detail the exact fixing value or subsequent spot price action.",
-        "what_to_watch": "",
-        "content": "<p>The decision to fix the yuan daily benchmark above consensus forecasts marks the first such instance since March. This reflects official determination to lean against currency depreciation, though the snippet does not detail the exact fixing value or subsequent spot price action.</p>",
-        "slug": "pboc-sets-stronger-than-expected-yuan-fixing-in-first-move-e1ec4e"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-        "source": "CNBC",
-        "published": "2026-12-17 01:34",
-        "title": "US and South Korea Deny Report of Washington Seeking Samsung Stake",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Both governments dismissed claims from a Financial Times article concerning an alleged equity pursuit. The report had suggested Washington aimed to acquire an interest in Samsung Electronics ahead of an August 2025 meeting.",
-        "market_impact": "Neutral for Samsung",
-        "key_facts": [
-            "The purported stake discussions were linked to a scheduled August 2025 summit."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 156,
-        "analysis": "The central detail is the explicit denial by officials from both nations regarding an equity acquisition attempt. This clarification reduces uncertainty over potential state ownership in the South Korean technology firm, though the snippet does not provide further details on bilateral trade talks.",
-        "what_to_watch": "",
-        "content": "<p>The central detail is the explicit denial by officials from both nations regarding an equity acquisition attempt. This clarification reduces uncertainty over potential state ownership in the South Korean technology firm, though the snippet does not provide further details on bilateral trade talks.</p>",
-        "slug": "us-and-south-korea-deny-report-of-washington-seeking-1d53bf"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-        "source": "CNBC",
-        "published": "2026-12-17 00:52",
-        "title": "US Senate Approves Legislation Banning Chinese Automakers Through 2042",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "Lawmakers have cleared a measure that prohibits Chinese vehicle manufacturers from operating in the domestic market until at least 2042. The legislation focuses on restrictions surrounding connected automobile systems and foreign technology.",
-        "market_impact": "Restricts market access",
-        "key_facts": [
-            "The legislation imposes restrictions running through at least 2042.",
-            "The bill addresses technology tied to China alongside other designated foreign adversaries."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 115,
-        "analysis": "The most significant fact is the legislative approval restricting Chinese automotive operations and connected technology through 2042. This could lock targeted international manufacturers out of the United States for an extended duration, though the text does not outline specific corporate responses or retaliatory measures.",
-        "what_to_watch": "",
-        "content": "<p>The most significant fact is the legislative approval restricting Chinese automotive operations and connected technology through 2042. This could lock targeted international manufacturers out of the United States for an extended duration, though the text does not outline specific corporate responses or retaliatory measures.</p>",
-        "slug": "us-senate-approves-legislation-banning-chinese-automakers-7d8e62"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-16 23:27",
-        "title": "Schwab Thinkorswim Platform Suffers Outage Disrupting Options Trading",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "A technical disruption hit the popular desktop application, prompting frustration among its user base. Options traders expressed difficulties managing active exposure during the system failure.",
-        "market_impact": "Execution disruption risks",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 98,
-        "analysis": "The key operational event was the system downtime affecting access on the Thinkorswim desktop trading software. This outage impaired trade monitoring for derivatives clients, but the snippet does not specify the duration of the failure or any financial liabilities incurred by the brokerage.",
-        "what_to_watch": "",
-        "content": "<p>The key operational event was the system downtime affecting access on the Thinkorswim desktop trading software. This outage impaired trade monitoring for derivatives clients, but the snippet does not specify the duration of the failure or any financial liabilities incurred by the brokerage.</p>",
-        "tickers": [
-            "SCHW"
-        ],
-        "slug": "schwab-thinkorswim-platform-suffers-outage-disrupting-37fab7"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-16 22:48",
-        "title": "Salesforce Risks Lagging Competitors as Budgets Favor AI and Security",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "An analyst warned that enterprise software spending could be diverted away from the customer relationship platform. Information technology departments are increasingly allocating capital toward artificial intelligence and cybersecurity.",
-        "market_impact": "Downside stock pressure",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 154,
-        "analysis": "The core issue highlighted is the potential reallocation of enterprise IT spending toward rival technology segments. Such a trend could dampen revenue momentum for Salesforce relative to industry peers, although the text does not quantify the projected budget reductions.",
-        "what_to_watch": "",
-        "content": "<p>The core issue highlighted is the potential reallocation of enterprise IT spending toward rival technology segments. Such a trend could dampen revenue momentum for Salesforce relative to industry peers, although the text does not quantify the projected budget reductions.</p>",
-        "tickers": [
-            "CRM"
-        ],
-        "slug": "salesforce-risks-lagging-competitors-as-budgets-favor-ai-c5af6b"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-16/asian-stocks-set-for-gains-as-us-tech-firms-rally-markets-wrap",
-        "source": "Bloomberg",
-        "published": "2026-12-16 22:13",
-        "title": "Asian Equities Advance on Tech and AI Deals While Bond Prices Slide",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Regional stock indexes climbed following an influx of commercial agreements across the artificial intelligence landscape. Meanwhile, sovereign debt instruments retreated during the trading session.",
-        "market_impact": "Equity market gains",
-        "key_facts": [
-            "The stock rally was lifted by announcements involving AI collaboration and semiconductor financing."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 154,
-        "analysis": "The market rally was primarily driven by tech sector sentiment sparked by multiple partnership and financing transactions. While this boosted equity optimism across the region, the snippet does not name the specific firms or transaction sizes involved.",
-        "what_to_watch": "",
-        "content": "<p>The market rally was primarily driven by tech sector sentiment sparked by multiple partnership and financing transactions. While this boosted equity optimism across the region, the snippet does not name the specific firms or transaction sizes involved.</p>",
-        "slug": "asian-equities-advance-on-tech-and-ai-deals-while-bond-f23a81"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
-        "source": "CNBC",
-        "published": "2026-12-16 20:33",
-        "title": "Principal Financial CEO Says AI Cyberattack Caused 12-Day Outage",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "Principal Financial Group suffered an operational disruption that lasted roughly 12 days. Chief Executive Officer Deanna Strable revealed indications that artificial intelligence was utilized in the cyber incident.",
-        "market_impact": "Cybersecurity Concerns Raised",
-        "key_facts": [
-            "Principal Financial Group operates as a 401(k) provider"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 153,
-        "analysis": "The central detail is the executive confirmation that artificial intelligence appears to have played a role in the 12-day shutdown. This disruption highlights technological risks for retirement administrators, but the snippet does not disclose any financial losses or data theft.",
-        "what_to_watch": "",
-        "content": "<p>The central detail is the executive confirmation that artificial intelligence appears to have played a role in the 12-day shutdown. This disruption highlights technological risks for retirement administrators, but the snippet does not disclose any financial losses or data theft.</p>",
-        "tickers": [
-            "PFG"
-        ],
-        "slug": "principal-financial-ceo-says-ai-cyberattack-caused-12-day-2b04c2"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-16/market-volatility-complicates-ipo-decisions-turturici-video",
-        "source": "Bloomberg",
-        "published": "2026-12-16 20:11",
-        "title": "Barclays ECM Head Warns Conditions Unfavorable for Initial Public Offerings",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Barclays executive Jamie Turturici stated that current conditions are challenging for private firms aiming to list publicly. The evaluation was shared during a discussion focusing on the IPO landscape approaching 2027.",
-        "market_impact": "Subdued IPO Activity",
-        "key_facts": [
-            "Jamie Turturici oversees TMT equity capital markets at Barclays"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 176,
-        "analysis": "The primary insight is an assessment from Barclays equity capital markets leadership that it is not an opportune time to launch new public listings. This points to subdued equity issuance in the near term, though specific pipeline metrics were not disclosed.",
-        "what_to_watch": "",
-        "content": "<p>The primary insight is an assessment from Barclays equity capital markets leadership that it is not an opportune time to launch new public listings. This points to subdued equity issuance in the near term, though specific pipeline metrics were not disclosed.</p>",
-        "tickers": [
-            "BCS"
-        ],
-        "slug": "barclays-ecm-head-warns-conditions-unfavorable-for-initial-6997df"
     }
 ]

@@ -1,5 +1,112 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-isn-t-necessarily-finished-with-rate-hikes-kazimir-says",
+        "source": "Bloomberg",
+        "published": "2026-12-18 10:00",
+        "title": "ECB official Kazimir indicates further interest rate increases remain an option",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "Governing Council member Peter Kazimir indicated that the European Central Bank might still need to push rates higher in the coming year. He stated that policymakers will maintain flexibility to adapt based on new economic data.",
+        "market_impact": "Hawkish policy signal",
+        "key_facts": [
+            "Rate decisions will depend on incoming economic data.",
+            "Potential further rate hikes could extend into next year."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 180,
+        "analysis": "A sitting Governing Council member explicitly left the door open to additional tightening in the upcoming year. This stance could elevate European borrowing expectations, though Kazimir did not confirm any definite policy trajectory.",
+        "what_to_watch": "",
+        "content": "<p>A sitting Governing Council member explicitly left the door open to additional tightening in the upcoming year. This stance could elevate European borrowing expectations, though Kazimir did not confirm any definite policy trajectory.</p>",
+        "slug": "ecb-official-kazimir-indicates-further-interest-rate-3b2e7a"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-18/zambia-s-currency-gives-up-27-gain-in-topsy-turvy-year",
+        "source": "Bloomberg",
+        "published": "2026-12-18 09:56",
+        "title": "Zambia currency sheds 27% advance after topping global performance",
+        "tag": "FOREX",
+        "sentiment": "BEARISH",
+        "ai_summary": "Zambia's national currency has completely reversed its prior 27% appreciation over the course of a volatile trading year. The reversal follows a period as recent as August when it led global currency performance tables.",
+        "market_impact": "Currency volatility",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 109,
+        "analysis": "The rapid erasure of a 27% currency gain marks a sharp turnaround from August's peak performance. This highlights substantial volatility for the Zambian currency, though the snippet does not provide the underlying economic factors driving the decline.",
+        "what_to_watch": "",
+        "content": "<p>The rapid erasure of a 27% currency gain marks a sharp turnaround from August&#x27;s peak performance. This highlights substantial volatility for the Zambian currency, though the snippet does not provide the underlying economic factors driving the decline.</p>",
+        "slug": "zambia-currency-sheds-27-advance-after-topping-global-70c6a4"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+        "source": "CNBC",
+        "published": "2026-12-18 09:54",
+        "title": "Brent crude nears $90 despite slight dip as tanker attacks expand",
+        "tag": "COMMODITIES",
+        "sentiment": "BULLISH",
+        "ai_summary": "Crude prices slipped on Friday but remained poised to finish the week up over 5%. An escalation in tanker incidents extending past the Strait of Hormuz has intensified worries over disrupted supplies.",
+        "market_impact": "Crude prices supported",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 158,
+        "analysis": "The primary driver is the expansion of maritime tanker attacks beyond a critical shipping chokepoint. This escalation could maintain upward pressure on oil benchmarks, though the text does not detail the severity of actual volume interruptions.",
+        "what_to_watch": "",
+        "content": "<p>The primary driver is the expansion of maritime tanker attacks beyond a critical shipping chokepoint. This escalation could maintain upward pressure on oil benchmarks, though the text does not detail the severity of actual volume interruptions.</p>",
+        "slug": "brent-crude-nears-90-despite-slight-dip-as-tanker-attacks-8de844"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-18 09:36",
+        "title": "Quantitative analysts warn of slowing corporate profit growth next year",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "A quantitative research team noted that a key predictive metric is signaling potential deceleration in earnings expansions for the upcoming year. The signal reflects deteriorating conditions within their preferred forecasting gauges.",
+        "market_impact": "Broad market caution",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 139,
+        "analysis": "The central finding is a cautionary signal from a major quantitative metric monitoring future corporate profits. This implies possible earnings pressure across equity markets next year, but the snippet does not name the indicator or quantify the expected slowdown.",
+        "what_to_watch": "",
+        "content": "<p>The central finding is a cautionary signal from a major quantitative metric monitoring future corporate profits. This implies possible earnings pressure across equity markets next year, but the snippet does not name the indicator or quantify the expected slowdown.</p>",
+        "slug": "quantitative-analysts-warn-of-slowing-corporate-profit-24d44a"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-18 09:07",
+        "title": "Micron declines post-earnings as market worries over memory cycle peak",
+        "tag": "EARNINGS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Shares of Micron fell following its recent earnings release, also putting downward pressure on artificial intelligence-related names. The financial update did not resolve persistent concerns regarding the trajectory of the memory hardware market.",
+        "market_impact": "Semiconductor sector pressure",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 93,
+        "analysis": "Investor anxiety that the cyclical memory upturn may be cresting drove the negative reaction to the quarterly numbers. This reaction suggests potential headwinds for memory makers and AI-linked hardware stocks, but the report does not provide specific earnings metrics or guidance figures.",
+        "what_to_watch": "",
+        "content": "<p>Investor anxiety that the cyclical memory upturn may be cresting drove the negative reaction to the quarterly numbers. This reaction suggests potential headwinds for memory makers and AI-linked hardware stocks, but the report does not provide specific earnings metrics or guidance figures.</p>",
+        "tickers": [
+            "MU"
+        ],
+        "slug": "micron-declines-post-earnings-as-market-worries-over-memory-0cab2a"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
         "source": "CNBC",
         "published": "2026-12-18 03:26",
@@ -183,6 +290,32 @@
             "MU"
         ],
         "slug": "asian-equities-advance-and-yen-holds-firm-following-boj-c6cfcf"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+        "source": "CNBC",
+        "published": "2026-12-17 22:15",
+        "title": "Nike misses second-quarter revenue and profit expectations amid broad sales declines",
+        "tag": "EARNINGS",
+        "sentiment": "BEARISH",
+        "ai_summary": "The athletic apparel company reported second-quarter financial results that trailed Wall Street forecasts on both top and bottom lines. The shortfall was accompanied by weaker revenue performance across all of its primary geographic regions.",
+        "market_impact": "Pressure on Nike",
+        "key_facts": [
+            "The quarterly miss occurred during an ongoing turnaround led by CEO Elliott Hill.",
+            "Sales experienced contractions across all of the company's key markets."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 118,
+        "analysis": "Widespread regional sales declines are the key factor behind the disappointing quarterly performance. These results suggest operational challenges for the ongoing turnaround under CEO Elliott Hill, though the report does not state future revenue projections.",
+        "what_to_watch": "",
+        "content": "<p>Widespread regional sales declines are the key factor behind the disappointing quarterly performance. These results suggest operational challenges for the ongoing turnaround under CEO Elliott Hill, though the report does not state future revenue projections.</p>",
+        "tickers": [
+            "NKE"
+        ],
+        "slug": "nike-misses-second-quarter-revenue-and-profit-expectations-29bde8"
     },
     {
         "original_link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
@@ -439,143 +572,5 @@
         "what_to_watch": "",
         "content": "<p>The bank chose to settle rather than litigate claims alleging illicit client onboarding tied to sanctioned nations. Resolving the lawsuit removes immediate legal exposure, though the snippet does not establish whether regulatory bodies are pursuing independent probes.</p>",
         "slug": "julius-baer-settles-labor-lawsuit-over-iran-and-russia-eb9d07"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/the-two-months-that-could-shape-jensen-huangs-future-at-nvidia-heres-why-lutnicks-testimony-matters-edbdfa92?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-17 14:09",
-        "title": "Nvidia Scrutinized Over Singapore Chip Customer Following Washington Inquiries",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Questions have emerged regarding official communications between U.S. authorities and Nvidia before a Singapore client lost access to chips. Impending government testimony could provide further clarity on the situation.",
-        "market_impact": "Chip sector uncertainty",
-        "key_facts": [
-            "Nvidia severed supply to a chip customer based in Singapore.",
-            "Wall Street is also monitoring nervousness surrounding Micron's earnings."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 209,
-        "analysis": "The central issue involves regulatory interactions leading up to the severed supply to a Singapore chip customer. This development suggests potential compliance or export hurdles for Nvidia, though the text leaves unresolved what guidance Washington originally provided.",
-        "what_to_watch": "Howard Lutnick is expected to deliver testimony that could address communications with Nvidia.",
-        "content": "<p>The central issue involves regulatory interactions leading up to the severed supply to a Singapore chip customer. This development suggests potential compliance or export hurdles for Nvidia, though the text leaves unresolved what guidance Washington originally provided.</p><p><strong>What to watch:</strong> Howard Lutnick is expected to deliver testimony that could address communications with Nvidia.</p>",
-        "tickers": [
-            "NVDA",
-            "MU"
-        ],
-        "slug": "nvidia-scrutinized-over-singapore-chip-customer-following-339103"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-        "source": "CNBC",
-        "published": "2026-12-17 13:53",
-        "title": "Federal Reserve $5 Trillion Payment Network Faces Scrutiny Over Cyber Risks",
-        "tag": "FED",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Recent cyber breaches at financial entities have sparked fresh questions regarding security vulnerabilities within central bank networks. Concerns center around the Federal Reserve's core transaction infrastructure that handles up to $5 trillion daily.",
-        "market_impact": "Heightened cyber scrutiny",
-        "key_facts": [
-            "The Federal Reserve network processes approximately $5 trillion per day.",
-            "Scrutiny followed recent cyberattacks targeting other financial firms."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 154,
-        "analysis": "The text focuses on system security concerns across the central bank's massive daily settlement operations. Heightened attention to cyber resilience may influence financial institutions, but the snippet does not establish any confirmed system breaches or outages at the Fed.",
-        "what_to_watch": "",
-        "content": "<p>The text focuses on system security concerns across the central bank&#x27;s massive daily settlement operations. Heightened attention to cyber resilience may influence financial institutions, but the snippet does not establish any confirmed system breaches or outages at the Fed.</p>",
-        "slug": "federal-reserve-5-trillion-payment-network-faces-scrutiny-8df39a"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-17 13:06",
-        "title": "European Union Hits TikTok With $2 Billion Fine and Mandates End to Infinite Scroll",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "European Union regulators imposed a $2 billion penalty on TikTok under Digital Services Act regulations. The company was also instructed to eliminate its continuous scrolling feed design.",
-        "market_impact": "Regulatory headwind",
-        "key_facts": [
-            "The penalty represents the largest fine issued under the EU's Digital Services Act."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 121,
-        "analysis": "The key detail is the record $2 billion financial sanction accompanied by an operational mandate to remove infinite scroll. This requirement could curb user engagement metrics in Europe, but the snippet does not establish TikTok's planned legal response or timeline for compliance.",
-        "what_to_watch": "",
-        "content": "<p>The key detail is the record $2 billion financial sanction accompanied by an operational mandate to remove infinite scroll. This requirement could curb user engagement metrics in Europe, but the snippet does not establish TikTok&#x27;s planned legal response or timeline for compliance.</p>",
-        "slug": "european-union-hits-tiktok-with-2-billion-fine-and-mandates-19321c"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-17/us-stock-futures-rally-as-tech-rebound-gathers-fresh-momentum",
-        "source": "Bloomberg",
-        "published": "2026-12-17 12:46",
-        "title": "Tech Equities Rally as Nvidia Advances and Artificial Intelligence Hopes Rebound",
-        "tag": "TECH",
-        "sentiment": "BULLISH",
-        "ai_summary": "United States equities moved sharply higher on Thursday driven by an accelerating recovery across the technology sector. A series of artificial intelligence developments helped revive market confidence alongside strong gains in Nvidia shares.",
-        "market_impact": "Broad tech rally",
-        "key_facts": [
-            "A rebound in technology shares gained momentum alongside climbing Nvidia stock"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 185,
-        "analysis": "Investor optimism returned to technology equities following positive updates regarding artificial intelligence and a rally in Nvidia. While sentiment has rebounded, the snippet does not identify which specific AI developments triggered the market upswing.",
-        "what_to_watch": "",
-        "content": "<p>Investor optimism returned to technology equities following positive updates regarding artificial intelligence and a rally in Nvidia. While sentiment has rebounded, the snippet does not identify which specific AI developments triggered the market upswing.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "tech-equities-rally-as-nvidia-advances-and-artificial-f9516b"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-17/buyout-bankers-limp-toward-2027-with-forecasts-fading-for-lbos",
-        "source": "Bloomberg",
-        "published": "2026-12-17 10:10",
-        "title": "Wall Street Buyout Forecasts Diminish as Dealmakers Lower M&A Expectations",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "Investment bankers are breaking with customary year-end optimism by expressing a downbeat outlook for leveraged buyouts. The subdued forecasts point toward sluggish deal volumes extending well past normal seasonal cycles.",
-        "market_impact": "Lower advisory revenue",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts",
-            "analysis_not_specific_enough_to_source"
-        ],
-        "source_description_chars": 195,
-        "analysis": "Dealmakers are exhibiting notable pessimism regarding private equity and merger volumes heading into future years. This posture suggests continued pressure on investment banking fee revenue, although the text does not outline specific economic factors depressing deal flow.",
-        "what_to_watch": "",
-        "content": "<p>Dealmakers are exhibiting notable pessimism regarding private equity and merger volumes heading into future years. This posture suggests continued pressure on investment banking fee revenue, although the text does not outline specific economic factors depressing deal flow.</p>",
-        "slug": "wall-street-buyout-forecasts-diminish-as-dealmakers-lower-m-dcc8e4"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-        "source": "CNBC",
-        "published": "2026-12-17 03:52",
-        "title": "Singapore Non-Oil Domestic Export Expansion Slows Sharply in November",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "Trade data showed growth in Singapore non-oil shipments fell well short of economist projections during the month. The result reflects a sharp deceleration from the prior month's historic highs.",
-        "market_impact": "Weaker regional trade",
-        "key_facts": [
-            "Economists polled by Reuters had anticipated a 51.1% median increase.",
-            "October trade growth had previously reached a multi-decade record of 79.8%."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 146,
-        "analysis": "The headline figure missed the Reuters consensus estimate of 51.1% by a substantial margin. This indicates a sharp slowdown in outbound shipments relative to October's record pace, though the snippet does not reveal the exact November expansion rate or underlying category performance.",
-        "what_to_watch": "",
-        "content": "<p>The headline figure missed the Reuters consensus estimate of 51.1% by a substantial margin. This indicates a sharp slowdown in outbound shipments relative to October&#x27;s record pace, though the snippet does not reveal the exact November expansion rate or underlying category performance.</p>",
-        "slug": "singapore-non-oil-domestic-export-expansion-slows-sharply-266656"
     }
 ]

@@ -1,5 +1,47 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
+        "source": "Bloomberg",
+        "published": "2026-12-19 20:00",
+        "title": "Hedge Funds Take Larger Role Absorbing Wave of AI Corporate Debt",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Wall Street is relying more heavily on hedge funds to purchase high-grade corporate bonds amid record borrowing for artificial intelligence initiatives. The dynamic grants fast-money investors increased influence across the credit market.",
+        "market_impact": "Credit market shift",
+        "key_facts": [
+            "High-grade corporate bond issuance is seeing an unprecedented wave driven by AI",
+            "Wall Street is increasingly depending on fast-money buyers to absorb the debt supply"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 176,
+        "analysis": "The critical fact is that an unprecedented volume of AI-related debt is driving issuers toward fast-money buyers. This shift could alter pricing and liquidity dynamics in the high-grade corporate bond space, though the text does not name specific issuers or yields.",
+        "what_to_watch": "",
+        "content": "<p>The critical fact is that an unprecedented volume of AI-related debt is driving issuers toward fast-money buyers. This shift could alter pricing and liquidity dynamics in the high-grade corporate bond space, though the text does not name specific issuers or yields.</p>",
+        "slug": "hedge-funds-take-larger-role-absorbing-wave-of-ai-corporate-281f52"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-19/gensler-sees-office-demand-returning-in-2027-video",
+        "source": "Bloomberg",
+        "published": "2026-12-19 18:33",
+        "title": "Gensler Forecasts Office Space Demand Will Rebound in 2027",
+        "tag": "TECH",
+        "sentiment": "BULLISH",
+        "ai_summary": "Architecture firm Gensler projects that demand for office facilities will experience a resurgence by 2027. Co-CEOs also noted that design practices are evolving through artificial intelligence and changing consumer workplace preferences.",
+        "market_impact": "Positive for commercial real estate",
+        "key_facts": [
+            "Artificial intelligence is actively transforming Gensler's design process",
+            "Changing preferences are driving demand for collaborative spaces, flexible housing, and wellness facilities"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 520,
+        "analysis": "Gensler's forecast directly highlights an anticipated return in office demand alongside broader adoption of AI in architecture. This suggests potential medium-term stabilization for commercial real estate design, though the snippet does not provide financial metrics or specific regional data.",
+        "what_to_watch": "",
+        "content": "<p>Gensler&#x27;s forecast directly highlights an anticipated return in office demand alongside broader adoption of AI in architecture. This suggests potential medium-term stabilization for commercial real estate design, though the snippet does not provide financial metrics or specific regional data.</p>",
+        "slug": "gensler-forecasts-office-space-demand-will-rebound-in-2027-9d9211"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
         "source": "Bloomberg",
         "published": "2026-12-19 15:00",
@@ -19,6 +61,26 @@
         "what_to_watch": "",
         "content": "<p>Bitcoin fully retraced its post-2024 election rally while related equities dropped to their lowest levels in years. The text does not indicate whether price stabilization occurred after early December.</p>",
         "slug": "crypto-equities-drop-to-multi-year-lows-as-bitcoin-erases-b25395"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+        "source": "CNBC",
+        "published": "2026-12-19 14:59",
+        "title": "Bootleg GTA VI Runs on PC via AI With Little Impact Expected on Sales",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Fans have leveraged artificial intelligence to run an unofficial version of the console game on computers. Market analysts anticipate that these unauthorized efforts will have minimal effect on eventual commercial performance.",
+        "market_impact": "Neutral for gaming",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 152,
+        "analysis": "The central observation is that analysts foresee little commercial fallout from the AI-enabled bootleg version. This suggests publisher revenue prospects may remain intact, though the snippet does not detail official release timelines or legal responses.",
+        "what_to_watch": "",
+        "content": "<p>The central observation is that analysts foresee little commercial fallout from the AI-enabled bootleg version. This suggests publisher revenue prospects may remain intact, though the snippet does not detail official release timelines or legal responses.</p>",
+        "slug": "bootleg-gta-vi-runs-on-pc-via-ai-with-little-impact-cebcd5"
     },
     {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
@@ -501,70 +563,5 @@
             "AMZN"
         ],
         "slug": "amazon-partners-with-drone-competitor-zipline-to-expand-ea35ae"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-        "source": "CNBC",
-        "published": "2026-12-18 17:02",
-        "title": "Micron Projects Revenue Surge Driven by AI Demand Despite Lingering Doubts",
-        "tag": "EARNINGS",
-        "sentiment": "BULLISH",
-        "ai_summary": "The chipmaker projected that its revenue for the ongoing quarter will nearly triple compared to the same period last year. Company guidance indicates that the current momentum in the artificial intelligence buildout shows no immediate signs of slowing.",
-        "market_impact": "Positive for Micron",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 135,
-        "analysis": "The most critical detail is Micron's projection that quarterly revenue will almost triple year-over-year. This outlook indicates strong immediate demand for its chips, although the text notes that broader market skepticism remains regarding the longevity of the AI expansion.",
-        "what_to_watch": "",
-        "content": "<p>The most critical detail is Micron&#x27;s projection that quarterly revenue will almost triple year-over-year. This outlook indicates strong immediate demand for its chips, although the text notes that broader market skepticism remains regarding the longevity of the AI expansion.</p>",
-        "tickers": [
-            "MU"
-        ],
-        "slug": "micron-projects-revenue-surge-driven-by-ai-demand-despite-0351a4"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-18/cftc-prediction-market-plan-stirs-alarm-in-derivatives-industry",
-        "source": "Bloomberg",
-        "published": "2026-12-18 17:00",
-        "title": "CFTC Prediction Market Proposal Triggers Concerns Across Derivatives Sector",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "A regulatory plan designed to boost protections for participants in prediction markets has drawn pushback from Wall Street institutions. Financial firms worry the new framework could disrupt long-standing practices used for trading financial derivatives.",
-        "market_impact": "Regulatory uncertainty",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 219,
-        "analysis": "The pivotal fact is the CFTC's proposed regulatory framework aimed at bettor protection in prediction markets. This introduces potential compliance or operational friction for Wall Street firms relying on traditional derivative systems, though the snippet does not detail the specific rules.",
-        "what_to_watch": "",
-        "content": "<p>The pivotal fact is the CFTC&#x27;s proposed regulatory framework aimed at bettor protection in prediction markets. This introduces potential compliance or operational friction for Wall Street firms relying on traditional derivative systems, though the snippet does not detail the specific rules.</p>",
-        "slug": "cftc-prediction-market-proposal-triggers-concerns-across-71e655"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-18 16:52",
-        "title": "SpaceX Prepares for Critical Rocketry Maneuver Tied to Multitrillion-Dollar Valuation",
-        "tag": "TECH",
-        "sentiment": "BULLISH",
-        "ai_summary": "The aerospace company is attempting a challenging operational maneuver that an analyst considers pivotal for its future. Achieving success in this mission could support a multitrillion-dollar valuation for the business.",
-        "market_impact": "Positive for valuation",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 94,
-        "analysis": "The key detail is an analyst assessment tying the success of a specific rocketry move to a multitrillion-dollar valuation for SpaceX. While this suggests significant upside potential, the snippet does not provide details on the specific mission, timeline, or operational risks.",
-        "what_to_watch": "",
-        "content": "<p>The key detail is an analyst assessment tying the success of a specific rocketry move to a multitrillion-dollar valuation for SpaceX. While this suggests significant upside potential, the snippet does not provide details on the specific mission, timeline, or operational risks.</p>",
-        "slug": "spacex-prepares-for-critical-rocketry-maneuver-tied-to-ee2503"
     }
 ]

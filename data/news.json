@@ -1,5 +1,69 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-19/burnham-s-uk-plan-left-out-a-key-postcode-the-city-of-london",
+        "source": "Bloomberg",
+        "published": "2026-12-19 08:00",
+        "title": "Burnham's 10-Year UK Growth Blueprint Omits City of London",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Andy Burnham released a 206-page strategy intended to bring economic growth to all regions across Britain over the next decade. The document notably makes no reference to London's historical stock exchange.",
+        "market_impact": "Neutral for equities",
+        "key_facts": [
+            "The blueprint spans 206 pages and outlines a 10-year horizon"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 182,
+        "analysis": "The primary development is the total absence of London's equity market from Burnham's 206-page national economic strategy. This omission highlights a lack of focus on traditional capital markets in the proposal, although the excerpt does not show whether the plan carries legislative weight.",
+        "what_to_watch": "",
+        "content": "<p>The primary development is the total absence of London&#x27;s equity market from Burnham&#x27;s 206-page national economic strategy. This omission highlights a lack of focus on traditional capital markets in the proposal, although the excerpt does not show whether the plan carries legislative weight.</p>",
+        "slug": "burnham-s-10-year-uk-growth-blueprint-omits-city-of-london-ed6f49"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-november-power-use-rises-at-second-half-s-fastest-pace",
+        "source": "Bloomberg",
+        "published": "2026-12-19 07:40",
+        "title": "China November Electricity Demand Growth Quickens to 4.3%",
+        "tag": "ECONOMY",
+        "sentiment": "BULLISH",
+        "ai_summary": "China consumed 872 billion kilowatt-hours of electricity in November, marking a 4.3% increase from the prior year. This figure represented the fastest year-on-year monthly expansion recorded in the second half of the year.",
+        "market_impact": "Signals power demand",
+        "key_facts": [
+            "Total power consumption reached 872 billion kilowatt-hours in November",
+            "Data was released by the National Energy Administration"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 212,
+        "analysis": "Electricity demand expanding by 4.3% represents the fastest pace of China's second-half consumption growth. This indicates a pickup in power usage across the economy, although the source snippet does not reveal the industrial sectors driving the rise.",
+        "what_to_watch": "",
+        "content": "<p>Electricity demand expanding by 4.3% represents the fastest pace of China&#x27;s second-half consumption growth. This indicates a pickup in power usage across the economy, although the source snippet does not reveal the industrial sectors driving the rise.</p>",
+        "slug": "china-november-electricity-demand-growth-quickens-to-4-3-0ac5bf"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+        "source": "CNBC",
+        "published": "2026-12-19 06:00",
+        "title": "Nations Pursue Small Modular Reactors Amid Funding Debates",
+        "tag": "COMMODITIES",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Governments are seeking small modular reactors as a faster and more affordable path to nuclear energy. However, international leaders have not agreed on who should bear the costs of building them.",
+        "market_impact": "Uncertain capital costs",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 100,
+        "analysis": "The key issue raised is the lack of agreement over financing mechanisms for small modular reactors. This uncertainty could delay deployment timelines for nuclear power providers, though the text leaves specific project budgets and country positions unstated.",
+        "what_to_watch": "",
+        "content": "<p>The key issue raised is the lack of agreement over financing mechanisms for small modular reactors. This uncertainty could delay deployment timelines for nuclear power providers, though the text leaves specific project budgets and country positions unstated.</p>",
+        "slug": "nations-pursue-small-modular-reactors-amid-funding-debates-438586"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-19/vietjet-to-take-delivery-of-14-new-aircraft-after-legal-dispute",
         "source": "Bloomberg",
         "published": "2026-12-19 02:11",
@@ -230,6 +294,32 @@
         "slug": "marijuana-equities-decline-following-judge-s-rejection-of-273d7f"
     },
     {
+        "original_link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+        "source": "CNBC",
+        "published": "2026-12-18 21:26",
+        "title": "Micron Targets New York Rust Belt With $100 Billion Chip Bet",
+        "tag": "TECH",
+        "sentiment": "BULLISH",
+        "ai_summary": "Micron is committing $100 billion to an artificial intelligence chip initiative in New York's Rust Belt. The investment places an area formerly known for chocolate, beer, and auto manufacturing into the AI expansion.",
+        "market_impact": "Boosts semiconductor investment",
+        "key_facts": [
+            "The region previously relied on manufacturing chocolate, beer, and auto parts"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 125,
+        "analysis": "The central fact is Micron's planned $100 billion investment aimed at AI chip production in New York. The scale of capital deployment could drive regional economic activity, but the provided text does not establish the completion schedule or immediate production capacity.",
+        "what_to_watch": "",
+        "content": "<p>The central fact is Micron&#x27;s planned $100 billion investment aimed at AI chip production in New York. The scale of capital deployment could drive regional economic activity, but the provided text does not establish the completion schedule or immediate production capacity.</p>",
+        "tickers": [
+            "MU"
+        ],
+        "slug": "micron-targets-new-york-rust-belt-with-100-billion-chip-bet-c7662c"
+    },
+    {
         "original_link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "published": "2026-12-18 20:47",
@@ -414,6 +504,31 @@
         "slug": "us-senate-passes-farm-bill-permitting-nationwide-year-round-f7275f"
     },
     {
+        "original_link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+        "source": "CNBC",
+        "published": "2026-12-18 15:21",
+        "title": "Airlines Turn to Premium Travel to Drive Future Earnings",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Carriers such as United and Delta are focusing increasingly on affluent passengers to support their long-term financial performance. Both companies consider higher-end services to be critical for maintaining reliable margins.",
+        "market_impact": "Airlines shift revenue",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 98,
+        "analysis": "The most significant fact is that major carriers are specifically relying on premium passenger demand for future profit stability. This focus may improve unit revenues for United and Delta, yet the text does not detail the revenue contribution or capital costs of upgrading cabins.",
+        "what_to_watch": "",
+        "content": "<p>The most significant fact is that major carriers are specifically relying on premium passenger demand for future profit stability. This focus may improve unit revenues for United and Delta, yet the text does not detail the revenue contribution or capital costs of upgrading cabins.</p>",
+        "tickers": [
+            "UAL",
+            "DAL"
+        ],
+        "slug": "airlines-turn-to-premium-travel-to-drive-future-earnings-8b0085"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
         "source": "CNBC",
         "published": "2026-12-18 14:48",
@@ -453,110 +568,5 @@
         "what_to_watch": "",
         "content": "<p>The central point is Wunsch&#x27;s assertion that further rate increases are likely needed to achieve the 2% inflation target by 2029. This points toward prolonged monetary tightening in the euro area, though the text does not reflect a consensus decision across the entire Governing Council.</p>",
         "slug": "ecb-official-wunsch-signals-additional-rate-hikes-may-be-8b3498"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-18/china-returns-to-fiscal-austerity-with-2026-growth-goal-in-reach",
-        "source": "Bloomberg",
-        "published": "2026-12-18 10:39",
-        "title": "China Reduces November Fiscal Spending With Growth Target in Reach",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "China lowered its budget outlays in November following a brief phase of economic relief during October. The spending pullback occurred as officials appeared to conserve funds for next year, given that current expansion remains on track for the 2026 goal.",
-        "market_impact": "Fiscal policy shift",
-        "key_facts": [
-            "Policymakers likely preserved fiscal resources for the following year."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 219,
-        "analysis": "The primary data point is China's reduction in November budget expenditure alongside progress toward its 2026 growth target. This indicates a pause in stimulus efforts, but the text does not detail the size of the spending cut or specific economic growth figures.",
-        "what_to_watch": "",
-        "content": "<p>The primary data point is China&#x27;s reduction in November budget expenditure alongside progress toward its 2026 growth target. This indicates a pause in stimulus efforts, but the text does not detail the size of the spending cut or specific economic growth figures.</p>",
-        "slug": "china-reduces-november-fiscal-spending-with-growth-target-9fc4f5"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-18/ecb-isn-t-necessarily-finished-with-rate-hikes-kazimir-says",
-        "source": "Bloomberg",
-        "published": "2026-12-18 10:00",
-        "title": "ECB official Kazimir indicates further interest rate increases remain an option",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "Governing Council member Peter Kazimir indicated that the European Central Bank might still need to push rates higher in the coming year. He stated that policymakers will maintain flexibility to adapt based on new economic data.",
-        "market_impact": "Hawkish policy signal",
-        "key_facts": [
-            "Rate decisions will depend on incoming economic data.",
-            "Potential further rate hikes could extend into next year."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 180,
-        "analysis": "A sitting Governing Council member explicitly left the door open to additional tightening in the upcoming year. This stance could elevate European borrowing expectations, though Kazimir did not confirm any definite policy trajectory.",
-        "what_to_watch": "",
-        "content": "<p>A sitting Governing Council member explicitly left the door open to additional tightening in the upcoming year. This stance could elevate European borrowing expectations, though Kazimir did not confirm any definite policy trajectory.</p>",
-        "slug": "ecb-official-kazimir-indicates-further-interest-rate-3b2e7a"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-18/zambia-s-currency-gives-up-27-gain-in-topsy-turvy-year",
-        "source": "Bloomberg",
-        "published": "2026-12-18 09:56",
-        "title": "Zambia currency sheds 27% advance after topping global performance",
-        "tag": "FOREX",
-        "sentiment": "BEARISH",
-        "ai_summary": "Zambia's national currency has completely reversed its prior 27% appreciation over the course of a volatile trading year. The reversal follows a period as recent as August when it led global currency performance tables.",
-        "market_impact": "Currency volatility",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 109,
-        "analysis": "The rapid erasure of a 27% currency gain marks a sharp turnaround from August's peak performance. This highlights substantial volatility for the Zambian currency, though the snippet does not provide the underlying economic factors driving the decline.",
-        "what_to_watch": "",
-        "content": "<p>The rapid erasure of a 27% currency gain marks a sharp turnaround from August&#x27;s peak performance. This highlights substantial volatility for the Zambian currency, though the snippet does not provide the underlying economic factors driving the decline.</p>",
-        "slug": "zambia-currency-sheds-27-advance-after-topping-global-70c6a4"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-        "source": "CNBC",
-        "published": "2026-12-18 09:54",
-        "title": "Brent crude nears $90 despite slight dip as tanker attacks expand",
-        "tag": "COMMODITIES",
-        "sentiment": "BULLISH",
-        "ai_summary": "Crude prices slipped on Friday but remained poised to finish the week up over 5%. An escalation in tanker incidents extending past the Strait of Hormuz has intensified worries over disrupted supplies.",
-        "market_impact": "Crude prices supported",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 158,
-        "analysis": "The primary driver is the expansion of maritime tanker attacks beyond a critical shipping chokepoint. This escalation could maintain upward pressure on oil benchmarks, though the text does not detail the severity of actual volume interruptions.",
-        "what_to_watch": "",
-        "content": "<p>The primary driver is the expansion of maritime tanker attacks beyond a critical shipping chokepoint. This escalation could maintain upward pressure on oil benchmarks, though the text does not detail the severity of actual volume interruptions.</p>",
-        "slug": "brent-crude-nears-90-despite-slight-dip-as-tanker-attacks-8de844"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-18 09:36",
-        "title": "Quantitative analysts warn of slowing corporate profit growth next year",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "A quantitative research team noted that a key predictive metric is signaling potential deceleration in earnings expansions for the upcoming year. The signal reflects deteriorating conditions within their preferred forecasting gauges.",
-        "market_impact": "Broad market caution",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 139,
-        "analysis": "The central finding is a cautionary signal from a major quantitative metric monitoring future corporate profits. This implies possible earnings pressure across equity markets next year, but the snippet does not name the indicator or quantify the expected slowdown.",
-        "what_to_watch": "",
-        "content": "<p>The central finding is a cautionary signal from a major quantitative metric monitoring future corporate profits. This implies possible earnings pressure across equity markets next year, but the snippet does not name the indicator or quantify the expected slowdown.</p>",
-        "slug": "quantitative-analysts-warn-of-slowing-corporate-profit-24d44a"
     }
 ]

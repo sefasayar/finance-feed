@@ -1,5 +1,48 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
+        "source": "Bloomberg",
+        "published": "2026-12-20 01:00",
+        "title": "Hong Kong IPO Revival Faces Uncertainty With 600 Deals Waiting",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Questions are emerging over whether Hong Kong can sustain its recovery as an international listing hub as market momentum slows. The city currently has 600 potential deals waiting in its pipeline.",
+        "market_impact": "Hong Kong IPOs",
+        "key_facts": [
+            "The current slowdown follows Hong Kong's largest fundraising expansion in years."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 232,
+        "analysis": "The most decision-relevant fact is the cooling momentum alongside 600 pending transactions awaiting public listings. This suggests that capital raising on the Hong Kong exchange could face headwinds, though the snippet does not identify specific offerings or timelines.",
+        "what_to_watch": "",
+        "content": "<p>The most decision-relevant fact is the cooling momentum alongside 600 pending transactions awaiting public listings. This suggests that capital raising on the Hong Kong exchange could face headwinds, though the snippet does not identify specific offerings or timelines.</p>",
+        "slug": "hong-kong-ipo-revival-faces-uncertainty-with-600-deals-bbabd7"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
+        "source": "Bloomberg",
+        "published": "2026-12-20 00:00",
+        "title": "Japan May See Results From Measures to Lift Small Options Market",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Efforts to stimulate trading in Japan's small listed options market may soon begin to show positive results. Authorities have been laying the foundation to bolster activity in the product segment.",
+        "market_impact": "Japan options trading",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 83,
+        "analysis": "The primary fact is that ongoing efforts to expand Japan's listed options space could finally begin to pay off. This suggests a potential increase in Japanese derivatives activity, but the snippet does not detail the specific measures or their timing.",
+        "what_to_watch": "",
+        "content": "<p>The primary fact is that ongoing efforts to expand Japan&#x27;s listed options space could finally begin to pay off. This suggests a potential increase in Japanese derivatives activity, but the snippet does not detail the specific measures or their timing.</p>",
+        "slug": "japan-may-see-results-from-measures-to-lift-small-options-c108bb"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
         "source": "Bloomberg",
         "published": "2026-12-19 20:00",
@@ -40,6 +83,27 @@
         "what_to_watch": "",
         "content": "<p>Gensler&#x27;s forecast directly highlights an anticipated return in office demand alongside broader adoption of AI in architecture. This suggests potential medium-term stabilization for commercial real estate design, though the snippet does not provide financial metrics or specific regional data.</p>",
         "slug": "gensler-forecasts-office-space-demand-will-rebound-in-2027-9d9211"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-19/sofar-sounds-looks-to-expand-global-concert-footprint-video",
+        "source": "Bloomberg",
+        "published": "2026-12-19 17:41",
+        "title": "Sofar Sounds Expands Concert Footprint Amid In-Person Demand",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Sofar Sounds is expanding its offerings of intimate concerts, singles events, and non-traditional venues. Chief Executive Officer Warren Webster detailed the expansion strategy during an interview with David Gura and Christina Ruffini on Bloomberg This Weekend.",
+        "market_impact": "Live event expansion",
+        "key_facts": [
+            "The company aims to assist emerging artists in reaching audiences without relying on streaming algorithms.",
+            "Expansion seeks to capitalize on growing consumer appetite for human connection in an increasingly digital world."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 500,
+        "analysis": "The most decision-relevant fact is that growing consumer demand for in-person experiences is driving the company's venue and event expansion. This suggests operational growth for Sofar Sounds, though the text does not disclose financial metrics, revenue, or specific geographic targets.",
+        "what_to_watch": "",
+        "content": "<p>The most decision-relevant fact is that growing consumer demand for in-person experiences is driving the company&#x27;s venue and event expansion. This suggests operational growth for Sofar Sounds, though the text does not disclose financial metrics, revenue, or specific geographic targets.</p>",
+        "slug": "sofar-sounds-expands-concert-footprint-amid-in-person-demand-69e35d"
     },
     {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
@@ -489,79 +553,5 @@
             "MU"
         ],
         "slug": "micron-targets-new-york-rust-belt-with-100-billion-chip-bet-c7662c"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-18 20:47",
-        "title": "Perella Weinberg Share Drop Highlights Wall Street Rainmaker Departures",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Perella Weinberg experienced a steep share price decline that highlights broader talent retention challenges facing financial firms. Wall Street entities in 2026 are increasingly threatened by significant exits of key revenue-generating dealmakers.",
-        "market_impact": "Advisory shares pressured",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 125,
-        "analysis": "The primary fact provided is the drop in Perella Weinberg's stock linked to a run-on-the-rainmaker risk in 2026. This highlights vulnerability to key personnel losses for advisory firms, though the snippet does not state the scale of the share drop or specific departing employees.",
-        "what_to_watch": "",
-        "content": "<p>The primary fact provided is the drop in Perella Weinberg&#x27;s stock linked to a run-on-the-rainmaker risk in 2026. This highlights vulnerability to key personnel losses for advisory firms, though the snippet does not state the scale of the share drop or specific departing employees.</p>",
-        "tickers": [
-            "PWP"
-        ],
-        "slug": "perella-weinberg-share-drop-highlights-wall-street-b2c71e"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
-        "source": "CNBC",
-        "published": "2026-12-18 19:58",
-        "title": "Microsoft Targets 2027 for Post-Quantum Encryption Following NSA Alert",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Microsoft is moving up its readiness timetable for post-quantum cryptography to 2027 in response to a warning from the National Security Agency. The NSA prompted vendors to expedite the rollout of quantum-resistant security systems following artificial intelligence discoveries.",
-        "market_impact": "Mild tech focus",
-        "key_facts": [
-            "The NSA urged technology vendors to speed up adoption of quantum-hardened security systems.",
-            "The agency's alert was prompted by recent AI discoveries."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 132,
-        "analysis": "The pivotal development is the NSA's warning connecting AI discoveries to the urgency for quantum-hardened encryption systems. This indicates Microsoft may face increased engineering priorities, though the text leaves unclear the exact capital costs or technical specifications required.",
-        "what_to_watch": "",
-        "content": "<p>The pivotal development is the NSA&#x27;s warning connecting AI discoveries to the urgency for quantum-hardened encryption systems. This indicates Microsoft may face increased engineering priorities, though the text leaves unclear the exact capital costs or technical specifications required.</p>",
-        "tickers": [
-            "MSFT"
-        ],
-        "slug": "microsoft-targets-2027-for-post-quantum-encryption-241421"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-        "source": "CNBC",
-        "published": "2026-12-18 19:25",
-        "title": "Amazon Partners With Drone Competitor Zipline to Expand Deliveries",
-        "tag": "TECH",
-        "sentiment": "BULLISH",
-        "ai_summary": "Amazon has entered into an agreement with rival drone operator Zipline to enhance its delivery network. Under the deal, Zipline will handle same-day and ultrafast package shipments for Amazon starting next year in designated locations.",
-        "market_impact": "Logistics expansion boost",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 98,
-        "analysis": "The central fact is that Zipline will fulfill same-day and ultrafast deliveries in select regions beginning next year. This could enhance Amazon's shipping capabilities, but the snippet does not provide financial details or the specific geographic areas included.",
-        "what_to_watch": "",
-        "content": "<p>The central fact is that Zipline will fulfill same-day and ultrafast deliveries in select regions beginning next year. This could enhance Amazon&#x27;s shipping capabilities, but the snippet does not provide financial details or the specific geographic areas included.</p>",
-        "tickers": [
-            "AMZN"
-        ],
-        "slug": "amazon-partners-with-drone-competitor-zipline-to-expand-ea35ae"
     }
 ]

@@ -1,5 +1,120 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+        "source": "CNBC",
+        "published": "2026-12-20 22:39",
+        "title": "SpaceX Cancels Starship Flight Test Following Propellant System Leak",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "A planned test launch of the Starship rocket was called off prior to liftoff. Representatives cited issues detected in ground equipment supplying propellant to the vehicle.",
+        "market_impact": "Delays flight testing",
+        "key_facts": [
+            "The aborted attempt involved SpaceX's Starship rocket",
+            "A leak was identified in the rocket's ground-side propellant infrastructure"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 132,
+        "analysis": "SpaceX halted its launch attempt specifically due to a leak discovered in the ground-side propellant system. This will temporarily postpone the vehicle's flight schedule, but the provided text does not mention the estimated repair time or financial costs.",
+        "what_to_watch": "",
+        "content": "<p>SpaceX halted its launch attempt specifically due to a leak discovered in the ground-side propellant system. This will temporarily postpone the vehicle&#x27;s flight schedule, but the provided text does not mention the estimated repair time or financial costs.</p>",
+        "slug": "spacex-cancels-starship-flight-test-following-propellant-9de37d"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
+        "source": "Bloomberg",
+        "published": "2026-12-20 22:04",
+        "title": "Asian Equities Threatened by Proposed US AI Chip Restrictions",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Asian equity markets risk declining as proposed American restrictions on AI shipments to China dampen investor sentiment. The headwinds arrive ahead of a holiday-shortened trading week.",
+        "market_impact": "Pressures Asian tech",
+        "key_facts": [
+            "US legislation aims to restrict China's access to artificial intelligence technology",
+            "The market headwinds coincide with a holiday-shortened trading week"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 175,
+        "analysis": "US legislative measures designed to limit China's access to AI technology threaten to disrupt the recent rally across Asian tech shares. This could weigh on regional technology equities, but the text does not state which specific companies or indices face the largest declines.",
+        "what_to_watch": "",
+        "content": "<p>US legislative measures designed to limit China&#x27;s access to AI technology threaten to disrupt the recent rally across Asian tech shares. This could weigh on regional technology equities, but the text does not state which specific companies or indices face the largest declines.</p>",
+        "slug": "asian-equities-threatened-by-proposed-us-ai-chip-9dbbbf"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify",
+        "source": "Bloomberg",
+        "published": "2026-12-20 20:36",
+        "title": "Drone Strikes Hit Two Tankers in Iraqi Waters",
+        "tag": "COMMODITIES",
+        "sentiment": "BULLISH",
+        "ai_summary": "A drone strike struck two commercial tankers located inside Iraq's territorial waters on Sunday. The incident underscores growing security risks confronting merchant shipping near the major oil producer.",
+        "market_impact": "Raises crude risk",
+        "key_facts": [
+            "The attack was carried out by drones on Sunday",
+            "The targeted area lies near OPEC's second-largest oil producer"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 166,
+        "analysis": "The strike occurred inside the territorial waters of Iraq, the second-largest crude producer in OPEC. This escalation could increase shipping risk premiums across Middle Eastern maritime lanes, though the report does not indicate the extent of damage to the vessels or any disruption to oil flows.",
+        "what_to_watch": "",
+        "content": "<p>The strike occurred inside the territorial waters of Iraq, the second-largest crude producer in OPEC. This escalation could increase shipping risk premiums across Middle Eastern maritime lanes, though the report does not indicate the extent of damage to the vessels or any disruption to oil flows.</p>",
+        "slug": "drone-strikes-hit-two-tankers-in-iraqi-waters-02fb90"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+        "source": "CNBC",
+        "published": "2026-12-20 20:06",
+        "title": "US Senate Passes AI Chip Export Control Legislation to the House",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "Legislation tightening controls on artificial intelligence chip exports has advanced following a vote in the Senate. The measures move forward amid controversy involving Nvidia.",
+        "market_impact": "Pressures chipmakers",
+        "key_facts": [
+            "Legislation incorporates measures from the AI Overwatch Act and Chip Security Act",
+            "The bill includes provisions from the MATCH Act",
+            "The vote occurred amid a scandal involving Nvidia"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 101,
+        "analysis": "The Senate has approved chip export legislation incorporating multiple acts including the AI Overwatch Act, Chip Security Act, and MATCH Act. This may add regulatory hurdles for semiconductor exporters like Nvidia, though the text does not disclose the final likelihood of passage in the House.",
+        "what_to_watch": "Watch for the House of Representatives to take up the chip export control legislation.",
+        "content": "<p>The Senate has approved chip export legislation incorporating multiple acts including the AI Overwatch Act, Chip Security Act, and MATCH Act. This may add regulatory hurdles for semiconductor exporters like Nvidia, though the text does not disclose the final likelihood of passage in the House.</p><p><strong>What to watch:</strong> Watch for the House of Representatives to take up the chip export control legislation.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "us-senate-passes-ai-chip-export-control-legislation-to-the-4c2dbf"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+        "source": "CNBC",
+        "published": "2026-12-20 19:30",
+        "title": "Anthropic Restricts Claude Usage for Pretraining Other AI Models",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "AI developer Anthropic has introduced terms barring the use of its Claude model to pretrain new artificial intelligence systems. The decision aligns with the firm's ongoing ties to the broader AI safety community.",
+        "market_impact": "Restricts AI training",
+        "key_facts": [
+            "The restriction prohibits Claude from being used in the pretraining of new models",
+            "Anthropic has been closely tied to the AI safety movement since its inception"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 90,
+        "analysis": "Anthropic's decision explicitly bars outside developers from using Claude to pretrain rival AI systems. While this could limit certain external AI development workflows, the text does not establish how Anthropic plans to enforce the rule or the financial effect on its platform.",
+        "what_to_watch": "",
+        "content": "<p>Anthropic&#x27;s decision explicitly bars outside developers from using Claude to pretrain rival AI systems. While this could limit certain external AI development workflows, the text does not establish how Anthropic plans to enforce the rule or the financial effect on its platform.</p>",
+        "slug": "anthropic-restricts-claude-usage-for-pretraining-other-ai-eeec5d"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video",
         "source": "Bloomberg",
         "published": "2026-12-20 16:20",
@@ -437,117 +552,5 @@
         "what_to_watch": "",
         "content": "<p>The critical point is the scheduled intake of 14 new aircraft within a two-week timeframe. The additions could support the carrier&#x27;s expansion efforts, yet the snippet does not disclose the terms resolving the prior leasing dispute.</p>",
         "slug": "vietjet-scheduled-to-receive-14-aircraft-following-leasing-8541ba"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-19/blackstone-mortgage-trust-foreclosing-on-debt-of-nyc-s-terminal-warehouse",
-        "source": "Bloomberg",
-        "published": "2026-12-19 01:42",
-        "title": "Blackstone Mortgage Trust Initiates Foreclosure on Terminal Warehouse",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Blackstone Mortgage Trust Inc. is moving to foreclose on a $244 million loan backed by the Terminal Warehouse project in New York City. The property's ownership group, which includes an affiliate of Pacific Investment Management Co., has committed roughly $2 billion toward the redevelopment.",
-        "market_impact": "Real estate distress",
-        "key_facts": [
-            "The redevelopment project is situated near Manhattan's Hudson Yards.",
-            "An ownership group including an affiliate of Pacific Investment Management Co. has invested roughly $2 billion in the site."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 243,
-        "analysis": "The most significant fact is the foreclosure action on a $244 million debt obligation tied to a $2 billion redevelopment near Hudson Yards. This highlights stress within Manhattan commercial real estate lending, though the snippet does not show potential loss amounts or recovery rates for BXMT.",
-        "what_to_watch": "",
-        "content": "<p>The most significant fact is the foreclosure action on a $244 million debt obligation tied to a $2 billion redevelopment near Hudson Yards. This highlights stress within Manhattan commercial real estate lending, though the snippet does not show potential loss amounts or recovery rates for BXMT.</p>",
-        "tickers": [
-            "BXMT"
-        ],
-        "slug": "blackstone-mortgage-trust-initiates-foreclosure-on-terminal-e956ef"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-18/gopuff-ceo-on-partnership-with-influencer-ishowspeed-video",
-        "source": "Bloomberg",
-        "published": "2026-12-18 22:50",
-        "title": "Gopuff Partners With IShowSpeed and Balun to Sell Exclusive $60 Sneaker Line",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Gopuff announced a commercial collaboration with streamer IShowSpeed and sneaker manufacturer Balun to distribute a budget footwear collection in the United States. The platform serves as the direct retailer, fulfilling online orders using its rapid delivery infrastructure.",
-        "market_impact": "Expands retail catalog",
-        "key_facts": [
-            "Gopuff utilizes its fulfillment centers, delivery network, technology, and customer base for the product launch",
-            "Certain sneaker orders are stated to arrive in as little as 10 minutes"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 462,
-        "analysis": "The key detail is Gopuff's role as the retailer of record for a $60 footwear line using its existing rapid fulfillment infrastructure. This demonstrates an effort to expand into non-grocery retail delivery, but the snippet offers no data on projected sales volume or profit margins.",
-        "what_to_watch": "",
-        "content": "<p>The key detail is Gopuff&#x27;s role as the retailer of record for a $60 footwear line using its existing rapid fulfillment infrastructure. This demonstrates an effort to expand into non-grocery retail delivery, but the snippet offers no data on projected sales volume or profit margins.</p>",
-        "slug": "gopuff-partners-with-ishowspeed-and-balun-to-sell-exclusive-04eb9d"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-        "source": "CNBC",
-        "published": "2026-12-18 22:43",
-        "title": "Prediction Market Odds of Lutnick Leaving Commerce Drop After Senate Hearing",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Wagering probabilities indicating Commerce Secretary Howard Lutnick might exit his post decreased following his testimony before lawmakers. Senators questioned him specifically regarding enforcement measures around domestic technology export controls.",
-        "market_impact": "Policy continuity likely",
-        "key_facts": [
-            "Lawmakers questioned Howard Lutnick over United States chip export controls",
-            "President Donald Trump stated that Lutnick defended himself well"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 145,
-        "analysis": "The focal point is the decline in market-implied odds of Lutnick leaving his post after testifying about semiconductor export restrictions. This suggests potential administrative stability around trade enforcement, although the snippet does not detail any planned changes to export rules.",
-        "what_to_watch": "",
-        "content": "<p>The focal point is the decline in market-implied odds of Lutnick leaving his post after testifying about semiconductor export restrictions. This suggests potential administrative stability around trade enforcement, although the snippet does not detail any planned changes to export rules.</p>",
-        "slug": "prediction-market-odds-of-lutnick-leaving-commerce-drop-f9e77a"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case",
-        "source": "Bloomberg",
-        "published": "2026-12-18 22:42",
-        "title": "US Soldier Convicted of Wire Fraud in Prediction Market Maduro Betting Case",
-        "tag": "CRYPTO",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "A military service member was convicted of wire fraud for placing bets linked to the apprehension of Venezuela's former president on Polymarket. The proceedings marked the first criminal trial involving alleged insider trading on a prediction platform.",
-        "market_impact": "Regulatory scrutiny rises",
-        "key_facts": [
-            "The defendant was acquitted of other charges during the trial",
-            "The wager on Polymarket was tied to the capture of then-Venezuelan President Nicolás Maduro"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 247,
-        "analysis": "The essential fact is the wire fraud conviction in the first criminal insider trading trial involving a prediction market. This outcome establishes a legal precedent for misconduct on blockchain-based betting platforms, though the snippet does not detail broader regulatory measures against the platform itself.",
-        "what_to_watch": "",
-        "content": "<p>The essential fact is the wire fraud conviction in the first criminal insider trading trial involving a prediction market. This outcome establishes a legal precedent for misconduct on blockchain-based betting platforms, though the snippet does not detail broader regulatory measures against the platform itself.</p>",
-        "slug": "us-soldier-convicted-of-wire-fraud-in-prediction-market-f85748"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-        "source": "CNBC",
-        "published": "2026-12-18 22:13",
-        "title": "Anthropic Gains 12% to Surpass $2 Trillion Valuation Following Rocky Debut",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "The artificial intelligence company reached a historic valuation milestone after gaining double digits in a single session. The advance followed a volatile initial trading period after its November Nasdaq public offering.",
-        "market_impact": "Boosts AI valuations",
-        "key_facts": [
-            "Anthropic completed a record initial public offering in November",
-            "Trading experienced a rocky start following its Nasdaq market debut"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 112,
-        "analysis": "The central data point is Anthropic surpassing the $2 trillion market capitalization mark after a 12% rise. This indicates renewed buying interest following initial post-IPO volatility, though the text does not reveal the underlying operational or financial drivers behind the rally.",
-        "what_to_watch": "",
-        "content": "<p>The central data point is Anthropic surpassing the $2 trillion market capitalization mark after a 12% rise. This indicates renewed buying interest following initial post-IPO volatility, though the text does not reveal the underlying operational or financial drivers behind the rally.</p>",
-        "slug": "anthropic-gains-12-to-surpass-2-trillion-valuation-3f6d47"
     }
 ]

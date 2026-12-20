@@ -1,5 +1,125 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video",
+        "source": "Bloomberg",
+        "published": "2026-12-20 16:20",
+        "title": "Large US employers adjust spousal health benefit policies",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Rising health care costs are leading nearly one-third of large US employers to restrict spousal coverage. Companies such as Disney and Albertsons are among those implementing these changes.",
+        "market_impact": "Increased household costs",
+        "key_facts": [
+            "Employers are utilizing surcharges or coverage restrictions.",
+            "Affected spouses include those who have access to insurance through their own employers."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 526,
+        "analysis": "The shift in employer policy toward spousal benefits is the primary development. This suggests a trend of cost-shifting to employees, though the snippet does not establish the long-term impact on corporate health care expenditures.",
+        "what_to_watch": "",
+        "content": "<p>The shift in employer policy toward spousal benefits is the primary development. This suggests a trend of cost-shifting to employees, though the snippet does not establish the long-term impact on corporate health care expenditures.</p>",
+        "tickers": [
+            "DIS",
+            "ACI"
+        ],
+        "slug": "large-us-employers-adjust-spousal-health-benefit-policies-38bb4d"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-20/south-east-water-mulls-funding-options-including-new-investors",
+        "source": "Bloomberg",
+        "published": "2026-12-20 16:05",
+        "title": "South East Water explores new investor funding options",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Shareholders of South East Water are currently reviewing various funding strategies. The company is considering the introduction of new investors to the business.",
+        "market_impact": "Potential ownership change",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 136,
+        "analysis": "The exploration of new funding options is the key development for the company. This suggests a potential change in capital structure, though the snippet does not establish a timeline or the specific type of investors being sought.",
+        "what_to_watch": "",
+        "content": "<p>The exploration of new funding options is the key development for the company. This suggests a potential change in capital structure, though the snippet does not establish a timeline or the specific type of investors being sought.</p>",
+        "slug": "south-east-water-explores-new-investor-funding-options-1efa56"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-20 15:01",
+        "title": "Micron projected to be a top S&P 500 profit generator",
+        "tag": "EARNINGS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Micron is expected to achieve significant operating profits in the coming year. It is currently positioned to rank behind only Nvidia in profit generation within the S&P 500.",
+        "market_impact": "Positive earnings outlook",
+        "key_facts": [
+            "Micron's profit outlook is compared directly to Nvidia's performance."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 94,
+        "analysis": "The projection of high operating profits relative to the S&P 500 is the most relevant fact. This suggests strong financial momentum for the company, though the snippet does not establish the specific drivers of this profit growth.",
+        "what_to_watch": "",
+        "content": "<p>The projection of high operating profits relative to the S&amp;P 500 is the most relevant fact. This suggests strong financial momentum for the company, though the snippet does not establish the specific drivers of this profit growth.</p>",
+        "tickers": [
+            "MU",
+            "NVDA"
+        ],
+        "slug": "micron-projected-to-be-a-top-s-p-500-profit-generator-c6550a"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+        "source": "CNBC",
+        "published": "2026-12-20 13:26",
+        "title": "Saudi-led coalition reports drone strike on Jeddah gas facility",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "A drone operated by Iran-backed Houthis hit the Khazeen liquefied petroleum gas company. The incident occurred in the western Saudi Arabian port city of Jeddah.",
+        "market_impact": "Energy supply concerns",
+        "key_facts": [
+            "The attack was confirmed by the Saudi-led coalition."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 125,
+        "analysis": "The strike targeted a specific liquefied petroleum gas facility in a major port city. This event suggests potential risks to regional energy infrastructure, though the snippet does not establish the extent of operational damage.",
+        "what_to_watch": "",
+        "content": "<p>The strike targeted a specific liquefied petroleum gas facility in a major port city. This event suggests potential risks to regional energy infrastructure, though the snippet does not establish the extent of operational damage.</p>",
+        "slug": "saudi-led-coalition-reports-drone-strike-on-jeddah-gas-637404"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+        "source": "CNBC",
+        "published": "2026-12-20 13:00",
+        "title": "Running shoe market growth contrasts with lagging stock performance",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "The footwear industry has seen a notable increase in interest regarding running shoes. Despite this growth, shares of several companies in the sector have underperformed this year.",
+        "market_impact": "Mixed sector sentiment",
+        "key_facts": [
+            "Running is identified as a bright spot in the broader footwear industry."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts",
+            "analysis_not_specific_enough_to_source"
+        ],
+        "source_description_chars": 142,
+        "analysis": "The divergence between consumer demand and equity performance is the primary focus of the report. This suggests that market valuations may not currently reflect the sector's growth, though the snippet does not establish the specific reasons for the stock price lag.",
+        "what_to_watch": "",
+        "content": "<p>The divergence between consumer demand and equity performance is the primary focus of the report. This suggests that market valuations may not currently reflect the sector&#x27;s growth, though the snippet does not establish the specific reasons for the stock price lag.</p>",
+        "slug": "running-shoe-market-growth-contrasts-with-lagging-stock-ddaeca"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
         "source": "Bloomberg",
         "published": "2026-12-20 01:00",
@@ -429,129 +549,5 @@
         "what_to_watch": "",
         "content": "<p>The central data point is Anthropic surpassing the $2 trillion market capitalization mark after a 12% rise. This indicates renewed buying interest following initial post-IPO volatility, though the text does not reveal the underlying operational or financial drivers behind the rally.</p>",
         "slug": "anthropic-gains-12-to-surpass-2-trillion-valuation-3f6d47"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-18 22:01",
-        "title": "Cybersecurity Stocks Act as Resilient Contra-AI Trade, Bank of America Says",
-        "tag": "TECH",
-        "sentiment": "BULLISH",
-        "ai_summary": "A BofA analyst described the cybersecurity segment as insulated against shifts in corporate artificial intelligence budgets. The analyst noted that sector demand persists regardless of spending momentum because advanced models remain accessible to hostile actors.",
-        "market_impact": "Supports cybersecurity demand",
-        "key_facts": [
-            "Capable AI models staying in the hands of attackers sustains persistent defensive demand"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 138,
-        "analysis": "The key assertion is that cybersecurity demand remains stable whether broader AI spending accelerates, flattens, or slows down. This implies relative revenue stability for digital security providers, though the snippet provides no individual company metrics or revenue forecasts.",
-        "what_to_watch": "",
-        "content": "<p>The key assertion is that cybersecurity demand remains stable whether broader AI spending accelerates, flattens, or slows down. This implies relative revenue stability for digital security providers, though the snippet provides no individual company metrics or revenue forecasts.</p>",
-        "slug": "cybersecurity-stocks-act-as-resilient-contra-ai-trade-bank-50acc1"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-18 21:47",
-        "title": "Nvidia Stock Lags in Major Semiconductor Index Following Prior AI Rally",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Shares of the chipmaker have transitioned from a leading market gainer into a significant underperformer this year. The stock currently sits near the bottom of a key industry benchmark.",
-        "market_impact": "Weighs on chipmakers",
-        "key_facts": [
-            "Nvidia's stock previously stood as the market's hottest AI trade",
-            "The company's equity performance ranks second-to-last in a major chip index for the year"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 83,
-        "analysis": "The pivotal fact is that Nvidia's performance ranks second-to-last within a major semiconductor index for the year. This marks a notable shift in relative momentum for the former market leader, but the provided text does not explain what caused the stock's underperformance.",
-        "what_to_watch": "",
-        "content": "<p>The pivotal fact is that Nvidia&#x27;s performance ranks second-to-last within a major semiconductor index for the year. This marks a notable shift in relative momentum for the former market leader, but the provided text does not explain what caused the stock&#x27;s underperformance.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "nvidia-stock-lags-in-major-semiconductor-index-following-95d6ed"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-        "source": "CNBC",
-        "published": "2026-12-18 21:38",
-        "title": "Commerce Blacklists Megaspeed Indonesia and Other Entities Over Chip Diversion",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "The Commerce Department placed Megaspeed Indonesia and dozens of additional organizations on an official trade blacklist. The action follows congressional scrutiny concerning the redirection of cutting-edge semiconductors to China.",
-        "market_impact": "Tighter chip restrictions",
-        "key_facts": [
-            "The Commerce Department has faced criticism regarding the diversion of advanced Nvidia chips to China",
-            "The blacklisting action was taken after a Senate hearing with Howard Lutnick"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 93,
-        "analysis": "The critical development is the blacklisting of Megaspeed Indonesia alongside dozens of other entities following a Senate hearing. This action indicates increased enforcement against the diversion of advanced Nvidia hardware, though the snippet does not detail the direct revenue impact on chipmakers.",
-        "what_to_watch": "",
-        "content": "<p>The critical development is the blacklisting of Megaspeed Indonesia alongside dozens of other entities following a Senate hearing. This action indicates increased enforcement against the diversion of advanced Nvidia hardware, though the snippet does not detail the direct revenue impact on chipmakers.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "commerce-blacklists-megaspeed-indonesia-and-other-entities-ef99be"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-18 21:37",
-        "title": "Marijuana Equities Decline Following Judge's Rejection of Recreational Weed Rescheduling",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Cannabis shares dropped sharply after a legal ruling opposed the reclassification of recreational marijuana. A sector fund experienced a steep selloff of a quarter of its value during the Friday session.",
-        "market_impact": "Cannabis shares tumble",
-        "key_facts": [
-            "One cannabis ETF dropped by 25% on Friday",
-            "The decline occurred specifically after a recommendation issued by a DEA judge"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 89,
-        "analysis": "The most significant fact is a DEA judge's recommendation against the rescheduling of recreational cannabis, which triggered an immediate slide in equities. This represents an unexpected regulatory obstacle for sector firms, though the snippet does not confirm whether the recommendation will be formally adopted as final policy.",
-        "what_to_watch": "",
-        "content": "<p>The most significant fact is a DEA judge&#x27;s recommendation against the rescheduling of recreational cannabis, which triggered an immediate slide in equities. This represents an unexpected regulatory obstacle for sector firms, though the snippet does not confirm whether the recommendation will be formally adopted as final policy.</p>",
-        "slug": "marijuana-equities-decline-following-judge-s-rejection-of-273d7f"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-        "source": "CNBC",
-        "published": "2026-12-18 21:26",
-        "title": "Micron Targets New York Rust Belt With $100 Billion Chip Bet",
-        "tag": "TECH",
-        "sentiment": "BULLISH",
-        "ai_summary": "Micron is committing $100 billion to an artificial intelligence chip initiative in New York's Rust Belt. The investment places an area formerly known for chocolate, beer, and auto manufacturing into the AI expansion.",
-        "market_impact": "Boosts semiconductor investment",
-        "key_facts": [
-            "The region previously relied on manufacturing chocolate, beer, and auto parts"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 125,
-        "analysis": "The central fact is Micron's planned $100 billion investment aimed at AI chip production in New York. The scale of capital deployment could drive regional economic activity, but the provided text does not establish the completion schedule or immediate production capacity.",
-        "what_to_watch": "",
-        "content": "<p>The central fact is Micron&#x27;s planned $100 billion investment aimed at AI chip production in New York. The scale of capital deployment could drive regional economic activity, but the provided text does not establish the completion schedule or immediate production capacity.</p>",
-        "tickers": [
-            "MU"
-        ],
-        "slug": "micron-targets-new-york-rust-belt-with-100-billion-chip-bet-c7662c"
     }
 ]

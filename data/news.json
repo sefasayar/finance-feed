@@ -1,5 +1,187 @@
 [
     {
+        "original_link": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-21 11:21",
+        "title": "Bank of America report flags risks to S&P 500 index fund strategies",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "A Bank of America report suggests that a $1.6 trillion retirement wave could impact traditional index fund investing. Factors including population shifts and AI-related layoffs are cited as potential challenges.",
+        "market_impact": "Market volatility",
+        "key_facts": [
+            "Slowing U.S. population growth is a contributing factor to the report's warning.",
+            "The report characterizes the current index fund strategy as being in peril."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 160,
+        "analysis": "The report identifies demographic and labor market trends as threats to a common investment strategy. The text does not provide a timeline for when these risks might materialize in the S&P 500.",
+        "what_to_watch": "",
+        "content": "<p>The report identifies demographic and labor market trends as threats to a common investment strategy. The text does not provide a timeline for when these risks might materialize in the S&amp;P 500.</p>",
+        "slug": "bank-of-america-report-flags-risks-to-s-p-500-index-fund-878a9c"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-21/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low",
+        "source": "Bloomberg",
+        "published": "2026-12-21 11:11",
+        "title": "Russian oil production hits 23-year low following refinery attacks",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "Russia's crude oil output has fallen to its lowest level in nearly 25 years. The decline follows ongoing attacks on refineries that have hindered the country's ability to process and export oil.",
+        "market_impact": "Supply disruption",
+        "key_facts": [
+            "Russia struggles to store or export barrels that cannot be processed.",
+            "The current output level is the lowest in almost a quarter century."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 193,
+        "analysis": "The inability to process barrels due to infrastructure damage is the primary driver of the production drop. The snippet does not quantify the total volume of lost production or the impact on global oil prices.",
+        "what_to_watch": "",
+        "content": "<p>The inability to process barrels due to infrastructure damage is the primary driver of the production drop. The snippet does not quantify the total volume of lost production or the impact on global oil prices.</p>",
+        "slug": "russian-oil-production-hits-23-year-low-following-refinery-eeedea"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-21 11:08",
+        "title": "Citadel Securities shifts to bullish outlook on AI market",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Citadel Securities has adopted a bullish stance on the AI sector for the first time since last summer. The firm cites improved underlying fundamentals and more attractive valuations as key drivers.",
+        "market_impact": "Increased investor confidence",
+        "key_facts": [
+            "The firm's outlook has remained cautious since the summer.",
+            "Valuations are now considered more favorable by the market maker."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 114,
+        "analysis": "The change in sentiment from a major market maker suggests a shift in how institutional players view AI valuations. The snippet does not detail the specific metrics used to determine these improved fundamentals.",
+        "what_to_watch": "",
+        "content": "<p>The change in sentiment from a major market maker suggests a shift in how institutional players view AI valuations. The snippet does not detail the specific metrics used to determine these improved fundamentals.</p>",
+        "slug": "citadel-securities-shifts-to-bullish-outlook-on-ai-market-5cf3c1"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-21/royal-caribbean-looks-to-conquer-land-after-wins-at-sea",
+        "source": "Bloomberg",
+        "published": "2026-12-21 11:00",
+        "title": "Royal Caribbean targets growth through younger demographic appeal",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Royal Caribbean has successfully attracted the under-40 demographic, marking a significant recovery for the cruise industry. CEO Jason Liberty attributes the comeback to strategic shifts following the pandemic.",
+        "market_impact": "Revenue growth",
+        "key_facts": [
+            "Royal Caribbean is currently leading the sector in attracting younger travelers."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts",
+            "analysis_not_specific_enough_to_source"
+        ],
+        "source_description_chars": 297,
+        "analysis": "Capturing a younger audience is a key indicator of the company's successful pivot in the travel sector. The snippet does not provide specific financial data or growth projections for the company.",
+        "what_to_watch": "",
+        "content": "<p>Capturing a younger audience is a key indicator of the company&#x27;s successful pivot in the travel sector. The snippet does not provide specific financial data or growth projections for the company.</p>",
+        "tickers": [
+            "RCL"
+        ],
+        "slug": "royal-caribbean-targets-growth-through-younger-demographic-c452df"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+        "source": "CNBC",
+        "published": "2026-12-21 10:55",
+        "title": "Microsoft CEO highlights rising cybersecurity costs from AI-driven threats",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "Satya Nadella warns that artificial intelligence could accelerate the frequency and speed of cyberattacks. This shift may impose a permanent financial burden on businesses seeking to maintain security.",
+        "market_impact": "Higher operating costs",
+        "key_facts": [
+            "AI may reduce the time businesses have to respond to cyber threats."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 160,
+        "analysis": "The warning focuses on the operational challenges posed by evolving AI-enabled threats. The snippet does not quantify the projected increase in security spending for Microsoft or its clients.",
+        "what_to_watch": "",
+        "content": "<p>The warning focuses on the operational challenges posed by evolving AI-enabled threats. The snippet does not quantify the projected increase in security spending for Microsoft or its clients.</p>",
+        "tickers": [
+            "MSFT"
+        ],
+        "slug": "microsoft-ceo-highlights-rising-cybersecurity-costs-from-ai-db8840"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-21/sun-international-shares-tumble-after-ceo-bengtsson-resigns",
+        "source": "Bloomberg",
+        "published": "2026-12-21 10:54",
+        "title": "Sun International shares decline following CEO resignation",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Shares of Sun International Ltd. fell after the company announced the resignation of CEO Ulrik Bengtsson. The South African leisure group did not provide immediate details regarding the leadership transition.",
+        "market_impact": "Share price volatility",
+        "key_facts": [
+            "Sun International is a South African entertainment and leisure group."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts",
+            "analysis_not_specific_enough_to_source"
+        ],
+        "source_description_chars": 159,
+        "analysis": "The market reacted negatively to the sudden departure of the company's top executive. The snippet does not establish the reason for the resignation or the future direction of the company.",
+        "what_to_watch": "",
+        "content": "<p>The market reacted negatively to the sudden departure of the company&#x27;s top executive. The snippet does not establish the reason for the resignation or the future direction of the company.</p>",
+        "slug": "sun-international-shares-decline-following-ceo-resignation-71d656"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
+        "source": "CNBC",
+        "published": "2026-12-21 10:29",
+        "title": "Bond managers anticipate potential upside for fixed income in 2027",
+        "tag": "ECONOMY",
+        "sentiment": "BULLISH",
+        "ai_summary": "Bond managers suggest that elevated yields may enhance income potential over the coming years. Expectations for easing inflation could potentially support price appreciation in the bond market.",
+        "market_impact": "Increased demand",
+        "key_facts": [
+            "Bond managers see potential for higher income in 2027.",
+            "Easing inflation is cited as a potential catalyst for bond prices."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 136,
+        "analysis": "The preference for five- to seven-year bonds highlights a specific duration strategy among professionals. The text does not establish the exact magnitude of potential price gains or specific inflation targets.",
+        "what_to_watch": "",
+        "content": "<p>The preference for five- to seven-year bonds highlights a specific duration strategy among professionals. The text does not establish the exact magnitude of potential price gains or specific inflation targets.</p>",
+        "slug": "bond-managers-anticipate-potential-upside-for-fixed-income-b83302"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-21 10:21",
+        "title": "Morgan Stanley sees path forward as market hurdles subside",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Morgan Stanley suggests that three primary obstacles for the stock market have been removed. The firm notes that bond market behavior indicates the Federal Reserve may have concluded its tightening cycle.",
+        "market_impact": "Positive sentiment",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 204,
+        "analysis": "The comparison to 2018 market behavior provides a historical framework for the current recovery phase. The snippet does not specify which three hurdles were removed or what specific investments are recommended.",
+        "what_to_watch": "",
+        "content": "<p>The comparison to 2018 market behavior provides a historical framework for the current recovery phase. The snippet does not specify which three hurdles were removed or what specific investments are recommended.</p>",
+        "slug": "morgan-stanley-sees-path-forward-as-market-hurdles-subside-d173ee"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/newsletters/2026-12-21/india-solar-stocks-lose-shine-as-overcapacity-fears-mount",
         "source": "Bloomberg",
         "published": "2026-12-21 02:42",
@@ -387,176 +569,5 @@
         "what_to_watch": "",
         "content": "<p>The critical fact is that an unprecedented volume of AI-related debt is driving issuers toward fast-money buyers. This shift could alter pricing and liquidity dynamics in the high-grade corporate bond space, though the text does not name specific issuers or yields.</p>",
         "slug": "hedge-funds-take-larger-role-absorbing-wave-of-ai-corporate-281f52"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-19/gensler-sees-office-demand-returning-in-2027-video",
-        "source": "Bloomberg",
-        "published": "2026-12-19 18:33",
-        "title": "Gensler Forecasts Office Space Demand Will Rebound in 2027",
-        "tag": "TECH",
-        "sentiment": "BULLISH",
-        "ai_summary": "Architecture firm Gensler projects that demand for office facilities will experience a resurgence by 2027. Co-CEOs also noted that design practices are evolving through artificial intelligence and changing consumer workplace preferences.",
-        "market_impact": "Positive for commercial real estate",
-        "key_facts": [
-            "Artificial intelligence is actively transforming Gensler's design process",
-            "Changing preferences are driving demand for collaborative spaces, flexible housing, and wellness facilities"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 520,
-        "analysis": "Gensler's forecast directly highlights an anticipated return in office demand alongside broader adoption of AI in architecture. This suggests potential medium-term stabilization for commercial real estate design, though the snippet does not provide financial metrics or specific regional data.",
-        "what_to_watch": "",
-        "content": "<p>Gensler&#x27;s forecast directly highlights an anticipated return in office demand alongside broader adoption of AI in architecture. This suggests potential medium-term stabilization for commercial real estate design, though the snippet does not provide financial metrics or specific regional data.</p>",
-        "slug": "gensler-forecasts-office-space-demand-will-rebound-in-2027-9d9211"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-19/sofar-sounds-looks-to-expand-global-concert-footprint-video",
-        "source": "Bloomberg",
-        "published": "2026-12-19 17:41",
-        "title": "Sofar Sounds Expands Concert Footprint Amid In-Person Demand",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Sofar Sounds is expanding its offerings of intimate concerts, singles events, and non-traditional venues. Chief Executive Officer Warren Webster detailed the expansion strategy during an interview with David Gura and Christina Ruffini on Bloomberg This Weekend.",
-        "market_impact": "Live event expansion",
-        "key_facts": [
-            "The company aims to assist emerging artists in reaching audiences without relying on streaming algorithms.",
-            "Expansion seeks to capitalize on growing consumer appetite for human connection in an increasingly digital world."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 500,
-        "analysis": "The most decision-relevant fact is that growing consumer demand for in-person experiences is driving the company's venue and event expansion. This suggests operational growth for Sofar Sounds, though the text does not disclose financial metrics, revenue, or specific geographic targets.",
-        "what_to_watch": "",
-        "content": "<p>The most decision-relevant fact is that growing consumer demand for in-person experiences is driving the company&#x27;s venue and event expansion. This suggests operational growth for Sofar Sounds, though the text does not disclose financial metrics, revenue, or specific geographic targets.</p>",
-        "slug": "sofar-sounds-expands-concert-footprint-amid-in-person-demand-69e35d"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-19/crypto-stocks-cap-brutal-year-of-hacks-ai-fears-and-politics",
-        "source": "Bloomberg",
-        "published": "2026-12-19 15:00",
-        "title": "Crypto Equities Drop to Multi-Year Lows as Bitcoin Erases Post-Election Gains",
-        "tag": "CRYPTO",
-        "sentiment": "BEARISH",
-        "ai_summary": "Crypto-linked stocks fell to multi-year lows in early December amid hacks, political headwinds, and concerns related to AI. Over the same period, Bitcoin surrendered all price increases achieved following the 2024 election.",
-        "market_impact": "Crypto sector slide",
-        "key_facts": [
-            "The sector downturn followed headwinds from hacks, politics, and AI fears.",
-            "Bitwise Asset Management's chief investment officer experienced a surge in inbound calls during the drop."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 236,
-        "analysis": "Bitcoin fully retraced its post-2024 election rally while related equities dropped to their lowest levels in years. The text does not indicate whether price stabilization occurred after early December.",
-        "what_to_watch": "",
-        "content": "<p>Bitcoin fully retraced its post-2024 election rally while related equities dropped to their lowest levels in years. The text does not indicate whether price stabilization occurred after early December.</p>",
-        "slug": "crypto-equities-drop-to-multi-year-lows-as-bitcoin-erases-b25395"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-        "source": "CNBC",
-        "published": "2026-12-19 14:59",
-        "title": "Bootleg GTA VI Runs on PC via AI With Little Impact Expected on Sales",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Fans have leveraged artificial intelligence to run an unofficial version of the console game on computers. Market analysts anticipate that these unauthorized efforts will have minimal effect on eventual commercial performance.",
-        "market_impact": "Neutral for gaming",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 152,
-        "analysis": "The central observation is that analysts foresee little commercial fallout from the AI-enabled bootleg version. This suggests publisher revenue prospects may remain intact, though the snippet does not detail official release timelines or legal responses.",
-        "what_to_watch": "",
-        "content": "<p>The central observation is that analysts foresee little commercial fallout from the AI-enabled bootleg version. This suggests publisher revenue prospects may remain intact, though the snippet does not detail official release timelines or legal responses.</p>",
-        "slug": "bootleg-gta-vi-runs-on-pc-via-ai-with-little-impact-cebcd5"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-19/anglo-faces-copper-mine-shutdown-after-fresh-spill-in-chile",
-        "source": "Bloomberg",
-        "published": "2026-12-19 14:01",
-        "title": "Chile Orders 10-Day Shutdown of Anglo American Copper Mine After Spills",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "Authorities directed Anglo American to halt operations at its Los Bronces copper mine for 10 days. The closure follows multiple spills that contaminated drinking water supplies in Santiago.",
-        "market_impact": "Copper supply disrupted",
-        "key_facts": [
-            "The Los Bronces facility produces copper in Chile.",
-            "Spills from the operation contaminated drinking water in Santiago."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 182,
-        "analysis": "The Los Bronces site faces an immediate 10-day operational stoppage due to environmental contamination in Santiago. This may constrain Anglo American's production output, though total financial losses are not detailed.",
-        "what_to_watch": "",
-        "content": "<p>The Los Bronces site faces an immediate 10-day operational stoppage due to environmental contamination in Santiago. This may constrain Anglo American&#x27;s production output, though total financial losses are not detailed.</p>",
-        "slug": "chile-orders-10-day-shutdown-of-anglo-american-copper-mine-daf0b8"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/why-this-bond-market-indicator-suggests-the-stock-markets-selloff-has-further-to-go-bf9eb022?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-19 13:31",
-        "title": "Credit Spreads Signal Potential Continuation of Stock Market Decline",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "A bond-market metric points to further weakness for equities as credit spreads remain wider than necessary. This dynamic poses risks for the S&P 500 index.",
-        "market_impact": "Equities under pressure",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 94,
-        "analysis": "The report highlights that credit spreads are insufficiently tight to support equity valuations. It suggests negative momentum for the S&P 500, but does not provide specific spread figures or timeframes.",
-        "what_to_watch": "",
-        "content": "<p>The report highlights that credit spreads are insufficiently tight to support equity valuations. It suggests negative momentum for the S&amp;P 500, but does not provide specific spread figures or timeframes.</p>",
-        "slug": "credit-spreads-signal-potential-continuation-of-stock-fb09a5"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/wall-streets-new-chipdollar-theory-that-ai-is-fueling-the-dollar-has-one-fatal-flaw-c0def744?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-19 13:20",
-        "title": "Wall Street Debates Dollar Strength Tied to AI and Chip Commerce",
-        "tag": "FOREX",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The 'chipdollar' concept attributes strength in the U.S. dollar to commerce surrounding semiconductors and artificial intelligence rather than petroleum. However, the thesis reportedly contains a significant flaw.",
-        "market_impact": "Currency dynamics evaluated",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 141,
-        "analysis": "The concept suggests international demand for AI and semiconductor technology supports the greenback. The excerpt notes a fatal flaw in the theory, but does not detail what that vulnerability is.",
-        "what_to_watch": "",
-        "content": "<p>The concept suggests international demand for AI and semiconductor technology supports the greenback. The excerpt notes a fatal flaw in the theory, but does not detail what that vulnerability is.</p>",
-        "slug": "wall-street-debates-dollar-strength-tied-to-ai-and-chip-3cdf78"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
-        "source": "CNBC",
-        "published": "2026-12-19 12:00",
-        "title": "Analysts Assess Disney Strategy Ahead of Upcoming Avengers Release",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Wall Street analysts indicate that Disney's company-wide strategy and customer engagement may drive revenue from major intellectual property. Core content production continues to act as the primary catalyst for the business.",
-        "market_impact": "Franchise revenue focus",
-        "key_facts": [
-            "Analysts view content as the essential driver of the Disney business model."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 158,
-        "analysis": "Analysts stress that content serves as the foundational engine powering Disney's revenue flywheel. The snippet does not provide financial estimates or operational performance metrics for the upcoming film.",
-        "what_to_watch": "",
-        "content": "<p>Analysts stress that content serves as the foundational engine powering Disney&#x27;s revenue flywheel. The snippet does not provide financial estimates or operational performance metrics for the upcoming film.</p>",
-        "tickers": [
-            "DIS"
-        ],
-        "slug": "analysts-assess-disney-strategy-ahead-of-upcoming-avengers-63fd4f"
     }
 ]

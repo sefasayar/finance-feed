@@ -1,5 +1,147 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+        "source": "CNBC",
+        "published": "2026-12-21 20:32",
+        "title": "Anthropic and OpenAI Unveil New AI Models Amid Growing Safety Debate",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Leading artificial intelligence developers Anthropic and OpenAI have introduced new models to the market. The releases coincide with escalating discussions and scrutiny surrounding safety protocols within the industry.",
+        "market_impact": "AI Competition Increases",
+        "key_facts": [
+            "Anthropic is encountering backlash regarding safeguards revealed last week"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 124,
+        "analysis": "The development comes directly as Anthropic faces criticism over recently announced safeguard measures. This debate may affect safety standards and regulatory scrutiny across AI labs, though the snippet does not detail the technical capabilities of the new models.",
+        "what_to_watch": "",
+        "content": "<p>The development comes directly as Anthropic faces criticism over recently announced safeguard measures. This debate may affect safety standards and regulatory scrutiny across AI labs, though the snippet does not detail the technical capabilities of the new models.</p>",
+        "slug": "anthropic-and-openai-unveil-new-ai-models-amid-growing-0f259d"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-21/tc-energy-plans-c-5-8-billion-spending-for-canada-gas-lines",
+        "source": "Bloomberg",
+        "published": "2026-12-21 20:29",
+        "title": "TC Energy Budgets C$5.83 Billion for Western Canada Gas Pipelines",
+        "tag": "COMMODITIES",
+        "sentiment": "BULLISH",
+        "ai_summary": "TC Energy Corp. plans to spend C$5.83 billion on natural gas pipeline infrastructure in Western Canada across a five-year horizon. The capital program is intended to address rising demand from regional energy consumers.",
+        "market_impact": "Pipeline Infrastructure Investment",
+        "key_facts": [
+            "The investment equals approximately $4.1 billion in US currency over five years",
+            "The plan was disclosed in a regulatory filing"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 250,
+        "analysis": "The multi-year expenditure is designed to cope with an anticipated surge in natural gas consumption from oil sands operations and electricity producers. This investment may increase transportation capacity in Western Canada, though the filing snippet does not outline construction timelines.",
+        "what_to_watch": "",
+        "content": "<p>The multi-year expenditure is designed to cope with an anticipated surge in natural gas consumption from oil sands operations and electricity producers. This investment may increase transportation capacity in Western Canada, though the filing snippet does not outline construction timelines.</p>",
+        "tickers": [
+            "TRP"
+        ],
+        "slug": "tc-energy-budgets-c-5-83-billion-for-western-canada-gas-24d471"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+        "source": "CNBC",
+        "published": "2026-12-21 20:09",
+        "title": "Nvidia CEO Jensen Huang Pledges in Staff Letter to Rebuild Trust",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Nvidia Chief Executive Jensen Huang sent a holiday message addressing the company's workforce. In the note, he committed to working tirelessly to restore internal confidence.",
+        "market_impact": "Reputational Repair Effort",
+        "key_facts": [
+            "The statement was delivered to Nvidia staff via a holiday letter",
+            "Huang pledged to work tirelessly to regain employee trust"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 109,
+        "analysis": "Huang specifically told staff members that he would focus efforts on earning back their trust. The outreach highlights leadership concerns following recent events, but the snippet does not specify what actions prompted the letter or caused trust to decline.",
+        "what_to_watch": "",
+        "content": "<p>Huang specifically told staff members that he would focus efforts on earning back their trust. The outreach highlights leadership concerns following recent events, but the snippet does not specify what actions prompted the letter or caused trust to decline.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "nvidia-ceo-jensen-huang-pledges-in-staff-letter-to-rebuild-a3239b"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion",
+        "source": "Bloomberg",
+        "published": "2026-12-21 19:58",
+        "title": "SpaceX Begins Multi-Billion Share Distribution Through Trump Accounts",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Elon Musk and SpaceX have initiated the distribution of company equity to American children via Trump Accounts. The completed initiative may eventually encompass more than $20 billion worth of shares.",
+        "market_impact": "Massive Equity Transfer",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 154,
+        "analysis": "The share allocation marks the start of fulfilling a multi-billion-dollar distribution pledge. This could broaden private ownership of SpaceX equity, but the snippet does not disclose the mechanics or timeline of the program.",
+        "what_to_watch": "",
+        "content": "<p>The share allocation marks the start of fulfilling a multi-billion-dollar distribution pledge. This could broaden private ownership of SpaceX equity, but the snippet does not disclose the mechanics or timeline of the program.</p>",
+        "slug": "spacex-begins-multi-billion-share-distribution-through-7a5d5b"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+        "source": "CNBC",
+        "published": "2026-12-21 19:56",
+        "title": "House Considers AI Chip Export Limits Following Nvidia Executive Controversy",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "United States lawmakers are preparing to vote on legislation targeting AI chip export controls. The legislative initiative aims to further restrict China's ability to access advanced semiconductor technology.",
+        "market_impact": "Stricter Export Rules",
+        "key_facts": [
+            "The bills are scheduled for a vote in the House of Representatives",
+            "The push specifically targets China's access to advanced artificial intelligence chips"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 123,
+        "analysis": "Congressional representatives are advancing the export control bills in the wake of a scandal involving Nvidia CEO Jensen Huang. Passage of these measures could restrict semiconductor sales to China, though the text does not describe the specific provisions of the bills.",
+        "what_to_watch": "",
+        "content": "<p>Congressional representatives are advancing the export control bills in the wake of a scandal involving Nvidia CEO Jensen Huang. Passage of these measures could restrict semiconductor sales to China, though the text does not describe the specific provisions of the bills.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "house-considers-ai-chip-export-limits-following-nvidia-ce1caf"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-21 19:08",
+        "title": "Medicare Advantage Reduces Over-the-Counter Benefits for Supplies",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "Medicare Advantage plans are lowering coverage for everyday drugstore items including vitamins and bandages. Reductions are hitting multiple product categories commonly offered as non-cash perks.",
+        "market_impact": "Healthcare Benefit Reductions",
+        "key_facts": [
+            "First aid and safety supplies experienced the steepest reduction in coverage"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 80,
+        "analysis": "The largest drop in program benefits occurred in first aid and safety supplies, with eyewear experiencing the second-largest decline. These reductions may lower plan-funded retail spending on health goods, though the text does not provide overall financial figures for the cuts.",
+        "what_to_watch": "",
+        "content": "<p>The largest drop in program benefits occurred in first aid and safety supplies, with eyewear experiencing the second-largest decline. These reductions may lower plan-funded retail spending on health goods, though the text does not provide overall financial figures for the cuts.</p>",
+        "slug": "medicare-advantage-reduces-over-the-counter-benefits-for-08a02b"
+    },
+    {
         "original_link": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "published": "2026-12-21 11:21",
@@ -431,143 +573,5 @@
         "what_to_watch": "",
         "content": "<p>The exploration of new funding options is the key development for the company. This suggests a potential change in capital structure, though the snippet does not establish a timeline or the specific type of investors being sought.</p>",
         "slug": "south-east-water-explores-new-investor-funding-options-1efa56"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-20 15:01",
-        "title": "Micron projected to be a top S&P 500 profit generator",
-        "tag": "EARNINGS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Micron is expected to achieve significant operating profits in the coming year. It is currently positioned to rank behind only Nvidia in profit generation within the S&P 500.",
-        "market_impact": "Positive earnings outlook",
-        "key_facts": [
-            "Micron's profit outlook is compared directly to Nvidia's performance."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 94,
-        "analysis": "The projection of high operating profits relative to the S&P 500 is the most relevant fact. This suggests strong financial momentum for the company, though the snippet does not establish the specific drivers of this profit growth.",
-        "what_to_watch": "",
-        "content": "<p>The projection of high operating profits relative to the S&amp;P 500 is the most relevant fact. This suggests strong financial momentum for the company, though the snippet does not establish the specific drivers of this profit growth.</p>",
-        "tickers": [
-            "MU",
-            "NVDA"
-        ],
-        "slug": "micron-projected-to-be-a-top-s-p-500-profit-generator-c6550a"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
-        "source": "CNBC",
-        "published": "2026-12-20 13:26",
-        "title": "Saudi-led coalition reports drone strike on Jeddah gas facility",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "A drone operated by Iran-backed Houthis hit the Khazeen liquefied petroleum gas company. The incident occurred in the western Saudi Arabian port city of Jeddah.",
-        "market_impact": "Energy supply concerns",
-        "key_facts": [
-            "The attack was confirmed by the Saudi-led coalition."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 125,
-        "analysis": "The strike targeted a specific liquefied petroleum gas facility in a major port city. This event suggests potential risks to regional energy infrastructure, though the snippet does not establish the extent of operational damage.",
-        "what_to_watch": "",
-        "content": "<p>The strike targeted a specific liquefied petroleum gas facility in a major port city. This event suggests potential risks to regional energy infrastructure, though the snippet does not establish the extent of operational damage.</p>",
-        "slug": "saudi-led-coalition-reports-drone-strike-on-jeddah-gas-637404"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
-        "source": "CNBC",
-        "published": "2026-12-20 13:00",
-        "title": "Running shoe market growth contrasts with lagging stock performance",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The footwear industry has seen a notable increase in interest regarding running shoes. Despite this growth, shares of several companies in the sector have underperformed this year.",
-        "market_impact": "Mixed sector sentiment",
-        "key_facts": [
-            "Running is identified as a bright spot in the broader footwear industry."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts",
-            "analysis_not_specific_enough_to_source"
-        ],
-        "source_description_chars": 142,
-        "analysis": "The divergence between consumer demand and equity performance is the primary focus of the report. This suggests that market valuations may not currently reflect the sector's growth, though the snippet does not establish the specific reasons for the stock price lag.",
-        "what_to_watch": "",
-        "content": "<p>The divergence between consumer demand and equity performance is the primary focus of the report. This suggests that market valuations may not currently reflect the sector&#x27;s growth, though the snippet does not establish the specific reasons for the stock price lag.</p>",
-        "slug": "running-shoe-market-growth-contrasts-with-lagging-stock-ddaeca"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
-        "source": "Bloomberg",
-        "published": "2026-12-20 01:00",
-        "title": "Hong Kong IPO Revival Faces Uncertainty With 600 Deals Waiting",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Questions are emerging over whether Hong Kong can sustain its recovery as an international listing hub as market momentum slows. The city currently has 600 potential deals waiting in its pipeline.",
-        "market_impact": "Hong Kong IPOs",
-        "key_facts": [
-            "The current slowdown follows Hong Kong's largest fundraising expansion in years."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 232,
-        "analysis": "The most decision-relevant fact is the cooling momentum alongside 600 pending transactions awaiting public listings. This suggests that capital raising on the Hong Kong exchange could face headwinds, though the snippet does not identify specific offerings or timelines.",
-        "what_to_watch": "",
-        "content": "<p>The most decision-relevant fact is the cooling momentum alongside 600 pending transactions awaiting public listings. This suggests that capital raising on the Hong Kong exchange could face headwinds, though the snippet does not identify specific offerings or timelines.</p>",
-        "slug": "hong-kong-ipo-revival-faces-uncertainty-with-600-deals-bbabd7"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
-        "source": "Bloomberg",
-        "published": "2026-12-20 00:00",
-        "title": "Japan May See Results From Measures to Lift Small Options Market",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Efforts to stimulate trading in Japan's small listed options market may soon begin to show positive results. Authorities have been laying the foundation to bolster activity in the product segment.",
-        "market_impact": "Japan options trading",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 83,
-        "analysis": "The primary fact is that ongoing efforts to expand Japan's listed options space could finally begin to pay off. This suggests a potential increase in Japanese derivatives activity, but the snippet does not detail the specific measures or their timing.",
-        "what_to_watch": "",
-        "content": "<p>The primary fact is that ongoing efforts to expand Japan&#x27;s listed options space could finally begin to pay off. This suggests a potential increase in Japanese derivatives activity, but the snippet does not detail the specific measures or their timing.</p>",
-        "slug": "japan-may-see-results-from-measures-to-lift-small-options-c108bb"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
-        "source": "Bloomberg",
-        "published": "2026-12-19 20:00",
-        "title": "Hedge Funds Take Larger Role Absorbing Wave of AI Corporate Debt",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Wall Street is relying more heavily on hedge funds to purchase high-grade corporate bonds amid record borrowing for artificial intelligence initiatives. The dynamic grants fast-money investors increased influence across the credit market.",
-        "market_impact": "Credit market shift",
-        "key_facts": [
-            "High-grade corporate bond issuance is seeing an unprecedented wave driven by AI",
-            "Wall Street is increasingly depending on fast-money buyers to absorb the debt supply"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 176,
-        "analysis": "The critical fact is that an unprecedented volume of AI-related debt is driving issuers toward fast-money buyers. This shift could alter pricing and liquidity dynamics in the high-grade corporate bond space, though the text does not name specific issuers or yields.",
-        "what_to_watch": "",
-        "content": "<p>The critical fact is that an unprecedented volume of AI-related debt is driving issuers toward fast-money buyers. This shift could alter pricing and liquidity dynamics in the high-grade corporate bond space, though the text does not name specific issuers or yields.</p>",
-        "slug": "hedge-funds-take-larger-role-absorbing-wave-of-ai-corporate-281f52"
     }
 ]

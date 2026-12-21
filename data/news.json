@@ -1,5 +1,70 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/newsletters/2026-12-21/india-solar-stocks-lose-shine-as-overcapacity-fears-mount",
+        "source": "Bloomberg",
+        "published": "2026-12-21 02:42",
+        "title": "India Solar Shares Slump on Manufacturing Overcapacity Fears",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Shares of Indian solar manufacturers weakened as worries over market oversupply intensified. JM Financial projects that domestic solar cell manufacturing capability will jump 80% to 90 gigawatts by June 2027.",
+        "market_impact": "Bearish for solar",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 104,
+        "analysis": "JM Financial projects that India's solar cell production capacity will increase 80% to 90 gigawatts by June 2027. Rapid capacity expansion may compress margins for domestic manufacturers, but the report does not establish current inventory levels or specific stock declines.",
+        "what_to_watch": "",
+        "content": "<p>JM Financial projects that India&#x27;s solar cell production capacity will increase 80% to 90 gigawatts by June 2027. Rapid capacity expansion may compress margins for domestic manufacturers, but the report does not establish current inventory levels or specific stock declines.</p>",
+        "slug": "india-solar-shares-slump-on-manufacturing-overcapacity-fears-5abd58"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-21/indian-pharma-stocks-outshine-market-in-2026-video",
+        "source": "Bloomberg",
+        "published": "2026-12-21 02:27",
+        "title": "Indian Pharmaceutical Shares Lead Sector Returns in 2026",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Indian drug manufacturers have outperformed all other domestic market sectors as 2026 comes to a close. Industry performance has been supported by surging worldwide interest in weight-loss treatments.",
+        "market_impact": "Positive for pharma",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 223,
+        "analysis": "The worldwide surge in weight-loss drugs helped Indian pharmaceutical stocks lead all domestic market sectors in 2026. This demand may support ongoing revenue momentum for drugmakers, but the text does not establish specific gains for any individual company.",
+        "what_to_watch": "",
+        "content": "<p>The worldwide surge in weight-loss drugs helped Indian pharmaceutical stocks lead all domestic market sectors in 2026. This demand may support ongoing revenue momentum for drugmakers, but the text does not establish specific gains for any individual company.</p>",
+        "slug": "indian-pharmaceutical-shares-lead-sector-returns-in-2026-2532df"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+        "source": "CNBC",
+        "published": "2026-12-21 02:02",
+        "title": "Megaspeed Faces Singapore Regulatory Scrutiny",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "Authorities in Singapore could initiate actions against Nvidia client Megaspeed. This potential scrutiny follows a recent U.S. decision to blacklist the firm's Indonesian division over chip diversion risks.",
+        "market_impact": "Negative for Megaspeed",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 144,
+        "analysis": "The United States recently blacklisted Megaspeed's Indonesian subsidiary because of chip diversion concerns. Singapore's potential scrutiny could disrupt Megaspeed's regional operations, but the text does not establish any direct financial harm to Nvidia.",
+        "what_to_watch": "",
+        "content": "<p>The United States recently blacklisted Megaspeed&#x27;s Indonesian subsidiary because of chip diversion concerns. Singapore&#x27;s potential scrutiny could disrupt Megaspeed&#x27;s regional operations, but the text does not establish any direct financial harm to Nvidia.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "megaspeed-faces-singapore-regulatory-scrutiny-80bfa6"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
         "source": "CNBC",
         "published": "2026-12-20 22:39",
@@ -113,6 +178,31 @@
         "what_to_watch": "",
         "content": "<p>Anthropic&#x27;s decision explicitly bars outside developers from using Claude to pretrain rival AI systems. While this could limit certain external AI development workflows, the text does not establish how Anthropic plans to enforce the rule or the financial effect on its platform.</p>",
         "slug": "anthropic-restricts-claude-usage-for-pretraining-other-ai-eeec5d"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+        "source": "CNBC",
+        "published": "2026-12-20 18:18",
+        "title": "Dunesday Sets Record Box Office Weekend at $460.2 Million",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Weekend domestic ticket sales achieved an estimated all-time high of $460.2 million. However, the record-setting total failed to reach the higher expectations held by industry analysts.",
+        "market_impact": "Neutral for studios",
+        "key_facts": [
+            "Disney and Marvel released 'Avengers: Doomsday'.",
+            "Warner Bros. released 'Dune: Part Three'."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 150,
+        "analysis": "A domestic box office record of $460.2 million was reached despite falling short of heightened analyst expectations. The strong weekend could benefit theater operators, but the excerpt does not establish the individual profitability for Disney or Warner Bros.",
+        "what_to_watch": "",
+        "content": "<p>A domestic box office record of $460.2 million was reached despite falling short of heightened analyst expectations. The strong weekend could benefit theater operators, but the excerpt does not establish the individual profitability for Disney or Warner Bros.</p>",
+        "tickers": [
+            "DIS",
+            "WBD"
+        ],
+        "slug": "dunesday-sets-record-box-office-weekend-at-460-2-million-060f87"
     },
     {
         "original_link": "https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video",
@@ -468,89 +558,5 @@
             "DIS"
         ],
         "slug": "analysts-assess-disney-strategy-ahead-of-upcoming-avengers-63fd4f"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-19/burnham-s-uk-plan-left-out-a-key-postcode-the-city-of-london",
-        "source": "Bloomberg",
-        "published": "2026-12-19 08:00",
-        "title": "Burnham's 10-Year UK Growth Blueprint Omits City of London",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Andy Burnham released a 206-page strategy intended to bring economic growth to all regions across Britain over the next decade. The document notably makes no reference to London's historical stock exchange.",
-        "market_impact": "Neutral for equities",
-        "key_facts": [
-            "The blueprint spans 206 pages and outlines a 10-year horizon"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 182,
-        "analysis": "The primary development is the total absence of London's equity market from Burnham's 206-page national economic strategy. This omission highlights a lack of focus on traditional capital markets in the proposal, although the excerpt does not show whether the plan carries legislative weight.",
-        "what_to_watch": "",
-        "content": "<p>The primary development is the total absence of London&#x27;s equity market from Burnham&#x27;s 206-page national economic strategy. This omission highlights a lack of focus on traditional capital markets in the proposal, although the excerpt does not show whether the plan carries legislative weight.</p>",
-        "slug": "burnham-s-10-year-uk-growth-blueprint-omits-city-of-london-ed6f49"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-19/china-s-november-power-use-rises-at-second-half-s-fastest-pace",
-        "source": "Bloomberg",
-        "published": "2026-12-19 07:40",
-        "title": "China November Electricity Demand Growth Quickens to 4.3%",
-        "tag": "ECONOMY",
-        "sentiment": "BULLISH",
-        "ai_summary": "China consumed 872 billion kilowatt-hours of electricity in November, marking a 4.3% increase from the prior year. This figure represented the fastest year-on-year monthly expansion recorded in the second half of the year.",
-        "market_impact": "Signals power demand",
-        "key_facts": [
-            "Total power consumption reached 872 billion kilowatt-hours in November",
-            "Data was released by the National Energy Administration"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 212,
-        "analysis": "Electricity demand expanding by 4.3% represents the fastest pace of China's second-half consumption growth. This indicates a pickup in power usage across the economy, although the source snippet does not reveal the industrial sectors driving the rise.",
-        "what_to_watch": "",
-        "content": "<p>Electricity demand expanding by 4.3% represents the fastest pace of China&#x27;s second-half consumption growth. This indicates a pickup in power usage across the economy, although the source snippet does not reveal the industrial sectors driving the rise.</p>",
-        "slug": "china-november-electricity-demand-growth-quickens-to-4-3-0ac5bf"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-        "source": "CNBC",
-        "published": "2026-12-19 06:00",
-        "title": "Nations Pursue Small Modular Reactors Amid Funding Debates",
-        "tag": "COMMODITIES",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Governments are seeking small modular reactors as a faster and more affordable path to nuclear energy. However, international leaders have not agreed on who should bear the costs of building them.",
-        "market_impact": "Uncertain capital costs",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 100,
-        "analysis": "The key issue raised is the lack of agreement over financing mechanisms for small modular reactors. This uncertainty could delay deployment timelines for nuclear power providers, though the text leaves specific project budgets and country positions unstated.",
-        "what_to_watch": "",
-        "content": "<p>The key issue raised is the lack of agreement over financing mechanisms for small modular reactors. This uncertainty could delay deployment timelines for nuclear power providers, though the text leaves specific project budgets and country positions unstated.</p>",
-        "slug": "nations-pursue-small-modular-reactors-amid-funding-debates-438586"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-19/vietjet-to-take-delivery-of-14-new-aircraft-after-legal-dispute",
-        "source": "Bloomberg",
-        "published": "2026-12-19 02:11",
-        "title": "VietJet Scheduled to Receive 14 Aircraft Following Leasing Dispute",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "VietJet Aviation JSC plans to accept delivery of 14 new airplanes over the course of the next two weeks. The incoming fleet is intended to help the carrier move past a prolonged leasing conflict that had impacted its growth strategies.",
-        "market_impact": "Fleet growth positive",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 200,
-        "analysis": "The critical point is the scheduled intake of 14 new aircraft within a two-week timeframe. The additions could support the carrier's expansion efforts, yet the snippet does not disclose the terms resolving the prior leasing dispute.",
-        "what_to_watch": "",
-        "content": "<p>The critical point is the scheduled intake of 14 new aircraft within a two-week timeframe. The additions could support the carrier&#x27;s expansion efforts, yet the snippet does not disclose the terms resolving the prior leasing dispute.</p>",
-        "slug": "vietjet-scheduled-to-receive-14-aircraft-following-leasing-8541ba"
     }
 ]

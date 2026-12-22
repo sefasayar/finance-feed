@@ -1,5 +1,144 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-22/china-s-human-patients-drive-global-drug-development-video",
+        "source": "Bloomberg",
+        "published": "2026-12-22 04:48",
+        "title": "China Conducts 45% of Global Innovative Clinical Trials Amid Expansion",
+        "tag": "ECONOMY",
+        "sentiment": "BULLISH",
+        "ai_summary": "Human pharmaceutical trials have surged across China, turning the country into a primary destination for global drug research. A substantial portion of all newly initiated international development programs took place there during the past year.",
+        "market_impact": "Clinical research shift",
+        "key_facts": [
+            "Participating families face medical risks they may not completely comprehend."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 307,
+        "analysis": "China accounted for 45% of the worldwide launches for innovative drug trials last year, marking a notable shift in development capacity. This concentration could support local healthcare development, though specific pharmaceutical sponsors and financial returns are omitted.",
+        "what_to_watch": "",
+        "content": "<p>China accounted for 45% of the worldwide launches for innovative drug trials last year, marking a notable shift in development capacity. This concentration could support local healthcare development, though specific pharmaceutical sponsors and financial returns are omitted.</p>",
+        "slug": "china-conducts-45-of-global-innovative-clinical-trials-amid-802560"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-22/malaysia-gets-new-finance-minister-amid-political-turmoil",
+        "source": "Bloomberg",
+        "published": "2026-12-22 04:40",
+        "title": "Malaysia Appoints New Finance Minister Following Coalition Upheaval",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "A new finance chief was named on Tuesday as part of broader ministerial realignments. The change follows the departure of an important allied party from Prime Minister Anwar Ibrahim's administration.",
+        "market_impact": "Policy uncertainty",
+        "key_facts": [
+            "Prime Minister Anwar Ibrahim revealed cabinet alterations on Monday."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 193,
+        "analysis": "The installation of a new finance minister represents an immediate shift in Malaysia's economic leadership. This leadership change could lead to policy realignments, but the snippet does not detail the new minister's fiscal priorities or specific economic measures.",
+        "what_to_watch": "",
+        "content": "<p>The installation of a new finance minister represents an immediate shift in Malaysia&#x27;s economic leadership. This leadership change could lead to policy realignments, but the snippet does not detail the new minister&#x27;s fiscal priorities or specific economic measures.</p>",
+        "slug": "malaysia-appoints-new-finance-minister-following-coalition-640207"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-22/singaporeans-brace-for-persistent-living-costs-pressure-in-2027",
+        "source": "Bloomberg",
+        "published": "2026-12-22 04:40",
+        "title": "Singaporeans Anticipate High Cost of Living Pressures to Persist Through 2027",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "Elevated expenses remained the foremost issue for residents over the past year. A survey indicates that respondents foresee no reprieve from living costs through 2027.",
+        "market_impact": "Consumer spending drag",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 122,
+        "analysis": "Surveyed consumers expect ongoing pressure from living expenses to endure for multiple years. Persistent cost expectations may restrain consumer sentiment, though the snippet does not supply inflation figures or central bank projections.",
+        "what_to_watch": "",
+        "content": "<p>Surveyed consumers expect ongoing pressure from living expenses to endure for multiple years. Persistent cost expectations may restrain consumer sentiment, though the snippet does not supply inflation figures or central bank projections.</p>",
+        "slug": "singaporeans-anticipate-high-cost-of-living-pressures-to-57987e"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+        "source": "CNBC",
+        "published": "2026-12-22 03:10",
+        "title": "Nike Ends Nearly Two-Decade Lifetime Deal With Kevin Durant",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "The sportswear company announced the termination of its long-standing contract with the Houston Rockets basketball player. The decision concludes an endorsement relationship that lasted for almost twenty years.",
+        "market_impact": "Slight brand headwind",
+        "key_facts": [
+            "The contract had been in place for nearly two decades."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 141,
+        "analysis": "Nike's abrupt cancellation of a lifetime endorsement pact represents the most decision-relevant detail. This move could influence marketing strategies for the company's basketball segment, though financial terms and cost savings are not disclosed.",
+        "what_to_watch": "",
+        "content": "<p>Nike&#x27;s abrupt cancellation of a lifetime endorsement pact represents the most decision-relevant detail. This move could influence marketing strategies for the company&#x27;s basketball segment, though financial terms and cost savings are not disclosed.</p>",
+        "tickers": [
+            "NKE"
+        ],
+        "slug": "nike-ends-nearly-two-decade-lifetime-deal-with-kevin-durant-50fbc3"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+        "source": "CNBC",
+        "published": "2026-12-22 02:48",
+        "title": "Record-Low Chinese Bond Yields Fuel Concerns Over Economic Stagnation",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "Yields on sovereign debt in China have fallen to historic lows as economic behaviors shift. Widespread consumer preference for saving over spending is redirecting capital into government securities.",
+        "market_impact": "Lower bond yields",
+        "key_facts": [
+            "Surplus liquidity is moving directly into government bonds."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 157,
+        "analysis": "A contraction in private borrowing alongside household saving behavior is driving excess cash into state debt instruments. This indicates subdued domestic activity, though the text does not detail central bank policy steps or growth figures.",
+        "what_to_watch": "",
+        "content": "<p>A contraction in private borrowing alongside household saving behavior is driving excess cash into state debt instruments. This indicates subdued domestic activity, though the text does not detail central bank policy steps or growth figures.</p>",
+        "slug": "record-low-chinese-bond-yields-fuel-concerns-over-economic-649607"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-21 22:07",
+        "title": "Congress Approves Export-Controls Package Restricting Foreign AI Chip Access",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "The House of Representatives passed legislation aimed at tightening international access to advanced artificial intelligence semiconductors. The measure follows approval by the Senate over the preceding weekend.",
+        "market_impact": "Chip export pressure",
+        "key_facts": [
+            "The Senate gave its consent to the package over the weekend.",
+            "The legislative move impacts the broader U.S.-China trade truce."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 92,
+        "analysis": "Legislative approval of new export barriers stands as the critical decision-relevant development. The restrictions may affect foreign sales volumes for chipmaker Nvidia, but the exact timeline and scope of the rules are not detailed.",
+        "what_to_watch": "",
+        "content": "<p>Legislative approval of new export barriers stands as the critical decision-relevant development. The restrictions may affect foreign sales volumes for chipmaker Nvidia, but the exact timeline and scope of the rules are not detailed.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "congress-approves-export-controls-package-restricting-d34bd1"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
         "source": "CNBC",
         "published": "2026-12-21 20:32",
@@ -431,147 +570,5 @@
         "what_to_watch": "",
         "content": "<p>US legislative measures designed to limit China&#x27;s access to AI technology threaten to disrupt the recent rally across Asian tech shares. This could weigh on regional technology equities, but the text does not state which specific companies or indices face the largest declines.</p>",
         "slug": "asian-equities-threatened-by-proposed-us-ai-chip-9dbbbf"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-20/two-tankers-hit-off-iraq-as-attacks-on-mideast-ships-intensify",
-        "source": "Bloomberg",
-        "published": "2026-12-20 20:36",
-        "title": "Drone Strikes Hit Two Tankers in Iraqi Waters",
-        "tag": "COMMODITIES",
-        "sentiment": "BULLISH",
-        "ai_summary": "A drone strike struck two commercial tankers located inside Iraq's territorial waters on Sunday. The incident underscores growing security risks confronting merchant shipping near the major oil producer.",
-        "market_impact": "Raises crude risk",
-        "key_facts": [
-            "The attack was carried out by drones on Sunday",
-            "The targeted area lies near OPEC's second-largest oil producer"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 166,
-        "analysis": "The strike occurred inside the territorial waters of Iraq, the second-largest crude producer in OPEC. This escalation could increase shipping risk premiums across Middle Eastern maritime lanes, though the report does not indicate the extent of damage to the vessels or any disruption to oil flows.",
-        "what_to_watch": "",
-        "content": "<p>The strike occurred inside the territorial waters of Iraq, the second-largest crude producer in OPEC. This escalation could increase shipping risk premiums across Middle Eastern maritime lanes, though the report does not indicate the extent of damage to the vessels or any disruption to oil flows.</p>",
-        "slug": "drone-strikes-hit-two-tankers-in-iraqi-waters-02fb90"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
-        "source": "CNBC",
-        "published": "2026-12-20 20:06",
-        "title": "US Senate Passes AI Chip Export Control Legislation to the House",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "Legislation tightening controls on artificial intelligence chip exports has advanced following a vote in the Senate. The measures move forward amid controversy involving Nvidia.",
-        "market_impact": "Pressures chipmakers",
-        "key_facts": [
-            "Legislation incorporates measures from the AI Overwatch Act and Chip Security Act",
-            "The bill includes provisions from the MATCH Act",
-            "The vote occurred amid a scandal involving Nvidia"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 101,
-        "analysis": "The Senate has approved chip export legislation incorporating multiple acts including the AI Overwatch Act, Chip Security Act, and MATCH Act. This may add regulatory hurdles for semiconductor exporters like Nvidia, though the text does not disclose the final likelihood of passage in the House.",
-        "what_to_watch": "Watch for the House of Representatives to take up the chip export control legislation.",
-        "content": "<p>The Senate has approved chip export legislation incorporating multiple acts including the AI Overwatch Act, Chip Security Act, and MATCH Act. This may add regulatory hurdles for semiconductor exporters like Nvidia, though the text does not disclose the final likelihood of passage in the House.</p><p><strong>What to watch:</strong> Watch for the House of Representatives to take up the chip export control legislation.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "us-senate-passes-ai-chip-export-control-legislation-to-the-4c2dbf"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-        "source": "CNBC",
-        "published": "2026-12-20 19:30",
-        "title": "Anthropic Restricts Claude Usage for Pretraining Other AI Models",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "AI developer Anthropic has introduced terms barring the use of its Claude model to pretrain new artificial intelligence systems. The decision aligns with the firm's ongoing ties to the broader AI safety community.",
-        "market_impact": "Restricts AI training",
-        "key_facts": [
-            "The restriction prohibits Claude from being used in the pretraining of new models",
-            "Anthropic has been closely tied to the AI safety movement since its inception"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 90,
-        "analysis": "Anthropic's decision explicitly bars outside developers from using Claude to pretrain rival AI systems. While this could limit certain external AI development workflows, the text does not establish how Anthropic plans to enforce the rule or the financial effect on its platform.",
-        "what_to_watch": "",
-        "content": "<p>Anthropic&#x27;s decision explicitly bars outside developers from using Claude to pretrain rival AI systems. While this could limit certain external AI development workflows, the text does not establish how Anthropic plans to enforce the rule or the financial effect on its platform.</p>",
-        "slug": "anthropic-restricts-claude-usage-for-pretraining-other-ai-eeec5d"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
-        "source": "CNBC",
-        "published": "2026-12-20 18:18",
-        "title": "Dunesday Sets Record Box Office Weekend at $460.2 Million",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Weekend domestic ticket sales achieved an estimated all-time high of $460.2 million. However, the record-setting total failed to reach the higher expectations held by industry analysts.",
-        "market_impact": "Neutral for studios",
-        "key_facts": [
-            "Disney and Marvel released 'Avengers: Doomsday'.",
-            "Warner Bros. released 'Dune: Part Three'."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 150,
-        "analysis": "A domestic box office record of $460.2 million was reached despite falling short of heightened analyst expectations. The strong weekend could benefit theater operators, but the excerpt does not establish the individual profitability for Disney or Warner Bros.",
-        "what_to_watch": "",
-        "content": "<p>A domestic box office record of $460.2 million was reached despite falling short of heightened analyst expectations. The strong weekend could benefit theater operators, but the excerpt does not establish the individual profitability for Disney or Warner Bros.</p>",
-        "tickers": [
-            "DIS",
-            "WBD"
-        ],
-        "slug": "dunesday-sets-record-box-office-weekend-at-460-2-million-060f87"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-20/us-employers-rethink-spousal-health-benefits-video",
-        "source": "Bloomberg",
-        "published": "2026-12-20 16:20",
-        "title": "Large US employers adjust spousal health benefit policies",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Rising health care costs are leading nearly one-third of large US employers to restrict spousal coverage. Companies such as Disney and Albertsons are among those implementing these changes.",
-        "market_impact": "Increased household costs",
-        "key_facts": [
-            "Employers are utilizing surcharges or coverage restrictions.",
-            "Affected spouses include those who have access to insurance through their own employers."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 526,
-        "analysis": "The shift in employer policy toward spousal benefits is the primary development. This suggests a trend of cost-shifting to employees, though the snippet does not establish the long-term impact on corporate health care expenditures.",
-        "what_to_watch": "",
-        "content": "<p>The shift in employer policy toward spousal benefits is the primary development. This suggests a trend of cost-shifting to employees, though the snippet does not establish the long-term impact on corporate health care expenditures.</p>",
-        "tickers": [
-            "DIS",
-            "ACI"
-        ],
-        "slug": "large-us-employers-adjust-spousal-health-benefit-policies-38bb4d"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-20/south-east-water-mulls-funding-options-including-new-investors",
-        "source": "Bloomberg",
-        "published": "2026-12-20 16:05",
-        "title": "South East Water explores new investor funding options",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Shareholders of South East Water are currently reviewing various funding strategies. The company is considering the introduction of new investors to the business.",
-        "market_impact": "Potential ownership change",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 136,
-        "analysis": "The exploration of new funding options is the key development for the company. This suggests a potential change in capital structure, though the snippet does not establish a timeline or the specific type of investors being sought.",
-        "what_to_watch": "",
-        "content": "<p>The exploration of new funding options is the key development for the company. This suggests a potential change in capital structure, though the snippet does not establish a timeline or the specific type of investors being sought.</p>",
-        "slug": "south-east-water-explores-new-investor-funding-options-1efa56"
     }
 ]

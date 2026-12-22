@@ -1,5 +1,193 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+        "source": "CNBC",
+        "published": "2026-12-22 21:06",
+        "title": "S&P Downgrades Nvidia Credit Rating Amid Export Compliance Concerns",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "S&P Global Ratings lowered Nvidia's credit standing due to risks associated with potential export control violations. The agency noted that the company's underlying financial health remains robust despite these governance concerns.",
+        "market_impact": "Credit risk increase",
+        "key_facts": [
+            "Nvidia's financial fundamentals are described as strong.",
+            "Ongoing investigations are cited as a source of downside credit risk."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 152,
+        "analysis": "The decision centers on potential export-control violations and a perceived lack of executive oversight. While this highlights governance risks, the snippet does not establish the specific financial impact of these potential violations on Nvidia's revenue.",
+        "what_to_watch": "Future updates from S&P regarding export-control investigations.",
+        "content": "<p>The decision centers on potential export-control violations and a perceived lack of executive oversight. While this highlights governance risks, the snippet does not establish the specific financial impact of these potential violations on Nvidia&#x27;s revenue.</p><p><strong>What to watch:</strong> Future updates from S&amp;P regarding export-control investigations.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "s-p-downgrades-nvidia-credit-rating-amid-export-compliance-a92018"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-22/brookfield-sells-google-tied-hydropower-stake-for-3-billion",
+        "source": "Bloomberg",
+        "published": "2026-12-22 21:01",
+        "title": "Brookfield Divests Stake in Pennsylvania Hydropower Assets for $3 Billion",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Brookfield Asset Management is selling a significant portion of its interest in hydropower facilities located in Pennsylvania. The deal, which involves assets tied to Google, is valued at approximately $3 billion.",
+        "market_impact": "Capital reallocation",
+        "key_facts": [
+            "The facilities are described as Google-anchored."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 155,
+        "analysis": "The sale represents a major divestment of energy infrastructure assets by Brookfield. The snippet does not establish the strategic reasoning behind the sale or the impact on Google's energy supply.",
+        "what_to_watch": "",
+        "content": "<p>The sale represents a major divestment of energy infrastructure assets by Brookfield. The snippet does not establish the strategic reasoning behind the sale or the impact on Google&#x27;s energy supply.</p>",
+        "tickers": [
+            "BAM",
+            "GOOGL"
+        ],
+        "slug": "brookfield-divests-stake-in-pennsylvania-hydropower-assets-706a32"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-22 21:00",
+        "title": "Analyst Highlights SpaceX Rocketry Milestone as Key for Launch Frequency",
+        "tag": "TECH",
+        "sentiment": "BULLISH",
+        "ai_summary": "An analyst suggests that SpaceX's recent recovery achievement is significant for enabling more frequent space launches. While the company's valuation is currently tied to AI, this technical success is viewed as a major operational milestone.",
+        "market_impact": "Operational efficiency",
+        "key_facts": [
+            "SpaceX's valuation is currently driven largely by AI pursuits.",
+            "The accomplishment is described as a holy grail for the company."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 184,
+        "analysis": "The ability to perform more frequent launches is the primary benefit identified from this accomplishment. The snippet does not establish how this technical milestone will specifically affect the company's valuation or AI-related business.",
+        "what_to_watch": "",
+        "content": "<p>The ability to perform more frequent launches is the primary benefit identified from this accomplishment. The snippet does not establish how this technical milestone will specifically affect the company&#x27;s valuation or AI-related business.</p>",
+        "slug": "analyst-highlights-spacex-rocketry-milestone-as-key-for-aa10b7"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-22 20:19",
+        "title": "Moderna Cancer Vaccine Awaits Regulatory Decision by Mid-2025",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Moderna has seen strong performance in the S&P 500 this year as it advances its experimental cancer vaccine. U.S. regulators are expected to issue a decision on the treatment by June of next year.",
+        "market_impact": "Regulatory uncertainty",
+        "key_facts": [
+            "Moderna is currently leading the S&P 500 in performance this year.",
+            "The vaccine is categorized as experimental."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 111,
+        "analysis": "The upcoming regulatory decision is the most critical factor for the future of the company's cancer vaccine program. The snippet does not establish the likelihood of approval or the potential market size for the treatment.",
+        "what_to_watch": "Regulatory decision expected by June of next year.",
+        "content": "<p>The upcoming regulatory decision is the most critical factor for the future of the company&#x27;s cancer vaccine program. The snippet does not establish the likelihood of approval or the potential market size for the treatment.</p><p><strong>What to watch:</strong> Regulatory decision expected by June of next year.</p>",
+        "tickers": [
+            "MRNA"
+        ],
+        "slug": "moderna-cancer-vaccine-awaits-regulatory-decision-by-mid-adce75"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+        "source": "CNBC",
+        "published": "2026-12-22 20:08",
+        "title": "SpaceX Successfully Recovers Starship Booster and Spacecraft",
+        "tag": "TECH",
+        "sentiment": "BULLISH",
+        "ai_summary": "SpaceX completed a test flight that involved the successful recovery of both the Starship booster and the upper stage. This marks the first time the company has achieved this dual-recovery milestone.",
+        "market_impact": "Technological advancement",
+        "key_facts": [
+            "This achievement occurred during the company's latest test flight."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 142,
+        "analysis": "The successful recovery of both rocket components demonstrates progress in reusable launch vehicle technology. The snippet does not establish the commercial implications or cost savings associated with this specific test flight.",
+        "what_to_watch": "",
+        "content": "<p>The successful recovery of both rocket components demonstrates progress in reusable launch vehicle technology. The snippet does not establish the commercial implications or cost savings associated with this specific test flight.</p>",
+        "slug": "spacex-successfully-recovers-starship-booster-and-spacecraft-375195"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-22/som-seif-s-purpose-investments-misled-canada-regulator-finds",
+        "source": "Bloomberg",
+        "published": "2026-12-22 19:46",
+        "title": "Purpose Investments Found to Have Violated Ontario Securities Law",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "A regulatory tribunal determined that Som Seif and Purpose Investments Inc. provided misleading information regarding investment practices. This ruling marks a significant development for the Ontario securities regulator.",
+        "market_impact": "Regulatory scrutiny",
+        "key_facts": [
+            "The case was brought by Canada's top securities watchdog.",
+            "The regulator had previously faced criticism for pursuing the case."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 365,
+        "analysis": "The tribunal's finding of misleading statements is the central issue regarding the firm's compliance. The snippet does not establish the specific penalties or the long-term operational impact on Purpose Investments.",
+        "what_to_watch": "",
+        "content": "<p>The tribunal&#x27;s finding of misleading statements is the central issue regarding the firm&#x27;s compliance. The snippet does not establish the specific penalties or the long-term operational impact on Purpose Investments.</p>",
+        "slug": "purpose-investments-found-to-have-violated-ontario-c59a95"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-22 18:21",
+        "title": "Analyst Identifies Potential Value in Corporate Transformations",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Thomas Browne of Gabelli suggests that investors may find value in companies undergoing mergers or spinoffs. He notes that these corporate transformations often present unique opportunities.",
+        "market_impact": "Investment strategy",
+        "key_facts": [
+            "Thomas Browne represents Gabelli.",
+            "Mergers and spinoffs are highlighted as catalysts for transformation."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 107,
+        "analysis": "The analyst points to corporate restructuring as a source of potential value for investors. The snippet does not establish which specific companies are currently undervalued or undergoing these changes.",
+        "what_to_watch": "",
+        "content": "<p>The analyst points to corporate restructuring as a source of potential value for investors. The snippet does not establish which specific companies are currently undervalued or undergoing these changes.</p>",
+        "slug": "analyst-identifies-potential-value-in-corporate-85b81e"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
+        "source": "CNBC",
+        "published": "2026-12-22 17:03",
+        "title": "Kevin Durant's Legal Counsel Challenges Nike Contract Termination",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Legal representatives for Kevin Durant are questioning Nike's decision to end the athlete's lifetime contract. Durant has suggested the termination is linked to his involvement with a competing basketball league.",
+        "market_impact": "Reputational risk",
+        "key_facts": [
+            "Nike did not provide a formal reason for ending the contract.",
+            "Durant invested in the Futures Basketball League."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 160,
+        "analysis": "The core issue is the unexplained termination of a high-profile endorsement deal. The snippet does not establish the legal merits of the dispute or the potential financial impact on Nike.",
+        "what_to_watch": "",
+        "content": "<p>The core issue is the unexplained termination of a high-profile endorsement deal. The snippet does not establish the legal merits of the dispute or the potential financial impact on Nike.</p>",
+        "tickers": [
+            "NKE"
+        ],
+        "slug": "kevin-durant-s-legal-counsel-challenges-nike-contract-137025"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-22/canadian-stocks-on-cusp-of-longest-yearly-win-streak-since-2007",
         "source": "Bloomberg",
         "published": "2026-12-22 15:15",
@@ -280,6 +468,32 @@
         "slug": "congress-approves-export-controls-package-restricting-d34bd1"
     },
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
+        "source": "Bloomberg",
+        "published": "2026-12-21 22:06",
+        "title": "Market Sentiment Declines Amid Concerns Over Chip Export Restrictions",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Global stock markets faced downward pressure due to concerns regarding new U.S. rules on chip exports to China. Investors fear that potential retaliatory measures could hinder the ongoing artificial intelligence boom.",
+        "market_impact": "Market volatility",
+        "key_facts": [
+            "Nvidia's credit rating cut contributed to market sentiment."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 141,
+        "analysis": "The primary concern is that tighter export restrictions could lead to blowback that slows the AI sector. The snippet does not establish the specific extent of the potential economic impact on chip manufacturers.",
+        "what_to_watch": "",
+        "content": "<p>The primary concern is that tighter export restrictions could lead to blowback that slows the AI sector. The snippet does not establish the specific extent of the potential economic impact on chip manufacturers.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "market-sentiment-declines-amid-concerns-over-chip-export-f07fae"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
         "source": "CNBC",
         "published": "2026-12-21 20:32",
@@ -371,216 +585,5 @@
         "what_to_watch": "",
         "content": "<p>The share allocation marks the start of fulfilling a multi-billion-dollar distribution pledge. This could broaden private ownership of SpaceX equity, but the snippet does not disclose the mechanics or timeline of the program.</p>",
         "slug": "spacex-begins-multi-billion-share-distribution-through-7a5d5b"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-        "source": "CNBC",
-        "published": "2026-12-21 19:56",
-        "title": "House Considers AI Chip Export Limits Following Nvidia Executive Controversy",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "United States lawmakers are preparing to vote on legislation targeting AI chip export controls. The legislative initiative aims to further restrict China's ability to access advanced semiconductor technology.",
-        "market_impact": "Stricter Export Rules",
-        "key_facts": [
-            "The bills are scheduled for a vote in the House of Representatives",
-            "The push specifically targets China's access to advanced artificial intelligence chips"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 123,
-        "analysis": "Congressional representatives are advancing the export control bills in the wake of a scandal involving Nvidia CEO Jensen Huang. Passage of these measures could restrict semiconductor sales to China, though the text does not describe the specific provisions of the bills.",
-        "what_to_watch": "",
-        "content": "<p>Congressional representatives are advancing the export control bills in the wake of a scandal involving Nvidia CEO Jensen Huang. Passage of these measures could restrict semiconductor sales to China, though the text does not describe the specific provisions of the bills.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "house-considers-ai-chip-export-limits-following-nvidia-ce1caf"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-21 19:08",
-        "title": "Medicare Advantage Reduces Over-the-Counter Benefits for Supplies",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "Medicare Advantage plans are lowering coverage for everyday drugstore items including vitamins and bandages. Reductions are hitting multiple product categories commonly offered as non-cash perks.",
-        "market_impact": "Healthcare Benefit Reductions",
-        "key_facts": [
-            "First aid and safety supplies experienced the steepest reduction in coverage"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 80,
-        "analysis": "The largest drop in program benefits occurred in first aid and safety supplies, with eyewear experiencing the second-largest decline. These reductions may lower plan-funded retail spending on health goods, though the text does not provide overall financial figures for the cuts.",
-        "what_to_watch": "",
-        "content": "<p>The largest drop in program benefits occurred in first aid and safety supplies, with eyewear experiencing the second-largest decline. These reductions may lower plan-funded retail spending on health goods, though the text does not provide overall financial figures for the cuts.</p>",
-        "slug": "medicare-advantage-reduces-over-the-counter-benefits-for-08a02b"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-21 11:21",
-        "title": "Bank of America report flags risks to S&P 500 index fund strategies",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "A Bank of America report suggests that a $1.6 trillion retirement wave could impact traditional index fund investing. Factors including population shifts and AI-related layoffs are cited as potential challenges.",
-        "market_impact": "Market volatility",
-        "key_facts": [
-            "Slowing U.S. population growth is a contributing factor to the report's warning.",
-            "The report characterizes the current index fund strategy as being in peril."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 160,
-        "analysis": "The report identifies demographic and labor market trends as threats to a common investment strategy. The text does not provide a timeline for when these risks might materialize in the S&P 500.",
-        "what_to_watch": "",
-        "content": "<p>The report identifies demographic and labor market trends as threats to a common investment strategy. The text does not provide a timeline for when these risks might materialize in the S&amp;P 500.</p>",
-        "slug": "bank-of-america-report-flags-risks-to-s-p-500-index-fund-878a9c"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-21/refinery-attacks-force-russia-to-cut-oil-output-to-23-year-low",
-        "source": "Bloomberg",
-        "published": "2026-12-21 11:11",
-        "title": "Russian oil production hits 23-year low following refinery attacks",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "Russia's crude oil output has fallen to its lowest level in nearly 25 years. The decline follows ongoing attacks on refineries that have hindered the country's ability to process and export oil.",
-        "market_impact": "Supply disruption",
-        "key_facts": [
-            "Russia struggles to store or export barrels that cannot be processed.",
-            "The current output level is the lowest in almost a quarter century."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 193,
-        "analysis": "The inability to process barrels due to infrastructure damage is the primary driver of the production drop. The snippet does not quantify the total volume of lost production or the impact on global oil prices.",
-        "what_to_watch": "",
-        "content": "<p>The inability to process barrels due to infrastructure damage is the primary driver of the production drop. The snippet does not quantify the total volume of lost production or the impact on global oil prices.</p>",
-        "slug": "russian-oil-production-hits-23-year-low-following-refinery-eeedea"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-21 11:08",
-        "title": "Citadel Securities shifts to bullish outlook on AI market",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Citadel Securities has adopted a bullish stance on the AI sector for the first time since last summer. The firm cites improved underlying fundamentals and more attractive valuations as key drivers.",
-        "market_impact": "Increased investor confidence",
-        "key_facts": [
-            "The firm's outlook has remained cautious since the summer.",
-            "Valuations are now considered more favorable by the market maker."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 114,
-        "analysis": "The change in sentiment from a major market maker suggests a shift in how institutional players view AI valuations. The snippet does not detail the specific metrics used to determine these improved fundamentals.",
-        "what_to_watch": "",
-        "content": "<p>The change in sentiment from a major market maker suggests a shift in how institutional players view AI valuations. The snippet does not detail the specific metrics used to determine these improved fundamentals.</p>",
-        "slug": "citadel-securities-shifts-to-bullish-outlook-on-ai-market-5cf3c1"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-21/royal-caribbean-looks-to-conquer-land-after-wins-at-sea",
-        "source": "Bloomberg",
-        "published": "2026-12-21 11:00",
-        "title": "Royal Caribbean targets growth through younger demographic appeal",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Royal Caribbean has successfully attracted the under-40 demographic, marking a significant recovery for the cruise industry. CEO Jason Liberty attributes the comeback to strategic shifts following the pandemic.",
-        "market_impact": "Revenue growth",
-        "key_facts": [
-            "Royal Caribbean is currently leading the sector in attracting younger travelers."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts",
-            "analysis_not_specific_enough_to_source"
-        ],
-        "source_description_chars": 297,
-        "analysis": "Capturing a younger audience is a key indicator of the company's successful pivot in the travel sector. The snippet does not provide specific financial data or growth projections for the company.",
-        "what_to_watch": "",
-        "content": "<p>Capturing a younger audience is a key indicator of the company&#x27;s successful pivot in the travel sector. The snippet does not provide specific financial data or growth projections for the company.</p>",
-        "tickers": [
-            "RCL"
-        ],
-        "slug": "royal-caribbean-targets-growth-through-younger-demographic-c452df"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
-        "source": "CNBC",
-        "published": "2026-12-21 10:55",
-        "title": "Microsoft CEO highlights rising cybersecurity costs from AI-driven threats",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "Satya Nadella warns that artificial intelligence could accelerate the frequency and speed of cyberattacks. This shift may impose a permanent financial burden on businesses seeking to maintain security.",
-        "market_impact": "Higher operating costs",
-        "key_facts": [
-            "AI may reduce the time businesses have to respond to cyber threats."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 160,
-        "analysis": "The warning focuses on the operational challenges posed by evolving AI-enabled threats. The snippet does not quantify the projected increase in security spending for Microsoft or its clients.",
-        "what_to_watch": "",
-        "content": "<p>The warning focuses on the operational challenges posed by evolving AI-enabled threats. The snippet does not quantify the projected increase in security spending for Microsoft or its clients.</p>",
-        "tickers": [
-            "MSFT"
-        ],
-        "slug": "microsoft-ceo-highlights-rising-cybersecurity-costs-from-ai-db8840"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-21/sun-international-shares-tumble-after-ceo-bengtsson-resigns",
-        "source": "Bloomberg",
-        "published": "2026-12-21 10:54",
-        "title": "Sun International shares decline following CEO resignation",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Shares of Sun International Ltd. fell after the company announced the resignation of CEO Ulrik Bengtsson. The South African leisure group did not provide immediate details regarding the leadership transition.",
-        "market_impact": "Share price volatility",
-        "key_facts": [
-            "Sun International is a South African entertainment and leisure group."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts",
-            "analysis_not_specific_enough_to_source"
-        ],
-        "source_description_chars": 159,
-        "analysis": "The market reacted negatively to the sudden departure of the company's top executive. The snippet does not establish the reason for the resignation or the future direction of the company.",
-        "what_to_watch": "",
-        "content": "<p>The market reacted negatively to the sudden departure of the company&#x27;s top executive. The snippet does not establish the reason for the resignation or the future direction of the company.</p>",
-        "slug": "sun-international-shares-decline-following-ceo-resignation-71d656"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
-        "source": "CNBC",
-        "published": "2026-12-21 10:29",
-        "title": "Bond managers anticipate potential upside for fixed income in 2027",
-        "tag": "ECONOMY",
-        "sentiment": "BULLISH",
-        "ai_summary": "Bond managers suggest that elevated yields may enhance income potential over the coming years. Expectations for easing inflation could potentially support price appreciation in the bond market.",
-        "market_impact": "Increased demand",
-        "key_facts": [
-            "Bond managers see potential for higher income in 2027.",
-            "Easing inflation is cited as a potential catalyst for bond prices."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 136,
-        "analysis": "The preference for five- to seven-year bonds highlights a specific duration strategy among professionals. The text does not establish the exact magnitude of potential price gains or specific inflation targets.",
-        "what_to_watch": "",
-        "content": "<p>The preference for five- to seven-year bonds highlights a specific duration strategy among professionals. The text does not establish the exact magnitude of potential price gains or specific inflation targets.</p>",
-        "slug": "bond-managers-anticipate-potential-upside-for-fixed-income-b83302"
     }
 ]

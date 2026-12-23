@@ -1,5 +1,170 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+        "source": "CNBC",
+        "published": "2026-12-23 15:16",
+        "title": "Core PCE Inflation Reaches Three-Year High",
+        "tag": "FED",
+        "sentiment": "BEARISH",
+        "ai_summary": "The Federal Reserve's preferred inflation gauge showed an acceleration in core prices. Economists had anticipated a flat monthly reading and a 3.7% year-over-year increase.",
+        "market_impact": "Interest rate uncertainty",
+        "key_facts": [
+            "Dow Jones economists polled expected a 3.7% year-over-year rise",
+            "November PCE inflation was the focus of the report"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 120,
+        "analysis": "The data shows core inflation rising to a three-year peak. This suggests potential pressure on monetary policy, though the snippet does not establish the Fed's specific reaction.",
+        "what_to_watch": "",
+        "content": "<p>The data shows core inflation rising to a three-year peak. This suggests potential pressure on monetary policy, though the snippet does not establish the Fed&#x27;s specific reaction.</p>",
+        "slug": "core-pce-inflation-reaches-three-year-high-3271eb"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-23/marvell-lumentum-advisers-set-for-more-than-200-million-pay-day",
+        "source": "Bloomberg",
+        "published": "2026-12-23 15:09",
+        "title": "Advisers to Earn Over $200 Million in Marvell-Lumentum Merger",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Financial advisers involved in the $115 billion merger between Marvell Technology and Lumentum Holdings are set to receive over $200 million in fees. The deal has been formally agreed upon.",
+        "market_impact": "M&A activity",
+        "key_facts": [
+            "The merger is valued at $115 billion"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 150,
+        "analysis": "The fee structure reflects the scale of the $115 billion transaction. The snippet does not establish the specific breakdown of fees among the various advisers involved.",
+        "what_to_watch": "",
+        "content": "<p>The fee structure reflects the scale of the $115 billion transaction. The snippet does not establish the specific breakdown of fees among the various advisers involved.</p>",
+        "tickers": [
+            "MRVL",
+            "LITE"
+        ],
+        "slug": "advisers-to-earn-over-200-million-in-marvell-lumentum-merger-b5ff8e"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-23/us-new-home-sales-slump-to-slowest-pace-since-september-2022",
+        "source": "Bloomberg",
+        "published": "2026-12-23 15:03",
+        "title": "US New-Home Sales Decline to Four-Year Low",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "New-home sales in the U.S. fell in November to the lowest level since September 2022. High mortgage rates are cited as a primary factor deterring potential buyers.",
+        "market_impact": "Housing market slowdown",
+        "key_facts": [
+            "Sales retreated more than expected",
+            "The current pace is the slowest in four years"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 163,
+        "analysis": "The decline in sales exceeded expectations, reflecting the impact of mortgage rates on buyer activity. The snippet does not provide data on housing inventory or regional variations.",
+        "what_to_watch": "",
+        "content": "<p>The decline in sales exceeded expectations, reflecting the impact of mortgage rates on buyer activity. The snippet does not provide data on housing inventory or regional variations.</p>",
+        "slug": "us-new-home-sales-decline-to-four-year-low-24317e"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-23 14:25",
+        "title": "Sticky Inflation Persists Despite Lower Gas Prices",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "Lower gasoline costs provided some relief to inflation metrics in November. However, other price pressures remain elevated, potentially leading to a four-year high in inflation by year-end 2026.",
+        "market_impact": "Higher rate expectations",
+        "key_facts": [
+            "The U.S. is on track to end 2026 with high inflation",
+            "The price tracker is used by the Fed to influence interest rates"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 222,
+        "analysis": "The Federal Reserve's price tracker indicates that inflation remains sticky excluding oil costs. This suggests persistent price pressures, though the snippet does not detail the specific components driving the trend.",
+        "what_to_watch": "",
+        "content": "<p>The Federal Reserve&#x27;s price tracker indicates that inflation remains sticky excluding oil costs. This suggests persistent price pressures, though the snippet does not detail the specific components driving the trend.</p>",
+        "slug": "sticky-inflation-persists-despite-lower-gas-prices-c133b8"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-23 14:04",
+        "title": "Cybersecurity Concerns Boost Xerox and Kodak Shares",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Shares of Xerox and Kodak have seen increased interest amid rising cybersecurity threats. Investors are exploring whether traditional technologies might offer security benefits.",
+        "market_impact": "Sector volatility",
+        "key_facts": [
+            "The cybersecurity trade is described as red hot",
+            "Investors are considering paper and microfilm as potential protections"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 138,
+        "analysis": "The market is reacting to the cybersecurity landscape by revisiting older technology firms. The snippet does not establish if these companies have specific products to mitigate cyberattacks.",
+        "what_to_watch": "",
+        "content": "<p>The market is reacting to the cybersecurity landscape by revisiting older technology firms. The snippet does not establish if these companies have specific products to mitigate cyberattacks.</p>",
+        "tickers": [
+            "XRX",
+            "KODK"
+        ],
+        "slug": "cybersecurity-concerns-boost-xerox-and-kodak-shares-ed9668"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final",
+        "source": "Bloomberg",
+        "published": "2026-12-23 13:31",
+        "title": "Altria and JT Increase Imperial Brands Bid",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Altria Group and Japan Tobacco have raised their acquisition offer for Imperial Brands to £30 billion. The companies have labeled this their final bid ahead of a Christmas Eve deadline.",
+        "market_impact": "Tobacco sector consolidation",
+        "key_facts": [
+            "The bid is valued at approximately $38.3 billion",
+            "The offer is intended to clinch the deal"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 262,
+        "analysis": "The increased offer of £30 billion ($38.3 billion) aims to finalize the acquisition. The snippet does not establish how Imperial Brands will respond to this final offer.",
+        "what_to_watch": "Christmas Eve deadline",
+        "content": "<p>The increased offer of £30 billion ($38.3 billion) aims to finalize the acquisition. The snippet does not establish how Imperial Brands will respond to this final offer.</p><p><strong>What to watch:</strong> Christmas Eve deadline</p>",
+        "tickers": [
+            "MO"
+        ],
+        "slug": "altria-and-jt-increase-imperial-brands-bid-2104e2"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
+        "source": "CNBC",
+        "published": "2026-12-23 13:15",
+        "title": "States Begin Home Energy Rebate Programs",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "State-level home energy rebate programs are launching following a period of inactivity. Eligible consumers may receive payments of $14,000 or more.",
+        "market_impact": "Consumer spending",
+        "key_facts": [
+            "Programs were delayed after the Trump administration took office"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 147,
+        "analysis": "The Energy Department has approved these programs for various states since July. The snippet does not establish the total economic impact or the timeline for individual state rollouts.",
+        "what_to_watch": "",
+        "content": "<p>The Energy Department has approved these programs for various states since July. The snippet does not establish the total economic impact or the timeline for individual state rollouts.</p>",
+        "slug": "states-begin-home-energy-rebate-programs-4ebade"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years",
         "source": "Bloomberg",
         "published": "2026-12-23 03:53",
@@ -414,165 +579,5 @@
             "ASML"
         ],
         "slug": "nvidia-and-asml-decline-premarket-as-congress-approves-389c9d"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-22/us-stocks-set-to-snap-four-day-advance-on-stricter-chip-rules",
-        "source": "Bloomberg",
-        "published": "2026-12-22 09:39",
-        "title": "S&P 500 Declines on AI Chip Restrictions, Threatening Four-Day Streak",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "The S&P 500 fell, poised to halt its strongest four-day advance since April 2025. The market pullback followed congressional actions to restrict China's access to artificial intelligence chips.",
-        "market_impact": "S&P 500 falls",
-        "key_facts": [
-            "The pullback threatens to break the benchmark's best four-day winning streak since April 2025.",
-            "The congressional action targets China's access to artificial intelligence chips and raises reprisal risks."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 206,
-        "analysis": "Congressional moves to curb Chinese access to AI chips introduced fears of potential retaliation from Beijing, dampening broader market momentum. The report does not clarify which specific companies or indices are most exposed to Chinese counteractions.",
-        "what_to_watch": "",
-        "content": "<p>Congressional moves to curb Chinese access to AI chips introduced fears of potential retaliation from Beijing, dampening broader market momentum. The report does not clarify which specific companies or indices are most exposed to Chinese counteractions.</p>",
-        "slug": "s-p-500-declines-on-ai-chip-restrictions-threatening-four-20e277"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-22/china-s-human-patients-drive-global-drug-development-video",
-        "source": "Bloomberg",
-        "published": "2026-12-22 04:48",
-        "title": "China Conducts 45% of Global Innovative Clinical Trials Amid Expansion",
-        "tag": "ECONOMY",
-        "sentiment": "BULLISH",
-        "ai_summary": "Human pharmaceutical trials have surged across China, turning the country into a primary destination for global drug research. A substantial portion of all newly initiated international development programs took place there during the past year.",
-        "market_impact": "Clinical research shift",
-        "key_facts": [
-            "Participating families face medical risks they may not completely comprehend."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 307,
-        "analysis": "China accounted for 45% of the worldwide launches for innovative drug trials last year, marking a notable shift in development capacity. This concentration could support local healthcare development, though specific pharmaceutical sponsors and financial returns are omitted.",
-        "what_to_watch": "",
-        "content": "<p>China accounted for 45% of the worldwide launches for innovative drug trials last year, marking a notable shift in development capacity. This concentration could support local healthcare development, though specific pharmaceutical sponsors and financial returns are omitted.</p>",
-        "slug": "china-conducts-45-of-global-innovative-clinical-trials-amid-802560"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-22/malaysia-gets-new-finance-minister-amid-political-turmoil",
-        "source": "Bloomberg",
-        "published": "2026-12-22 04:40",
-        "title": "Malaysia Appoints New Finance Minister Following Coalition Upheaval",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "A new finance chief was named on Tuesday as part of broader ministerial realignments. The change follows the departure of an important allied party from Prime Minister Anwar Ibrahim's administration.",
-        "market_impact": "Policy uncertainty",
-        "key_facts": [
-            "Prime Minister Anwar Ibrahim revealed cabinet alterations on Monday."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 193,
-        "analysis": "The installation of a new finance minister represents an immediate shift in Malaysia's economic leadership. This leadership change could lead to policy realignments, but the snippet does not detail the new minister's fiscal priorities or specific economic measures.",
-        "what_to_watch": "",
-        "content": "<p>The installation of a new finance minister represents an immediate shift in Malaysia&#x27;s economic leadership. This leadership change could lead to policy realignments, but the snippet does not detail the new minister&#x27;s fiscal priorities or specific economic measures.</p>",
-        "slug": "malaysia-appoints-new-finance-minister-following-coalition-640207"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-22/singaporeans-brace-for-persistent-living-costs-pressure-in-2027",
-        "source": "Bloomberg",
-        "published": "2026-12-22 04:40",
-        "title": "Singaporeans Anticipate High Cost of Living Pressures to Persist Through 2027",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "Elevated expenses remained the foremost issue for residents over the past year. A survey indicates that respondents foresee no reprieve from living costs through 2027.",
-        "market_impact": "Consumer spending drag",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 122,
-        "analysis": "Surveyed consumers expect ongoing pressure from living expenses to endure for multiple years. Persistent cost expectations may restrain consumer sentiment, though the snippet does not supply inflation figures or central bank projections.",
-        "what_to_watch": "",
-        "content": "<p>Surveyed consumers expect ongoing pressure from living expenses to endure for multiple years. Persistent cost expectations may restrain consumer sentiment, though the snippet does not supply inflation figures or central bank projections.</p>",
-        "slug": "singaporeans-anticipate-high-cost-of-living-pressures-to-57987e"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-        "source": "CNBC",
-        "published": "2026-12-22 03:10",
-        "title": "Nike Ends Nearly Two-Decade Lifetime Deal With Kevin Durant",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "The sportswear company announced the termination of its long-standing contract with the Houston Rockets basketball player. The decision concludes an endorsement relationship that lasted for almost twenty years.",
-        "market_impact": "Slight brand headwind",
-        "key_facts": [
-            "The contract had been in place for nearly two decades."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 141,
-        "analysis": "Nike's abrupt cancellation of a lifetime endorsement pact represents the most decision-relevant detail. This move could influence marketing strategies for the company's basketball segment, though financial terms and cost savings are not disclosed.",
-        "what_to_watch": "",
-        "content": "<p>Nike&#x27;s abrupt cancellation of a lifetime endorsement pact represents the most decision-relevant detail. This move could influence marketing strategies for the company&#x27;s basketball segment, though financial terms and cost savings are not disclosed.</p>",
-        "tickers": [
-            "NKE"
-        ],
-        "slug": "nike-ends-nearly-two-decade-lifetime-deal-with-kevin-durant-50fbc3"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
-        "source": "CNBC",
-        "published": "2026-12-22 02:48",
-        "title": "Record-Low Chinese Bond Yields Fuel Concerns Over Economic Stagnation",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "Yields on sovereign debt in China have fallen to historic lows as economic behaviors shift. Widespread consumer preference for saving over spending is redirecting capital into government securities.",
-        "market_impact": "Lower bond yields",
-        "key_facts": [
-            "Surplus liquidity is moving directly into government bonds."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 157,
-        "analysis": "A contraction in private borrowing alongside household saving behavior is driving excess cash into state debt instruments. This indicates subdued domestic activity, though the text does not detail central bank policy steps or growth figures.",
-        "what_to_watch": "",
-        "content": "<p>A contraction in private borrowing alongside household saving behavior is driving excess cash into state debt instruments. This indicates subdued domestic activity, though the text does not detail central bank policy steps or growth figures.</p>",
-        "slug": "record-low-chinese-bond-yields-fuel-concerns-over-economic-649607"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-21 22:07",
-        "title": "Congress Approves Export-Controls Package Restricting Foreign AI Chip Access",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "The House of Representatives passed legislation aimed at tightening international access to advanced artificial intelligence semiconductors. The measure follows approval by the Senate over the preceding weekend.",
-        "market_impact": "Chip export pressure",
-        "key_facts": [
-            "The Senate gave its consent to the package over the weekend.",
-            "The legislative move impacts the broader U.S.-China trade truce."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 92,
-        "analysis": "Legislative approval of new export barriers stands as the critical decision-relevant development. The restrictions may affect foreign sales volumes for chipmaker Nvidia, but the exact timeline and scope of the rules are not detailed.",
-        "what_to_watch": "",
-        "content": "<p>Legislative approval of new export barriers stands as the critical decision-relevant development. The restrictions may affect foreign sales volumes for chipmaker Nvidia, but the exact timeline and scope of the rules are not detailed.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "congress-approves-export-controls-package-restricting-d34bd1"
     }
 ]

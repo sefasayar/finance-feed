@@ -1,5 +1,145 @@
 [
     {
+        "original_link": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-23 20:21",
+        "title": "Retailers file patents to apply online data tracking to in-store pricing",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Retail chains are developing proprietary technologies that mirror online tracking mechanisms to adjust prices for physical store shoppers. The techniques aim to replicate the use of internet cookies within traditional aisles.",
+        "market_impact": "retail pricing shifts",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 197,
+        "analysis": "The patenting of technologies that apply individualized consumer data to physical store pricing is the central business development noted. This indicates brick-and-mortar retail margins and customer pricing models could transform, though the snippet does not reveal whether any implementations have formally launched.",
+        "what_to_watch": "",
+        "content": "<p>The patenting of technologies that apply individualized consumer data to physical store pricing is the central business development noted. This indicates brick-and-mortar retail margins and customer pricing models could transform, though the snippet does not reveal whether any implementations have formally launched.</p>",
+        "slug": "retailers-file-patents-to-apply-online-data-tracking-to-in-50e316"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
+        "source": "Bloomberg",
+        "published": "2026-12-23 20:19",
+        "title": "MUFG forecasts US two-year Treasury yield to decline to 3.75% in 2027",
+        "tag": "FED",
+        "sentiment": "BULLISH",
+        "ai_summary": "Mitsubishi UFJ Financial Group anticipates a downward move in short-dated sovereign debt yields by the close of next year. The financial institution projects this decline will occur as the Federal Reserve shifts toward interest rate reductions.",
+        "market_impact": "short-term yields drop",
+        "key_facts": [
+            "MUFG projects the two-year Treasury yield target to be achieved by the end of next year"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 174,
+        "analysis": "MUFG's projection of a two-year yield at 3.75% rests on the explicit premise that the central bank will be forced to lower policy rates. The forecast implies a shift toward monetary easing, though the excerpt does not disclose the specific economic catalysts expected to compel the Fed to act.",
+        "what_to_watch": "",
+        "content": "<p>MUFG&#x27;s projection of a two-year yield at 3.75% rests on the explicit premise that the central bank will be forced to lower policy rates. The forecast implies a shift toward monetary easing, though the excerpt does not disclose the specific economic catalysts expected to compel the Fed to act.</p>",
+        "slug": "mufg-forecasts-us-two-year-treasury-yield-to-decline-to-3-57dcba"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-23/pension-funds-warn-cyber-spending-will-eat-into-company-profits",
+        "source": "Bloomberg",
+        "published": "2026-12-23 20:00",
+        "title": "Australian pension funds warn rising cyber spending will hurt corporate profit",
+        "tag": "EARNINGS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Investment leaders at prominent Australian pension schemes caution that escalations in international digital attacks will constrain corporate profitability. Organizations are expected to absorb higher defensive expenses to secure their systems.",
+        "market_impact": "corporate margins pressured",
+        "key_facts": [
+            "The warnings originate from chief investment executives at leading Australian pension funds",
+            "A global surge in cyberattacks is cited as the primary catalyst for increased corporate spending"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 173,
+        "analysis": "The primary operational development reported is the necessity for corporations to ramp up capital allocations toward digital defenses. This suggests corporate bottom lines may experience sustained margin compression, though the statement does not specify which industries will be most severely impacted.",
+        "what_to_watch": "",
+        "content": "<p>The primary operational development reported is the necessity for corporations to ramp up capital allocations toward digital defenses. This suggests corporate bottom lines may experience sustained margin compression, though the statement does not specify which industries will be most severely impacted.</p>",
+        "slug": "australian-pension-funds-warn-rising-cyber-spending-will-a9cbdd"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-23 19:51",
+        "title": "Citi names Meta and select internet stocks as top 2027 picks",
+        "tag": "TECH",
+        "sentiment": "BULLISH",
+        "ai_summary": "Citigroup highlighted the social media parent company alongside several other platforms on its preferred internet stock roster for 2027. The selected group also features an undisclosed manufacturing marketplace.",
+        "market_impact": "internet stocks buoyed",
+        "key_facts": [
+            "Carvana and Airbnb are included alongside Meta as preferred selections",
+            "An unnamed manufacturing marketplace is also part of Citi's favored internet recommendations"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 94,
+        "analysis": "Citi's selection of Meta, Carvana, and Airbnb highlights continuing broker favor for large and niche consumer internet platforms. This endorsement may bolster investor sentiment across selected equities, though the text does not outline Citi's specific price targets or operational rationale.",
+        "what_to_watch": "",
+        "content": "<p>Citi&#x27;s selection of Meta, Carvana, and Airbnb highlights continuing broker favor for large and niche consumer internet platforms. This endorsement may bolster investor sentiment across selected equities, though the text does not outline Citi&#x27;s specific price targets or operational rationale.</p>",
+        "tickers": [
+            "META",
+            "CVNA",
+            "ABNB"
+        ],
+        "slug": "citi-names-meta-and-select-internet-stocks-as-top-2027-picks-307009"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+        "source": "CNBC",
+        "published": "2026-12-23 18:50",
+        "title": "Altimeter buys Nvidia and CoreWeave after sharp selloff",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Brad Gerstner returned to purchasing shares of the two companies after identifying a sharp valuation decline that made them attractive. The move follows his firm's earlier decision in May to reduce its exposure to artificial intelligence infrastructure.",
+        "market_impact": "positive AI sentiment",
+        "key_facts": [
+            "Brad Gerstner characterized the selloff in both companies as steep"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 149,
+        "analysis": "Gerstner's characterization of Nvidia and CoreWeave shares becoming too cheap to ignore marks a significant shift from his fund's previous de-risking stance. The resumption of buying may signal renewed confidence among tech investors, though the text does not disclose the size or price levels of the new positions.",
+        "what_to_watch": "",
+        "content": "<p>Gerstner&#x27;s characterization of Nvidia and CoreWeave shares becoming too cheap to ignore marks a significant shift from his fund&#x27;s previous de-risking stance. The resumption of buying may signal renewed confidence among tech investors, though the text does not disclose the size or price levels of the new positions.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "altimeter-buys-nvidia-and-coreweave-after-sharp-selloff-df208f"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+        "source": "CNBC",
+        "published": "2026-12-23 17:48",
+        "title": "Bitcoin faces 2027 test from potential rate hikes and quantum computing",
+        "tag": "CRYPTO",
+        "sentiment": "BEARISH",
+        "ai_summary": "Institutional demand and the cryptocurrency's typical four-year cycle may be challenged by future Federal Reserve interest rate hikes. Market participants are simultaneously weighing potential rebounds against emerging technological threats from quantum computing.",
+        "market_impact": "crypto sentiment pressured",
+        "key_facts": [
+            "Quantum computing concerns are specifically cited as a challenge to institutional demand"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 146,
+        "analysis": "The prospect of Federal Reserve interest rate hikes and quantum computing risks represents the most decision-relevant headwind highlighted in the text. This suggests cryptocurrency institutional adoption could encounter friction, though the snippet does not provide specific macroeconomic data or technological timelines.",
+        "what_to_watch": "",
+        "content": "<p>The prospect of Federal Reserve interest rate hikes and quantum computing risks represents the most decision-relevant headwind highlighted in the text. This suggests cryptocurrency institutional adoption could encounter friction, though the snippet does not provide specific macroeconomic data or technological timelines.</p>",
+        "slug": "bitcoin-faces-2027-test-from-potential-rate-hikes-and-95eab9"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
         "source": "CNBC",
         "published": "2026-12-23 15:16",
@@ -163,6 +303,27 @@
         "what_to_watch": "",
         "content": "<p>The Energy Department has approved these programs for various states since July. The snippet does not establish the total economic impact or the timeline for individual state rollouts.</p>",
         "slug": "states-begin-home-energy-rebate-programs-4ebade"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-23/treasuries-steady-as-traders-await-release-of-pce-inflation-data",
+        "source": "Bloomberg",
+        "published": "2026-12-23 11:33",
+        "title": "Treasuries hold steady as PCE inflation strengthens Fed hike expectations",
+        "tag": "FED",
+        "sentiment": "BEARISH",
+        "ai_summary": "US government bond prices moved within tight boundaries following the release of the Federal Reserve's primary inflation metric. The print came in slightly above projections, bolstering expectations of additional rate tightening.",
+        "market_impact": "yields elevated",
+        "key_facts": [
+            "The Federal Reserve's preferred gauge registered slightly higher than economist estimates",
+            "Bond markets are pricing in additional interest-rate hikes in the new year"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 225,
+        "analysis": "The slightly hotter-than-expected PCE print is the key economic fact reinforcing the bond market's expectations of tighter monetary policy. This suggests Treasury yields may remain under upward pressure, though the snippet does not clarify the exact magnitude or timing of future Fed moves.",
+        "what_to_watch": "",
+        "content": "<p>The slightly hotter-than-expected PCE print is the key economic fact reinforcing the bond market&#x27;s expectations of tighter monetary policy. This suggests Treasury yields may remain under upward pressure, though the snippet does not clarify the exact magnitude or timing of future Fed moves.</p>",
+        "slug": "treasuries-hold-steady-as-pce-inflation-strengthens-fed-dc458e"
     },
     {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years",
@@ -412,172 +573,5 @@
         "what_to_watch": "",
         "content": "<p>The tribunal&#x27;s finding of misleading statements is the central issue regarding the firm&#x27;s compliance. The snippet does not establish the specific penalties or the long-term operational impact on Purpose Investments.</p>",
         "slug": "purpose-investments-found-to-have-violated-ontario-c59a95"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/3-undervalued-dividend-stocks-where-mergers-or-spinoffs-could-pay-off-for-investors-f77c7360?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-22 18:21",
-        "title": "Analyst Identifies Potential Value in Corporate Transformations",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Thomas Browne of Gabelli suggests that investors may find value in companies undergoing mergers or spinoffs. He notes that these corporate transformations often present unique opportunities.",
-        "market_impact": "Investment strategy",
-        "key_facts": [
-            "Thomas Browne represents Gabelli.",
-            "Mergers and spinoffs are highlighted as catalysts for transformation."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 107,
-        "analysis": "The analyst points to corporate restructuring as a source of potential value for investors. The snippet does not establish which specific companies are currently undervalued or undergoing these changes.",
-        "what_to_watch": "",
-        "content": "<p>The analyst points to corporate restructuring as a source of potential value for investors. The snippet does not establish which specific companies are currently undervalued or undergoing these changes.</p>",
-        "slug": "analyst-identifies-potential-value-in-corporate-85b81e"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
-        "source": "CNBC",
-        "published": "2026-12-22 17:03",
-        "title": "Kevin Durant's Legal Counsel Challenges Nike Contract Termination",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Legal representatives for Kevin Durant are questioning Nike's decision to end the athlete's lifetime contract. Durant has suggested the termination is linked to his involvement with a competing basketball league.",
-        "market_impact": "Reputational risk",
-        "key_facts": [
-            "Nike did not provide a formal reason for ending the contract.",
-            "Durant invested in the Futures Basketball League."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 160,
-        "analysis": "The core issue is the unexplained termination of a high-profile endorsement deal. The snippet does not establish the legal merits of the dispute or the potential financial impact on Nike.",
-        "what_to_watch": "",
-        "content": "<p>The core issue is the unexplained termination of a high-profile endorsement deal. The snippet does not establish the legal merits of the dispute or the potential financial impact on Nike.</p>",
-        "tickers": [
-            "NKE"
-        ],
-        "slug": "kevin-durant-s-legal-counsel-challenges-nike-contract-137025"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-22/canadian-stocks-on-cusp-of-longest-yearly-win-streak-since-2007",
-        "source": "Bloomberg",
-        "published": "2026-12-22 15:15",
-        "title": "Canadian Equities Approach Longest Annual Winning Run Since 2007",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Canadian stocks are on track for a fourth consecutive annual gain, marking their best winning streak since 2007. The performance has been supported by an infrastructure push and an unwinding of global AI investments that drove capital into traditional sectors.",
-        "market_impact": "Canadian equities rise",
-        "key_facts": [
-            "The equity market is targeting its fourth consecutive year of gains.",
-            "An infrastructure push and an unraveling global AI trade are driving inflows into old economy sectors."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 237,
-        "analysis": "Investors are reallocating funds into old economy sectors in Canada amid infrastructure spending and a retreat in the global AI trade. The snippet suggests the run may continue, but it does not provide index performance numbers or target levels.",
-        "what_to_watch": "",
-        "content": "<p>Investors are reallocating funds into old economy sectors in Canada amid infrastructure spending and a retreat in the global AI trade. The snippet suggests the run may continue, but it does not provide index performance numbers or target levels.</p>",
-        "slug": "canadian-equities-approach-longest-annual-winning-run-since-474874"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-        "source": "CNBC",
-        "published": "2026-12-22 15:04",
-        "title": "Semiconductor Shares Drop Following House Passage of AI Export Bill",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "Chip equities declined after the House passed legislation aimed at tightening artificial intelligence export curbs. ASML cautioned that the measures could restrict its capacity to service chipmaking tools in China.",
-        "market_impact": "Chip shares down",
-        "key_facts": [
-            "Legislation may curb ASML's ability to service chip equipment located in China.",
-            "ASML cautioned the bill could aggravate chip shortages and accelerate Chinese substitutes."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 143,
-        "analysis": "ASML warned that the legislation could limit its servicing of tools in China, exacerbate chip shortages, and encourage domestic Chinese alternatives. However, the text does not detail the exact terms of the bill or when it would become law.",
-        "what_to_watch": "",
-        "content": "<p>ASML warned that the legislation could limit its servicing of tools in China, exacerbate chip shortages, and encourage domestic Chinese alternatives. However, the text does not detail the exact terms of the bill or when it would become law.</p>",
-        "tickers": [
-            "ASML"
-        ],
-        "slug": "semiconductor-shares-drop-following-house-passage-of-ai-cdf16b"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-22/us-consumer-confidence-drops-reversing-post-election-gains",
-        "source": "Bloomberg",
-        "published": "2026-12-22 15:01",
-        "title": "US Consumer Confidence Drops in December, Erasing Post-Election Gains",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "A measure of US consumer confidence declined in December as households grew more pessimistic about the broader economy and labor market conditions. The retreat wiped out nearly all sentiment gains seen following the midterm elections.",
-        "market_impact": "US confidence lower",
-        "key_facts": [
-            "The decline stemmed from downgraded assessments of the economy and the labor market."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 191,
-        "analysis": "Households revised down their assessments of both employment opportunities and economic prospects in December. The snippet does not provide the numerical index level or indicate how consumer spending has reacted.",
-        "what_to_watch": "",
-        "content": "<p>Households revised down their assessments of both employment opportunities and economic prospects in December. The snippet does not provide the numerical index level or indicate how consumer spending has reacted.</p>",
-        "slug": "us-consumer-confidence-drops-in-december-erasing-post-231242"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-22 14:00",
-        "title": "Dell Shares Outperform the S&P 500 on Robust AI Server Demand",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Dell became one of the top performers in the S&P 500 this year by capitalizing on robust demand for AI servers. This rally occurred despite headwinds from higher memory-chip prices and weak PC sales.",
-        "market_impact": "Dell shares outperform",
-        "key_facts": [
-            "Dell faced elevated memory-chip costs during the period."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 130,
-        "analysis": "Dell offset high memory-chip expenses and sluggish personal computer market conditions with significant demand for AI hardware. The text does not disclose specific revenue or profit figures from the AI server unit.",
-        "what_to_watch": "",
-        "content": "<p>Dell offset high memory-chip expenses and sluggish personal computer market conditions with significant demand for AI hardware. The text does not disclose specific revenue or profit figures from the AI server unit.</p>",
-        "tickers": [
-            "DELL"
-        ],
-        "slug": "dell-shares-outperform-the-s-p-500-on-robust-ai-server-11d9c3"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-22 13:11",
-        "title": "Nvidia and ASML Decline Premarket as Congress Approves Match Act",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "Shares of Nvidia and ASML dropped in premarket trading on Tuesday after the House joined the Senate in passing the Match Act export restrictions. Analysts noted that Beijing might delay any immediate retaliation.",
-        "market_impact": "Semiconductors fall premarket",
-        "key_facts": [
-            "The House followed the Senate to pass export-restriction legislation.",
-            "Analysts indicate that China may choose to wait before taking retaliatory steps."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 197,
-        "analysis": "Both chambers of Congress have passed the export-restriction legislation, pressuring leading chipmaker stocks. The text notes China could hold off on retaliating, though it does not specify what form any eventual reprisal might take.",
-        "what_to_watch": "",
-        "content": "<p>Both chambers of Congress have passed the export-restriction legislation, pressuring leading chipmaker stocks. The text notes China could hold off on retaliating, though it does not specify what form any eventual reprisal might take.</p>",
-        "tickers": [
-            "NVDA",
-            "ASML"
-        ],
-        "slug": "nvidia-and-asml-decline-premarket-as-congress-approves-389c9d"
     }
 ]

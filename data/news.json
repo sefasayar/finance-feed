@@ -1,5 +1,113 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-23/thai-startup-s-ipo-defies-worst-listing-slump-in-24-years",
+        "source": "Bloomberg",
+        "published": "2026-12-23 03:53",
+        "title": "Thai VC-Backed Startup Launches IPO Amid Historic Listing Slump",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Thailand is welcoming its first venture capital-funded startup to list publicly in an otherwise severe listing drought. The debut comes even as the country's broader equity market has experienced a double-digit rally.",
+        "market_impact": "Listing market boost",
+        "key_facts": [
+            "New listings in Thailand have dropped to their lowest point in at least 24 years.",
+            "The listing slump persists despite a double-digit gain in Thai equities."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 224,
+        "analysis": "The standout development is a venture-backed startup going public during Thailand's worst IPO climate in at least 24 years. While this marks an isolated bright spot, the snippet does not name the company or clarify if other listings will follow.",
+        "what_to_watch": "",
+        "content": "<p>The standout development is a venture-backed startup going public during Thailand&#x27;s worst IPO climate in at least 24 years. While this marks an isolated bright spot, the snippet does not name the company or clarify if other listings will follow.</p>",
+        "slug": "thai-vc-backed-startup-launches-ipo-amid-historic-listing-1e28a8"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
+        "source": "Bloomberg",
+        "published": "2026-12-22 23:02",
+        "title": "Crude Oil Prices Drop as Trump Rules Out Near-Term Iran Strikes",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "Oil prices retreated after Donald Trump indicated the U.S. has no immediate intention to strike Iran. The move lowered perceived risks of an escalating Middle Eastern conflict.",
+        "market_impact": "Oil prices fall",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 131,
+        "analysis": "The dominant driver is the reported easing of military tension following Trump's comments on Iran. Lower escalation odds directly pressured crude prices, but the text does not detail the size of the price drop or current output levels.",
+        "what_to_watch": "",
+        "content": "<p>The dominant driver is the reported easing of military tension following Trump&#x27;s comments on Iran. Lower escalation odds directly pressured crude prices, but the text does not detail the size of the price drop or current output levels.</p>",
+        "slug": "crude-oil-prices-drop-as-trump-rules-out-near-term-iran-992805"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+        "source": "CNBC",
+        "published": "2026-12-22 22:38",
+        "title": "Trump Undecided on Signing Stricter AI Chip Export Control Bill",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Donald Trump remarked \"we'll see\" when questioned about signing bipartisan legislation aimed at restricting advanced AI chip shipments to China. The proposed measure would tighten existing export limits on advanced technology.",
+        "market_impact": "Chip sector uncertainty",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 148,
+        "analysis": "Trump's noncommittal stance leaves the legislative outcome of stricter export controls unresolved. This uncertainty may affect semiconductor companies exporting to China, though the text does not state whether the bill will be signed or vetoed.",
+        "what_to_watch": "",
+        "content": "<p>Trump&#x27;s noncommittal stance leaves the legislative outcome of stricter export controls unresolved. This uncertainty may affect semiconductor companies exporting to China, though the text does not state whether the bill will be signed or vetoed.</p>",
+        "slug": "trump-undecided-on-signing-stricter-ai-chip-export-control-92c60d"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
+        "source": "Bloomberg",
+        "published": "2026-12-22 22:05",
+        "title": "Asian Equities and US Futures Decline Amid Export Curb Worries",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Asian shares dropped alongside U.S. stock futures due to persistent worries over stricter limits on U.S. chip exports. The downturn occurred even after a report indicated Donald Trump was skeptical of the bill.",
+        "market_impact": "Equities drop",
+        "key_facts": [
+            "Asia's benchmark stock index fell in tandem with U.S. equity futures.",
+            "Concerns over chip curbs outweighed reported skepticism from President Donald Trump regarding the bill."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 190,
+        "analysis": "Investor focus centered on potential restrictions targeting semiconductor shipments abroad despite political skepticism. The sentiment weighed on regional equity benchmarks and U.S. futures, though the snippet does not confirm the final status of the legislation.",
+        "what_to_watch": "",
+        "content": "<p>Investor focus centered on potential restrictions targeting semiconductor shipments abroad despite political skepticism. The sentiment weighed on regional equity benchmarks and U.S. futures, though the snippet does not confirm the final status of the legislation.</p>",
+        "slug": "asian-equities-and-us-futures-decline-amid-export-curb-b9f113"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-22 21:18",
+        "title": "Nvidia Tests Succession Plans and Prepares Interim Operating Team",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Chief Executive Jensen Huang revealed that Nvidia is evaluating its succession framework and forming an interim chief operating team. The remarks were made during Huang's first podcast appearance following a recent scandal.",
+        "market_impact": "Governance clarity",
+        "key_facts": [
+            "The comments came during Jensen Huang's first podcast appearance since his scandal broke.",
+            "The company is creating an interim chief operating team."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 171,
+        "analysis": "The primary fact is Nvidia's formal testing of leadership succession and the establishment of an interim operations group. This provides insight into executive continuity at the chipmaker, although the text does not describe the specific details or scope of the referenced scandal.",
+        "what_to_watch": "",
+        "content": "<p>The primary fact is Nvidia&#x27;s formal testing of leadership succession and the establishment of an interim operations group. This provides insight into executive continuity at the chipmaker, although the text does not describe the specific details or scope of the referenced scandal.</p>",
+        "tickers": [
+            "NVDA"
+        ],
+        "slug": "nvidia-tests-succession-plans-and-prepares-interim-fdc100"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
         "source": "CNBC",
         "published": "2026-12-22 21:06",
@@ -466,124 +574,5 @@
             "NVDA"
         ],
         "slug": "congress-approves-export-controls-package-restricting-d34bd1"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates",
-        "source": "Bloomberg",
-        "published": "2026-12-21 22:06",
-        "title": "Market Sentiment Declines Amid Concerns Over Chip Export Restrictions",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Global stock markets faced downward pressure due to concerns regarding new U.S. rules on chip exports to China. Investors fear that potential retaliatory measures could hinder the ongoing artificial intelligence boom.",
-        "market_impact": "Market volatility",
-        "key_facts": [
-            "Nvidia's credit rating cut contributed to market sentiment."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 141,
-        "analysis": "The primary concern is that tighter export restrictions could lead to blowback that slows the AI sector. The snippet does not establish the specific extent of the potential economic impact on chip manufacturers.",
-        "what_to_watch": "",
-        "content": "<p>The primary concern is that tighter export restrictions could lead to blowback that slows the AI sector. The snippet does not establish the specific extent of the potential economic impact on chip manufacturers.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "market-sentiment-declines-amid-concerns-over-chip-export-f07fae"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
-        "source": "CNBC",
-        "published": "2026-12-21 20:32",
-        "title": "Anthropic and OpenAI Unveil New AI Models Amid Growing Safety Debate",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Leading artificial intelligence developers Anthropic and OpenAI have introduced new models to the market. The releases coincide with escalating discussions and scrutiny surrounding safety protocols within the industry.",
-        "market_impact": "AI Competition Increases",
-        "key_facts": [
-            "Anthropic is encountering backlash regarding safeguards revealed last week"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 124,
-        "analysis": "The development comes directly as Anthropic faces criticism over recently announced safeguard measures. This debate may affect safety standards and regulatory scrutiny across AI labs, though the snippet does not detail the technical capabilities of the new models.",
-        "what_to_watch": "",
-        "content": "<p>The development comes directly as Anthropic faces criticism over recently announced safeguard measures. This debate may affect safety standards and regulatory scrutiny across AI labs, though the snippet does not detail the technical capabilities of the new models.</p>",
-        "slug": "anthropic-and-openai-unveil-new-ai-models-amid-growing-0f259d"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-21/tc-energy-plans-c-5-8-billion-spending-for-canada-gas-lines",
-        "source": "Bloomberg",
-        "published": "2026-12-21 20:29",
-        "title": "TC Energy Budgets C$5.83 Billion for Western Canada Gas Pipelines",
-        "tag": "COMMODITIES",
-        "sentiment": "BULLISH",
-        "ai_summary": "TC Energy Corp. plans to spend C$5.83 billion on natural gas pipeline infrastructure in Western Canada across a five-year horizon. The capital program is intended to address rising demand from regional energy consumers.",
-        "market_impact": "Pipeline Infrastructure Investment",
-        "key_facts": [
-            "The investment equals approximately $4.1 billion in US currency over five years",
-            "The plan was disclosed in a regulatory filing"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 250,
-        "analysis": "The multi-year expenditure is designed to cope with an anticipated surge in natural gas consumption from oil sands operations and electricity producers. This investment may increase transportation capacity in Western Canada, though the filing snippet does not outline construction timelines.",
-        "what_to_watch": "",
-        "content": "<p>The multi-year expenditure is designed to cope with an anticipated surge in natural gas consumption from oil sands operations and electricity producers. This investment may increase transportation capacity in Western Canada, though the filing snippet does not outline construction timelines.</p>",
-        "tickers": [
-            "TRP"
-        ],
-        "slug": "tc-energy-budgets-c-5-83-billion-for-western-canada-gas-24d471"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
-        "source": "CNBC",
-        "published": "2026-12-21 20:09",
-        "title": "Nvidia CEO Jensen Huang Pledges in Staff Letter to Rebuild Trust",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Nvidia Chief Executive Jensen Huang sent a holiday message addressing the company's workforce. In the note, he committed to working tirelessly to restore internal confidence.",
-        "market_impact": "Reputational Repair Effort",
-        "key_facts": [
-            "The statement was delivered to Nvidia staff via a holiday letter",
-            "Huang pledged to work tirelessly to regain employee trust"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 109,
-        "analysis": "Huang specifically told staff members that he would focus efforts on earning back their trust. The outreach highlights leadership concerns following recent events, but the snippet does not specify what actions prompted the letter or caused trust to decline.",
-        "what_to_watch": "",
-        "content": "<p>Huang specifically told staff members that he would focus efforts on earning back their trust. The outreach highlights leadership concerns following recent events, but the snippet does not specify what actions prompted the letter or caused trust to decline.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "nvidia-ceo-jensen-huang-pledges-in-staff-letter-to-rebuild-a3239b"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-21/musk-spacex-begin-trump-account-gift-that-could-top-20-billion",
-        "source": "Bloomberg",
-        "published": "2026-12-21 19:58",
-        "title": "SpaceX Begins Multi-Billion Share Distribution Through Trump Accounts",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Elon Musk and SpaceX have initiated the distribution of company equity to American children via Trump Accounts. The completed initiative may eventually encompass more than $20 billion worth of shares.",
-        "market_impact": "Massive Equity Transfer",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 154,
-        "analysis": "The share allocation marks the start of fulfilling a multi-billion-dollar distribution pledge. This could broaden private ownership of SpaceX equity, but the snippet does not disclose the mechanics or timeline of the program.",
-        "what_to_watch": "",
-        "content": "<p>The share allocation marks the start of fulfilling a multi-billion-dollar distribution pledge. This could broaden private ownership of SpaceX equity, but the snippet does not disclose the mechanics or timeline of the program.</p>",
-        "slug": "spacex-begins-multi-billion-share-distribution-through-7a5d5b"
     }
 ]

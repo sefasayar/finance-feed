@@ -1,5 +1,71 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
+        "source": "Bloomberg",
+        "published": "2026-12-24 20:00",
+        "title": "Wall Street Gains on Christmas Eve as Chip Export Bill Advances",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "U.S. equity markets finished higher on Christmas Eve while crude oil and diesel prices retreated. Concurrently, the United States signaled plans to enact semiconductor export restrictions amid a trade truce with China.",
+        "market_impact": "Equities up, crude soft",
+        "key_facts": [
+            "Severe rain and high winds triggered flight ground stops on the East Coast.",
+            "Ukraine reported a quiet start to a Christmas ceasefire despite some violations."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 352,
+        "analysis": "The most significant market driver is the advancement of the U.S. chip export bill alongside softening crude and diesel prices. While equities gained, the chip legislation could influence semiconductor trade, but full details of the policy remain unspecified.",
+        "what_to_watch": "",
+        "content": "<p>The most significant market driver is the advancement of the U.S. chip export bill alongside softening crude and diesel prices. While equities gained, the chip legislation could influence semiconductor trade, but full details of the policy remain unspecified.</p>",
+        "slug": "wall-street-gains-on-christmas-eve-as-chip-export-bill-8f266d"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-24 19:08",
+        "title": "SpaceX Spending Could Drive AI Power Infrastructure, Jefferies Says",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Jefferies analysts expect SpaceX to serve as a primary contributor to the broader buildout of artificial intelligence infrastructure. The firm notes that large-scale capital deployment from SpaceX could revitalize power-sector equities.",
+        "market_impact": "Power stocks lift",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 96,
+        "analysis": "Jefferies identifies significant capital expenditures by SpaceX as the critical catalyst for stimulating utility and power shares. These investments could lift suppliers tied to energy infrastructure, although specific recipient companies are not named in the text.",
+        "what_to_watch": "",
+        "content": "<p>Jefferies identifies significant capital expenditures by SpaceX as the critical catalyst for stimulating utility and power shares. These investments could lift suppliers tied to energy infrastructure, although specific recipient companies are not named in the text.</p>",
+        "slug": "spacex-spending-could-drive-ai-power-infrastructure-a4706c"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+        "source": "CNBC",
+        "published": "2026-12-24 16:34",
+        "title": "Venture Investor Rick Heitzmann Names Cybersecurity as Top Focus for 2027",
+        "tag": "TECH",
+        "sentiment": "BULLISH",
+        "ai_summary": "FirstMark Capital founder Rick Heitzmann is focusing on cybersecurity investments heading into 2027. He attributes his positioning to a rapid surge in cyberattacks driven by artificial intelligence.",
+        "market_impact": "Cybersecurity demand boost",
+        "key_facts": [
+            "Rick Heitzmann is the founder and partner at FirstMark Capital.",
+            "He was an early investor in Airbnb."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 155,
+        "analysis": "The investor's strategy is driven entirely by what he describes as a meteoric rise in AI-powered digital attacks. This heightened focus could indicate growing venture capital interest in security tech, though the snippet does not provide specific company names or performance figures.",
+        "what_to_watch": "",
+        "content": "<p>The investor&#x27;s strategy is driven entirely by what he describes as a meteoric rise in AI-powered digital attacks. This heightened focus could indicate growing venture capital interest in security tech, though the snippet does not provide specific company names or performance figures.</p>",
+        "tickers": [
+            "ABNB"
+        ],
+        "slug": "venture-investor-rick-heitzmann-names-cybersecurity-as-top-649b25"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-24/mufg-brokerage-sets-higher-revenue-goal-on-morgan-stanley-ties",
         "source": "Bloomberg",
         "published": "2026-12-24 15:00",
@@ -92,6 +158,27 @@
         "slug": "investor-strategy-amid-market-volatility-8017b1"
     },
     {
+        "original_link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+        "source": "CNBC",
+        "published": "2026-12-24 06:07",
+        "title": "Britain's Rosebank Oil Field Tests Economic and Climate Priorities",
+        "tag": "COMMODITIES",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "The Rosebank project located in the North Sea has sparked controversy regarding energy supply. It represents a broader conflict governments face when balancing economic development against climate goals.",
+        "market_impact": "Energy policy uncertainty",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 112,
+        "analysis": "The project serves as a clear benchmark for regulatory compromises between resource extraction and environmental pledges. How authorities resolve these tensions could affect future North Sea offshore permits, though no concrete regulatory actions are specified.",
+        "what_to_watch": "",
+        "content": "<p>The project serves as a clear benchmark for regulatory compromises between resource extraction and environmental pledges. How authorities resolve these tensions could affect future North Sea offshore permits, though no concrete regulatory actions are specified.</p>",
+        "slug": "britain-s-rosebank-oil-field-tests-economic-and-climate-4713f1"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-two-year-bond-auction-demand-in-line-with-12-month-average",
         "source": "Bloomberg",
         "published": "2026-12-24 03:41",
@@ -112,6 +199,27 @@
         "what_to_watch": "",
         "content": "<p>Yield levels on Japanese short-term debt were sufficiently high to keep auction demand aligned with historical averages. Steady absorption indicates ongoing investor participation in Japanese sovereign paper, though the snippet does not reveal the final yield or bid-to-cover ratio.</p>",
         "slug": "higher-yields-support-steady-demand-at-japan-s-two-year-914b74"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
+        "source": "Bloomberg",
+        "published": "2026-12-24 03:02",
+        "title": "Rare-Earth Shares Recover on Trump Pledge to Sign Chip Restrictions",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Shares of rare-earth producers rebounded from steep declines following statements by President Donald Trump. He confirmed his intent to sign legislation that enacts fresh curbs on advanced semiconductor shipments.",
+        "market_impact": "Rare earth rebound",
+        "key_facts": [
+            "The underlying legislation specifically targets advanced chip exports.",
+            "The rebound reversed steep earlier losses in the rare-earth sector."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 216,
+        "analysis": "The critical development is Trump's commitment to sign chip export restrictions, which sparked renewed fears of Chinese trade retaliation. This regulatory move may support rare-earth equities due to supply-restriction concerns, although specific counter-measures are not established.",
+        "what_to_watch": "",
+        "content": "<p>The critical development is Trump&#x27;s commitment to sign chip export restrictions, which sparked renewed fears of Chinese trade retaliation. This regulatory move may support rare-earth equities due to supply-restriction concerns, although specific counter-measures are not established.</p>",
+        "slug": "rare-earth-shares-recover-on-trump-pledge-to-sign-chip-7d74b9"
     },
     {
         "original_link": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
@@ -157,6 +265,27 @@
         "what_to_watch": "",
         "content": "<p>Stronger consumer spending in November introduces fresh uncertainty into trader expectations for future Federal Reserve rate cuts. Higher borrowing costs typically diminish the appeal of non-yielding assets, but the text does not quantify the spending gain or gold&#x27;s net price move.</p>",
         "slug": "gold-prices-fluctuate-following-november-us-consumer-425e86"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
+        "source": "Bloomberg",
+        "published": "2026-12-23 23:10",
+        "title": "Crude Oil Prices Fluctuate Despite Ongoing Maritime Attacks by Iran",
+        "tag": "COMMODITIES",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Crude oil prices showed choppy trading on December 24 despite persistent aggression against commercial vessels by Iran. Physical deliveries of crude through the Strait of Hormuz have continued largely uninterrupted.",
+        "market_impact": "Crude prices waver",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 131,
+        "analysis": "The key detail is that Iranian strikes on shipping have failed to materially disrupt oil transit through the Strait of Hormuz. Because physical supplies remain stable, immediate geopolitical risk premiums appear constrained, though the snippet does not detail price levels.",
+        "what_to_watch": "",
+        "content": "<p>The key detail is that Iranian strikes on shipping have failed to materially disrupt oil transit through the Strait of Hormuz. Because physical supplies remain stable, immediate geopolitical risk premiums appear constrained, though the snippet does not detail price levels.</p>",
+        "slug": "crude-oil-prices-fluctuate-despite-ongoing-maritime-attacks-c314f3"
     },
     {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-23/fortescue-concludes-iron-ore-sales-negotiations-with-china",
@@ -430,147 +559,5 @@
         "what_to_watch": "",
         "content": "<p>The data shows core inflation rising to a three-year peak. This suggests potential pressure on monetary policy, though the snippet does not establish the Fed&#x27;s specific reaction.</p>",
         "slug": "core-pce-inflation-reaches-three-year-high-3271eb"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-23/marvell-lumentum-advisers-set-for-more-than-200-million-pay-day",
-        "source": "Bloomberg",
-        "published": "2026-12-23 15:09",
-        "title": "Advisers to Earn Over $200 Million in Marvell-Lumentum Merger",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Financial advisers involved in the $115 billion merger between Marvell Technology and Lumentum Holdings are set to receive over $200 million in fees. The deal has been formally agreed upon.",
-        "market_impact": "M&A activity",
-        "key_facts": [
-            "The merger is valued at $115 billion"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 150,
-        "analysis": "The fee structure reflects the scale of the $115 billion transaction. The snippet does not establish the specific breakdown of fees among the various advisers involved.",
-        "what_to_watch": "",
-        "content": "<p>The fee structure reflects the scale of the $115 billion transaction. The snippet does not establish the specific breakdown of fees among the various advisers involved.</p>",
-        "tickers": [
-            "MRVL",
-            "LITE"
-        ],
-        "slug": "advisers-to-earn-over-200-million-in-marvell-lumentum-merger-b5ff8e"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-23/us-new-home-sales-slump-to-slowest-pace-since-september-2022",
-        "source": "Bloomberg",
-        "published": "2026-12-23 15:03",
-        "title": "US New-Home Sales Decline to Four-Year Low",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "New-home sales in the U.S. fell in November to the lowest level since September 2022. High mortgage rates are cited as a primary factor deterring potential buyers.",
-        "market_impact": "Housing market slowdown",
-        "key_facts": [
-            "Sales retreated more than expected",
-            "The current pace is the slowest in four years"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 163,
-        "analysis": "The decline in sales exceeded expectations, reflecting the impact of mortgage rates on buyer activity. The snippet does not provide data on housing inventory or regional variations.",
-        "what_to_watch": "",
-        "content": "<p>The decline in sales exceeded expectations, reflecting the impact of mortgage rates on buyer activity. The snippet does not provide data on housing inventory or regional variations.</p>",
-        "slug": "us-new-home-sales-decline-to-four-year-low-24317e"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-23 14:25",
-        "title": "Sticky Inflation Persists Despite Lower Gas Prices",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "Lower gasoline costs provided some relief to inflation metrics in November. However, other price pressures remain elevated, potentially leading to a four-year high in inflation by year-end 2026.",
-        "market_impact": "Higher rate expectations",
-        "key_facts": [
-            "The U.S. is on track to end 2026 with high inflation",
-            "The price tracker is used by the Fed to influence interest rates"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 222,
-        "analysis": "The Federal Reserve's price tracker indicates that inflation remains sticky excluding oil costs. This suggests persistent price pressures, though the snippet does not detail the specific components driving the trend.",
-        "what_to_watch": "",
-        "content": "<p>The Federal Reserve&#x27;s price tracker indicates that inflation remains sticky excluding oil costs. This suggests persistent price pressures, though the snippet does not detail the specific components driving the trend.</p>",
-        "slug": "sticky-inflation-persists-despite-lower-gas-prices-c133b8"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-23 14:04",
-        "title": "Cybersecurity Concerns Boost Xerox and Kodak Shares",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Shares of Xerox and Kodak have seen increased interest amid rising cybersecurity threats. Investors are exploring whether traditional technologies might offer security benefits.",
-        "market_impact": "Sector volatility",
-        "key_facts": [
-            "The cybersecurity trade is described as red hot",
-            "Investors are considering paper and microfilm as potential protections"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 138,
-        "analysis": "The market is reacting to the cybersecurity landscape by revisiting older technology firms. The snippet does not establish if these companies have specific products to mitigate cyberattacks.",
-        "what_to_watch": "",
-        "content": "<p>The market is reacting to the cybersecurity landscape by revisiting older technology firms. The snippet does not establish if these companies have specific products to mitigate cyberattacks.</p>",
-        "tickers": [
-            "XRX",
-            "KODK"
-        ],
-        "slug": "cybersecurity-concerns-boost-xerox-and-kodak-shares-ed9668"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-23/altria-japan-tobacco-raise-bid-for-imperial-say-offer-is-final",
-        "source": "Bloomberg",
-        "published": "2026-12-23 13:31",
-        "title": "Altria and JT Increase Imperial Brands Bid",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Altria Group and Japan Tobacco have raised their acquisition offer for Imperial Brands to £30 billion. The companies have labeled this their final bid ahead of a Christmas Eve deadline.",
-        "market_impact": "Tobacco sector consolidation",
-        "key_facts": [
-            "The bid is valued at approximately $38.3 billion",
-            "The offer is intended to clinch the deal"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 262,
-        "analysis": "The increased offer of £30 billion ($38.3 billion) aims to finalize the acquisition. The snippet does not establish how Imperial Brands will respond to this final offer.",
-        "what_to_watch": "Christmas Eve deadline",
-        "content": "<p>The increased offer of £30 billion ($38.3 billion) aims to finalize the acquisition. The snippet does not establish how Imperial Brands will respond to this final offer.</p><p><strong>What to watch:</strong> Christmas Eve deadline</p>",
-        "tickers": [
-            "MO"
-        ],
-        "slug": "altria-and-jt-increase-imperial-brands-bid-2104e2"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
-        "source": "CNBC",
-        "published": "2026-12-23 13:15",
-        "title": "States Begin Home Energy Rebate Programs",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "State-level home energy rebate programs are launching following a period of inactivity. Eligible consumers may receive payments of $14,000 or more.",
-        "market_impact": "Consumer spending",
-        "key_facts": [
-            "Programs were delayed after the Trump administration took office"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 147,
-        "analysis": "The Energy Department has approved these programs for various states since July. The snippet does not establish the total economic impact or the timeline for individual state rollouts.",
-        "what_to_watch": "",
-        "content": "<p>The Energy Department has approved these programs for various states since July. The snippet does not establish the total economic impact or the timeline for individual state rollouts.</p>",
-        "slug": "states-begin-home-energy-rebate-programs-4ebade"
     }
 ]

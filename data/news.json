@@ -1,5 +1,114 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+        "source": "CNBC",
+        "published": "2026-12-25 02:26",
+        "title": "Copper Faces Future Supply Gap as Recent Prices Weaken",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "Prices for the metal fell to a one-year low in mid-December. Addressing the anticipated production shortage will require extensive development of new extraction operations.",
+        "market_impact": "copper supply deficit",
+        "key_facts": [
+            "A total of $332 billion in new mine investment is required to close the gap.",
+            "The projected supply shortfall is estimated through 2050."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 129,
+        "analysis": "The requirement of $332 billion in new mine investment highlights the vast capital needed to avert 2050 shortages. Depressed prices at one-year lows may deter near-term mining investments, but the snippet does not establish which specific producers are affected.",
+        "what_to_watch": "",
+        "content": "<p>The requirement of $332 billion in new mine investment highlights the vast capital needed to avert 2050 shortages. Depressed prices at one-year lows may deter near-term mining investments, but the snippet does not establish which specific producers are affected.</p>",
+        "slug": "copper-faces-future-supply-gap-as-recent-prices-weaken-3db8d5"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+        "source": "CNBC",
+        "published": "2026-12-25 00:22",
+        "title": "Trump Family Crypto Venture Faces Emirati Stake Divestment",
+        "tag": "CRYPTO",
+        "sentiment": "BEARISH",
+        "ai_summary": "According to a source, an investor has surrendered their interest in the proposed crypto banking venture. This move coincides with an upcoming Democratic inquiry into ties between UAE capital and subsequent U.S. policy decisions.",
+        "market_impact": "crypto project headwinds",
+        "key_facts": [
+            "The stake being given up constitutes 49% of the crypto bank.",
+            "The targeted entity is named World Liberty Financial."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 150,
+        "analysis": "The pending congressional probe into UAE financial ties prompted the divestment of the 49% stake. This may impede the development of World Liberty Financial, although the snippet does not establish whether other investors will replace the capital.",
+        "what_to_watch": "Democratic investigation into the UAE investment in World Liberty Financial.",
+        "content": "<p>The pending congressional probe into UAE financial ties prompted the divestment of the 49% stake. This may impede the development of World Liberty Financial, although the snippet does not establish whether other investors will replace the capital.</p><p><strong>What to watch:</strong> Democratic investigation into the UAE investment in World Liberty Financial.</p>",
+        "slug": "trump-family-crypto-venture-faces-emirati-stake-divestment-29484b"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
+        "source": "Bloomberg",
+        "published": "2026-12-25 00:22",
+        "title": "Japan Plans Debt Issuance Shift for Next Fiscal Year",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "The Ministry of Finance has prepared a borrowing strategy that will decrease sales of two-year government debt. Concurrently, the government intends to expand the distribution of discount bills.",
+        "market_impact": "JGB supply shift",
+        "key_facts": [
+            "The finance ministry plans to ramp up bond sales aimed at retail investors."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 179,
+        "analysis": "The finance ministry plan directly reduces two-year bond issuance while boosting discount bills and retail debt from April. This reallocation may alter yield dynamics at the short end of the Japanese curve, but the text does not establish the planned yen volumes.",
+        "what_to_watch": "Implementation of the debt plan in the fiscal year starting in April.",
+        "content": "<p>The finance ministry plan directly reduces two-year bond issuance while boosting discount bills and retail debt from April. This reallocation may alter yield dynamics at the short end of the Japanese curve, but the text does not establish the planned yen volumes.</p><p><strong>What to watch:</strong> Implementation of the debt plan in the fiscal year starting in April.</p>",
+        "slug": "japan-plans-debt-issuance-shift-for-next-fiscal-year-709ba1"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
+        "source": "Bloomberg",
+        "published": "2026-12-24 23:31",
+        "title": "Overseas Demand for Japanese Stocks Poised for Multi-Year Peak",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Non-resident investors are on track to record their strongest Japanese equity purchases in over a decade. Analysts believe this capital influx will carry over into the next annual period.",
+        "market_impact": "Japanese equity inflows",
+        "key_facts": [
+            "Strategists expect inflows to be supported as the global AI rally loses momentum."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 190,
+        "analysis": "Foreign equity purchases are reaching their highest levels since 2013 as appetite shifts amid waning AI enthusiasm. This could support Japanese stock valuations, though the snippet does not establish the total monetary value of these inflows.",
+        "what_to_watch": "",
+        "content": "<p>Foreign equity purchases are reaching their highest levels since 2013 as appetite shifts amid waning AI enthusiasm. This could support Japanese stock valuations, though the snippet does not establish the total monetary value of these inflows.</p>",
+        "slug": "overseas-demand-for-japanese-stocks-poised-for-multi-year-3e3c8a"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
+        "source": "Bloomberg",
+        "published": "2026-12-24 22:48",
+        "title": "Mexico Authorizes Clean Power Projects Under Private Partnerships",
+        "tag": "COMMODITIES",
+        "sentiment": "BULLISH",
+        "ai_summary": "The country's state utility, Comision Federal de Electricidad, authorized a slate of new energy projects to diversify supply. The move is intended to inject additional clean power generation into the national system.",
+        "market_impact": "clean power expansion",
+        "key_facts": [
+            "A total of 46 renewable energy projects received formal approval.",
+            "The clean energy generation is being added to relieve a strained power grid."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 245,
+        "analysis": "Comision Federal de Electricidad approved 46 renewable projects to introduce clean power onto Mexico's strained transmission infrastructure. This could improve grid stability, though the snippet does not establish the construction timelines or costs for the projects.",
+        "what_to_watch": "",
+        "content": "<p>Comision Federal de Electricidad approved 46 renewable projects to introduce clean power onto Mexico&#x27;s strained transmission infrastructure. This could improve grid stability, though the snippet does not establish the construction timelines or costs for the projects.</p>",
+        "slug": "mexico-authorizes-clean-power-projects-under-private-00539f"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
         "source": "Bloomberg",
         "published": "2026-12-24 20:00",
@@ -438,126 +547,5 @@
         "what_to_watch": "",
         "content": "<p>MUFG&#x27;s projection of a two-year yield at 3.75% rests on the explicit premise that the central bank will be forced to lower policy rates. The forecast implies a shift toward monetary easing, though the excerpt does not disclose the specific economic catalysts expected to compel the Fed to act.</p>",
         "slug": "mufg-forecasts-us-two-year-treasury-yield-to-decline-to-3-57dcba"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-23/pension-funds-warn-cyber-spending-will-eat-into-company-profits",
-        "source": "Bloomberg",
-        "published": "2026-12-23 20:00",
-        "title": "Australian pension funds warn rising cyber spending will hurt corporate profit",
-        "tag": "EARNINGS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Investment leaders at prominent Australian pension schemes caution that escalations in international digital attacks will constrain corporate profitability. Organizations are expected to absorb higher defensive expenses to secure their systems.",
-        "market_impact": "corporate margins pressured",
-        "key_facts": [
-            "The warnings originate from chief investment executives at leading Australian pension funds",
-            "A global surge in cyberattacks is cited as the primary catalyst for increased corporate spending"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 173,
-        "analysis": "The primary operational development reported is the necessity for corporations to ramp up capital allocations toward digital defenses. This suggests corporate bottom lines may experience sustained margin compression, though the statement does not specify which industries will be most severely impacted.",
-        "what_to_watch": "",
-        "content": "<p>The primary operational development reported is the necessity for corporations to ramp up capital allocations toward digital defenses. This suggests corporate bottom lines may experience sustained margin compression, though the statement does not specify which industries will be most severely impacted.</p>",
-        "slug": "australian-pension-funds-warn-rising-cyber-spending-will-a9cbdd"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-23 19:51",
-        "title": "Citi names Meta and select internet stocks as top 2027 picks",
-        "tag": "TECH",
-        "sentiment": "BULLISH",
-        "ai_summary": "Citigroup highlighted the social media parent company alongside several other platforms on its preferred internet stock roster for 2027. The selected group also features an undisclosed manufacturing marketplace.",
-        "market_impact": "internet stocks buoyed",
-        "key_facts": [
-            "Carvana and Airbnb are included alongside Meta as preferred selections",
-            "An unnamed manufacturing marketplace is also part of Citi's favored internet recommendations"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 94,
-        "analysis": "Citi's selection of Meta, Carvana, and Airbnb highlights continuing broker favor for large and niche consumer internet platforms. This endorsement may bolster investor sentiment across selected equities, though the text does not outline Citi's specific price targets or operational rationale.",
-        "what_to_watch": "",
-        "content": "<p>Citi&#x27;s selection of Meta, Carvana, and Airbnb highlights continuing broker favor for large and niche consumer internet platforms. This endorsement may bolster investor sentiment across selected equities, though the text does not outline Citi&#x27;s specific price targets or operational rationale.</p>",
-        "tickers": [
-            "META",
-            "CVNA",
-            "ABNB"
-        ],
-        "slug": "citi-names-meta-and-select-internet-stocks-as-top-2027-picks-307009"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-        "source": "CNBC",
-        "published": "2026-12-23 18:50",
-        "title": "Altimeter buys Nvidia and CoreWeave after sharp selloff",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Brad Gerstner returned to purchasing shares of the two companies after identifying a sharp valuation decline that made them attractive. The move follows his firm's earlier decision in May to reduce its exposure to artificial intelligence infrastructure.",
-        "market_impact": "positive AI sentiment",
-        "key_facts": [
-            "Brad Gerstner characterized the selloff in both companies as steep"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 149,
-        "analysis": "Gerstner's characterization of Nvidia and CoreWeave shares becoming too cheap to ignore marks a significant shift from his fund's previous de-risking stance. The resumption of buying may signal renewed confidence among tech investors, though the text does not disclose the size or price levels of the new positions.",
-        "what_to_watch": "",
-        "content": "<p>Gerstner&#x27;s characterization of Nvidia and CoreWeave shares becoming too cheap to ignore marks a significant shift from his fund&#x27;s previous de-risking stance. The resumption of buying may signal renewed confidence among tech investors, though the text does not disclose the size or price levels of the new positions.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "altimeter-buys-nvidia-and-coreweave-after-sharp-selloff-df208f"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-        "source": "CNBC",
-        "published": "2026-12-23 17:48",
-        "title": "Bitcoin faces 2027 test from potential rate hikes and quantum computing",
-        "tag": "CRYPTO",
-        "sentiment": "BEARISH",
-        "ai_summary": "Institutional demand and the cryptocurrency's typical four-year cycle may be challenged by future Federal Reserve interest rate hikes. Market participants are simultaneously weighing potential rebounds against emerging technological threats from quantum computing.",
-        "market_impact": "crypto sentiment pressured",
-        "key_facts": [
-            "Quantum computing concerns are specifically cited as a challenge to institutional demand"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 146,
-        "analysis": "The prospect of Federal Reserve interest rate hikes and quantum computing risks represents the most decision-relevant headwind highlighted in the text. This suggests cryptocurrency institutional adoption could encounter friction, though the snippet does not provide specific macroeconomic data or technological timelines.",
-        "what_to_watch": "",
-        "content": "<p>The prospect of Federal Reserve interest rate hikes and quantum computing risks represents the most decision-relevant headwind highlighted in the text. This suggests cryptocurrency institutional adoption could encounter friction, though the snippet does not provide specific macroeconomic data or technological timelines.</p>",
-        "slug": "bitcoin-faces-2027-test-from-potential-rate-hikes-and-95eab9"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-        "source": "CNBC",
-        "published": "2026-12-23 15:16",
-        "title": "Core PCE Inflation Reaches Three-Year High",
-        "tag": "FED",
-        "sentiment": "BEARISH",
-        "ai_summary": "The Federal Reserve's preferred inflation gauge showed an acceleration in core prices. Economists had anticipated a flat monthly reading and a 3.7% year-over-year increase.",
-        "market_impact": "Interest rate uncertainty",
-        "key_facts": [
-            "Dow Jones economists polled expected a 3.7% year-over-year rise",
-            "November PCE inflation was the focus of the report"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 120,
-        "analysis": "The data shows core inflation rising to a three-year peak. This suggests potential pressure on monetary policy, though the snippet does not establish the Fed's specific reaction.",
-        "what_to_watch": "",
-        "content": "<p>The data shows core inflation rising to a three-year peak. This suggests potential pressure on monetary policy, though the snippet does not establish the Fed&#x27;s specific reaction.</p>",
-        "slug": "core-pce-inflation-reaches-three-year-high-3271eb"
     }
 ]

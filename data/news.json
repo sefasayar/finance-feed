@@ -1,5 +1,67 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+        "source": "CNBC",
+        "published": "2026-12-25 12:00",
+        "title": "AI Speeds Up Cyberattacks as Attackers Rely on Known Tactics",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "Emerging technology is reshaping the defensive landscape for cybersecurity specialists. Despite these shifts, digital intruders continue to depend on familiar strategies to breach systems.",
+        "market_impact": "Tech risks grow",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 126,
+        "analysis": "Hackers are leveraging artificial intelligence to accelerate incidents while maintaining established intrusion methodologies. This suggests organizations may need to reinforce existing defense fundamentals, though the text leaves unclear the exact costs or software impacted.",
+        "what_to_watch": "",
+        "content": "<p>Hackers are leveraging artificial intelligence to accelerate incidents while maintaining established intrusion methodologies. This suggests organizations may need to reinforce existing defense fundamentals, though the text leaves unclear the exact costs or software impacted.</p>",
+        "slug": "ai-speeds-up-cyberattacks-as-attackers-rely-on-known-tactics-d54441"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
+        "source": "Bloomberg",
+        "published": "2026-12-25 11:10",
+        "title": "Strategic Reserves Keep Oil Prices Contained Despite Inflation",
+        "tag": "COMMODITIES",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Fears of an extended conflict in Iran had spurred forecasts of crude reaching more than $150 per barrel. Interventions through emergency oil reserves have instead helped restrain market prices during a period of high inflation.",
+        "market_impact": "Crude prices contained",
+        "key_facts": [
+            "A prolonged war in Iran had been expected to push oil prices beyond $150 a barrel.",
+            "Javier Blas, Stacey Vanek Smith, and Max Chafkin discussed the dynamic on the Everybody's Business podcast."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 379,
+        "analysis": "The critical finding is that strategic crude releases prevented an anticipated surge above $150 per barrel. This dynamic could dampen broader inflationary pressures, though the report does not confirm current inventory levels or future policy changes.",
+        "what_to_watch": "",
+        "content": "<p>The critical finding is that strategic crude releases prevented an anticipated surge above $150 per barrel. This dynamic could dampen broader inflationary pressures, though the report does not confirm current inventory levels or future policy changes.</p>",
+        "slug": "strategic-reserves-keep-oil-prices-contained-despite-e2c0e5"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
+        "source": "Bloomberg",
+        "published": "2026-12-25 11:06",
+        "title": "PBOC Cautions on Bond Risks Following Record Drop in Yields",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "China's central monetary authority announced it will keep close track of excessive market moves after bond yields touched historic lows. The warning underscores mounting official anxiety over extreme price advances in domestic sovereign debt.",
+        "market_impact": "Sovereign yields pressure",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 200,
+        "analysis": "The central bank is intervening against irrational trading after a sustained fixed-income advance pushed yields to record lows. This points to possible official measures to curb government bond purchases, although the snippet does not specify concrete regulatory steps.",
+        "what_to_watch": "",
+        "content": "<p>The central bank is intervening against irrational trading after a sustained fixed-income advance pushed yields to record lows. This points to possible official measures to curb government bond purchases, although the snippet does not specify concrete regulatory steps.</p>",
+        "slug": "pboc-cautions-on-bond-risks-following-record-drop-in-yields-f05441"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
         "source": "CNBC",
         "published": "2026-12-25 02:26",
@@ -288,6 +350,28 @@
         "slug": "britain-s-rosebank-oil-field-tests-economic-and-climate-4713f1"
     },
     {
+        "original_link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
+        "source": "CNBC",
+        "published": "2026-12-24 06:00",
+        "title": "Experts Anticipate Worsening AI Cyber Threats in 2027",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "Threat actors used machine intelligence to accelerate their operations throughout 2026. Specialists now caution that defense systems will likely face an even more severe trial in 2027.",
+        "market_impact": "Heightened security pressure",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts",
+            "analysis_not_specific_enough_to_source"
+        ],
+        "source_description_chars": 94,
+        "analysis": "The primary takeaway is the forecasted escalation of artificial intelligence-driven breach severity heading into 2027. This may pressure technology security budgets, but the report does not detail specific vulnerabilities or potential financial losses.",
+        "what_to_watch": "",
+        "content": "<p>The primary takeaway is the forecasted escalation of artificial intelligence-driven breach severity heading into 2027. This may pressure technology security budgets, but the report does not detail specific vulnerabilities or potential financial losses.</p>",
+        "slug": "experts-anticipate-worsening-ai-cyber-threats-in-2027-6e6d2e"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-two-year-bond-auction-demand-in-line-with-12-month-average",
         "source": "Bloomberg",
         "published": "2026-12-24 03:41",
@@ -462,90 +546,5 @@
         "what_to_watch": "",
         "content": "<p>The new law shores up the agricultural safety net while delaying planned reductions to food assistance programs. This could support revenue for domestic beef and ethanol producers, though the text does not detail the total budgetary figures.</p>",
         "slug": "trump-signs-new-farm-bill-bolstering-safety-net-and-bed6db"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-23 22:13",
-        "title": "Five-Year Farm Bill Expected to Aid Grocery Retailers by Delaying SNAP Shifts",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "President Donald Trump signed a five-year farm bill into law that provides potential support to supermarket chains. The statute delays a measure that would have shifted more Supplemental Nutrition Assistance Program costs onto state budgets.",
-        "market_impact": "Boosts Grocery Chains",
-        "key_facts": [
-            "The signed legislation is a five-year farm bill",
-            "The law delays shifting Supplemental Nutrition Assistance Program costs to states",
-            "Food retailers and grocery chains are highlighted as potential beneficiaries"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 228,
-        "analysis": "Delaying the transfer of SNAP costs onto states protects purchasing power within the federal nutrition assistance framework. This stability could protect retail food sales, though the snippet does not specify which individual grocery stocks stand to benefit most.",
-        "what_to_watch": "",
-        "content": "<p>Delaying the transfer of SNAP costs onto states protects purchasing power within the federal nutrition assistance framework. This stability could protect retail food sales, though the snippet does not specify which individual grocery stocks stand to benefit most.</p>",
-        "slug": "five-year-farm-bill-expected-to-aid-grocery-retailers-by-56cc57"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
-        "source": "CNBC",
-        "published": "2026-12-23 22:12",
-        "title": "US and China Prolong Trade Truce for Six Months to July 10",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The United States and China have agreed to extend their current trade truce through July 10. The move comes as President Donald Trump reviews potential legislation to tighten restrictions on AI chip exports.",
-        "market_impact": "Eases Trade Tensions",
-        "key_facts": [
-            "The trade truce between the U.S. and China is extended until July 10",
-            "President Donald Trump is considering legislation to tighten AI chip export controls"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 151,
-        "analysis": "The extension temporarily defers bilateral tariff or trade escalations until mid-summer. A tightening of AI chip export rules could still impact technology trade, but the text does not reveal the contents of the pending bill.",
-        "what_to_watch": "The extended trade truce between the U.S. and China is set to run through July 10.",
-        "content": "<p>The extension temporarily defers bilateral tariff or trade escalations until mid-summer. A tightening of AI chip export rules could still impact technology trade, but the text does not reveal the contents of the pending bill.</p><p><strong>What to watch:</strong> The extended trade truce between the U.S. and China is set to run through July 10.</p>",
-        "slug": "us-and-china-prolong-trade-truce-for-six-months-to-july-10-08ea7e"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-23 20:21",
-        "title": "Retailers file patents to apply online data tracking to in-store pricing",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Retail chains are developing proprietary technologies that mirror online tracking mechanisms to adjust prices for physical store shoppers. The techniques aim to replicate the use of internet cookies within traditional aisles.",
-        "market_impact": "retail pricing shifts",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 197,
-        "analysis": "The patenting of technologies that apply individualized consumer data to physical store pricing is the central business development noted. This indicates brick-and-mortar retail margins and customer pricing models could transform, though the snippet does not reveal whether any implementations have formally launched.",
-        "what_to_watch": "",
-        "content": "<p>The patenting of technologies that apply individualized consumer data to physical store pricing is the central business development noted. This indicates brick-and-mortar retail margins and customer pricing models could transform, though the snippet does not reveal whether any implementations have formally launched.</p>",
-        "slug": "retailers-file-patents-to-apply-online-data-tracking-to-in-50e316"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-23/mufg-sees-us-two-year-yield-at-3-75-in-2027-on-fed-rate-cuts",
-        "source": "Bloomberg",
-        "published": "2026-12-23 20:19",
-        "title": "MUFG forecasts US two-year Treasury yield to decline to 3.75% in 2027",
-        "tag": "FED",
-        "sentiment": "BULLISH",
-        "ai_summary": "Mitsubishi UFJ Financial Group anticipates a downward move in short-dated sovereign debt yields by the close of next year. The financial institution projects this decline will occur as the Federal Reserve shifts toward interest rate reductions.",
-        "market_impact": "short-term yields drop",
-        "key_facts": [
-            "MUFG projects the two-year Treasury yield target to be achieved by the end of next year"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 174,
-        "analysis": "MUFG's projection of a two-year yield at 3.75% rests on the explicit premise that the central bank will be forced to lower policy rates. The forecast implies a shift toward monetary easing, though the excerpt does not disclose the specific economic catalysts expected to compel the Fed to act.",
-        "what_to_watch": "",
-        "content": "<p>MUFG&#x27;s projection of a two-year yield at 3.75% rests on the explicit premise that the central bank will be forced to lower policy rates. The forecast implies a shift toward monetary easing, though the excerpt does not disclose the specific economic catalysts expected to compel the Fed to act.</p>",
-        "slug": "mufg-forecasts-us-two-year-treasury-yield-to-decline-to-3-57dcba"
     }
 ]

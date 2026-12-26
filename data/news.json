@@ -1,5 +1,120 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+        "source": "CNBC",
+        "published": "2026-12-26 13:52",
+        "title": "Warren Buffett Estate Holds Near 30% Voting Power in Berkshire Hathaway",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "The Estate of Warren E. Buffett has taken official ownership of Berkshire Hathaway shares. This block represents close to 30% of total shareholder voting power, keeping his children in control for now.",
+        "market_impact": "Neutral for Berkshire",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 145,
+        "analysis": "The central development is the formal transfer of roughly 30% of Berkshire Hathaway's voting power to the Warren E. Buffett Estate. This confirms near-term control by his children, though the snippet does not detail long-term succession structures or asset distribution plans.",
+        "what_to_watch": "",
+        "content": "<p>The central development is the formal transfer of roughly 30% of Berkshire Hathaway&#x27;s voting power to the Warren E. Buffett Estate. This confirms near-term control by his children, though the snippet does not detail long-term succession structures or asset distribution plans.</p>",
+        "tickers": [
+            "BRK.A",
+            "BRK.B"
+        ],
+        "slug": "warren-buffett-estate-holds-near-30-voting-power-in-2a643b"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-26 13:01",
+        "title": "Nvidia and Micron Expected to Drive S&P 500 Earnings Growth for Another Year",
+        "tag": "EARNINGS",
+        "sentiment": "BULLISH",
+        "ai_summary": "S&P 500 profit expansion is currently reliant on the earnings performance of Nvidia and Micron. Projections indicate these two chipmakers will support broad index profit growth for one more year before facing tougher outlooks.",
+        "market_impact": "Bullish for tech",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 108,
+        "analysis": "The core fact is that S&P 500 profit growth remains heavily dependent on earnings contributions from Nvidia and Micron. While this suggests near-term index strength, the text notes that tougher questions will emerge after this one-year window without clarifying the subsequent risks.",
+        "what_to_watch": "",
+        "content": "<p>The core fact is that S&amp;P 500 profit growth remains heavily dependent on earnings contributions from Nvidia and Micron. While this suggests near-term index strength, the text notes that tougher questions will emerge after this one-year window without clarifying the subsequent risks.</p>",
+        "tickers": [
+            "NVDA",
+            "MU"
+        ],
+        "slug": "nvidia-and-micron-expected-to-drive-s-p-500-earnings-growth-9b02f2"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
+        "source": "Bloomberg",
+        "published": "2026-12-26 08:46",
+        "title": "European Natural Gas Storage Drawdowns Slow as Inventories Match 2021 Levels",
+        "tag": "COMMODITIES",
+        "sentiment": "BULLISH",
+        "ai_summary": "The pace of natural gas depletion across European storage buffers moderated this month. Reserves have recovered to 2021 levels after beginning the winter season at a historic low.",
+        "market_impact": "Easing supply concerns",
+        "key_facts": [
+            "Inventories started the winter season at a historic low.",
+            "The depletion rate of natural gas reserves slowed down during this month."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 149,
+        "analysis": "The critical observation is that the depletion rate of European gas stockpiles has slowed enough to bring levels back in line with 2021. This suggests stabilized winter supply conditions, though the snippet does not provide the exact volume of current storage.",
+        "what_to_watch": "",
+        "content": "<p>The critical observation is that the depletion rate of European gas stockpiles has slowed enough to bring levels back in line with 2021. This suggests stabilized winter supply conditions, though the snippet does not provide the exact volume of current storage.</p>",
+        "slug": "european-natural-gas-storage-drawdowns-slow-as-inventories-3d9127"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+        "source": "CNBC",
+        "published": "2026-12-26 06:00",
+        "title": "Syz Group Outlines Ten Surprising Market Scenarios for 2027",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Syz Group published 10 market scenarios envisioned for the year 2027. The hypothetical situations include an artificial intelligence cyberattack on a central bank, UBS relocating to Miami, and weight-loss drugs decreasing demand for packaged foods.",
+        "market_impact": "Negligible market impact",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 147,
+        "analysis": "The scenarios outlined by Syz Group represent hypothetical forecasting rather than realized fundamental events. Consequently, these projections do not provide concrete evidence of operational changes for entities like UBS or packaged-food producers.",
+        "what_to_watch": "",
+        "content": "<p>The scenarios outlined by Syz Group represent hypothetical forecasting rather than realized fundamental events. Consequently, these projections do not provide concrete evidence of operational changes for entities like UBS or packaged-food producers.</p>",
+        "slug": "syz-group-outlines-ten-surprising-market-scenarios-for-2027-ebabce"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
+        "source": "Bloomberg",
+        "published": "2026-12-26 04:13",
+        "title": "China Intends to Regulate Solar and Lithium Battery Production Capacity",
+        "tag": "COMMODITIES",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Chinese authorities plan to implement capacity controls across the solar and lithium-battery sectors next year. The regulatory measures aim to curb disorderly and irrational competition among domestic manufacturers.",
+        "market_impact": "Capacity curbs ahead",
+        "key_facts": [
+            "The regulations target lithium-battery and solar output capacity.",
+            "The stated purpose of the plan is tackling disorderly and irrational competition."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 167,
+        "analysis": "The main takeaway is China's plan to directly regulate production capacity in solar and battery manufacturing starting next year. This could constrain supply growth in those sectors, though the text leaves specific regulatory mechanisms and production quotas undefined.",
+        "what_to_watch": "",
+        "content": "<p>The main takeaway is China&#x27;s plan to directly regulate production capacity in solar and battery manufacturing starting next year. This could constrain supply growth in those sectors, though the text leaves specific regulatory mechanisms and production quotas undefined.</p>",
+        "slug": "china-intends-to-regulate-solar-and-lithium-battery-11e1f6"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
         "source": "Bloomberg",
         "published": "2026-12-26 00:01",
@@ -443,115 +558,5 @@
         "what_to_watch": "",
         "content": "<p>The project serves as a clear benchmark for regulatory compromises between resource extraction and environmental pledges. How authorities resolve these tensions could affect future North Sea offshore permits, though no concrete regulatory actions are specified.</p>",
         "slug": "britain-s-rosebank-oil-field-tests-economic-and-climate-4713f1"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
-        "source": "CNBC",
-        "published": "2026-12-24 06:00",
-        "title": "Experts Anticipate Worsening AI Cyber Threats in 2027",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "Threat actors used machine intelligence to accelerate their operations throughout 2026. Specialists now caution that defense systems will likely face an even more severe trial in 2027.",
-        "market_impact": "Heightened security pressure",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts",
-            "analysis_not_specific_enough_to_source"
-        ],
-        "source_description_chars": 94,
-        "analysis": "The primary takeaway is the forecasted escalation of artificial intelligence-driven breach severity heading into 2027. This may pressure technology security budgets, but the report does not detail specific vulnerabilities or potential financial losses.",
-        "what_to_watch": "",
-        "content": "<p>The primary takeaway is the forecasted escalation of artificial intelligence-driven breach severity heading into 2027. This may pressure technology security budgets, but the report does not detail specific vulnerabilities or potential financial losses.</p>",
-        "slug": "experts-anticipate-worsening-ai-cyber-threats-in-2027-6e6d2e"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-two-year-bond-auction-demand-in-line-with-12-month-average",
-        "source": "Bloomberg",
-        "published": "2026-12-24 03:41",
-        "title": "Higher Yields Support Steady Demand at Japan's Two-Year Bond Auction",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Japan held an auction for two-year government debt on Thursday that concluded without disruption. Buyer interest was underpinned by relatively elevated yields, matching the 12-month average for these offerings.",
-        "market_impact": "Stable Bond Demand",
-        "key_facts": [
-            "The two-year bond auction was held on Thursday",
-            "Demand was roughly in line with the 12-month average",
-            "Higher yields helped underpin buying interest among investors"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 172,
-        "analysis": "Yield levels on Japanese short-term debt were sufficiently high to keep auction demand aligned with historical averages. Steady absorption indicates ongoing investor participation in Japanese sovereign paper, though the snippet does not reveal the final yield or bid-to-cover ratio.",
-        "what_to_watch": "",
-        "content": "<p>Yield levels on Japanese short-term debt were sufficiently high to keep auction demand aligned with historical averages. Steady absorption indicates ongoing investor participation in Japanese sovereign paper, though the snippet does not reveal the final yield or bid-to-cover ratio.</p>",
-        "slug": "higher-yields-support-steady-demand-at-japan-s-two-year-914b74"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
-        "source": "Bloomberg",
-        "published": "2026-12-24 03:02",
-        "title": "Rare-Earth Shares Recover on Trump Pledge to Sign Chip Restrictions",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Shares of rare-earth producers rebounded from steep declines following statements by President Donald Trump. He confirmed his intent to sign legislation that enacts fresh curbs on advanced semiconductor shipments.",
-        "market_impact": "Rare earth rebound",
-        "key_facts": [
-            "The underlying legislation specifically targets advanced chip exports.",
-            "The rebound reversed steep earlier losses in the rare-earth sector."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 216,
-        "analysis": "The critical development is Trump's commitment to sign chip export restrictions, which sparked renewed fears of Chinese trade retaliation. This regulatory move may support rare-earth equities due to supply-restriction concerns, although specific counter-measures are not established.",
-        "what_to_watch": "",
-        "content": "<p>The critical development is Trump&#x27;s commitment to sign chip export restrictions, which sparked renewed fears of Chinese trade retaliation. This regulatory move may support rare-earth equities due to supply-restriction concerns, although specific counter-measures are not established.</p>",
-        "slug": "rare-earth-shares-recover-on-trump-pledge-to-sign-chip-7d74b9"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-24 02:52",
-        "title": "Sam Altman Advocates Federal Agency to Restrict AI Intelligence Levels",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "OpenAI CEO Sam Altman issued a warning that artificial intelligence is becoming more capable than humans. In response, he proposed creating a federal oversight body to impose regulatory caps on machine intelligence.",
-        "market_impact": "Potential Tech Regulation",
-        "key_facts": [
-            "Sam Altman proposed a federal agency to limit AI capability relative to human intelligence",
-            "The proposal was presented as a new Congress prepares to take office"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 172,
-        "analysis": "Altman is directly lobbying incoming lawmakers to establish dedicated federal guardrails for advanced models. Increased regulation could alter the development path for frontier AI firms, though the snippet does not clarify whether Congress will advance the proposal.",
-        "what_to_watch": "",
-        "content": "<p>Altman is directly lobbying incoming lawmakers to establish dedicated federal guardrails for advanced models. Increased regulation could alter the development path for frontier AI firms, though the snippet does not clarify whether Congress will advance the proposal.</p>",
-        "slug": "sam-altman-advocates-federal-agency-to-restrict-ai-56eddc"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-24/gold-holds-gain-as-inflation-data-offers-clues-to-fed-rate-path",
-        "source": "Bloomberg",
-        "published": "2026-12-24 00:06",
-        "title": "Gold Prices Fluctuate Following November US Consumer Spending Increase",
-        "tag": "COMMODITIES",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Gold prices saw choppy trading as investors reconsidered the path of Federal Reserve interest-rate policy. The market action followed the release of data showing a pickup in United States consumer spending during November.",
-        "market_impact": "Choppy Gold Trading",
-        "key_facts": [
-            "Gold prices wavered during trading",
-            "U.S. consumer spending increased in November",
-            "Traders reassessed Federal Reserve interest-rate expectations following the data"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 123,
-        "analysis": "Stronger consumer spending in November introduces fresh uncertainty into trader expectations for future Federal Reserve rate cuts. Higher borrowing costs typically diminish the appeal of non-yielding assets, but the text does not quantify the spending gain or gold's net price move.",
-        "what_to_watch": "",
-        "content": "<p>Stronger consumer spending in November introduces fresh uncertainty into trader expectations for future Federal Reserve rate cuts. Higher borrowing costs typically diminish the appeal of non-yielding assets, but the text does not quantify the spending gain or gold&#x27;s net price move.</p>",
-        "slug": "gold-prices-fluctuate-following-november-us-consumer-425e86"
     }
 ]

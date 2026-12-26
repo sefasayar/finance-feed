@@ -1,5 +1,27 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
+        "source": "Bloomberg",
+        "published": "2026-12-26 00:01",
+        "title": "UK Shoppers Focus on Everyday Essentials in Boxing Day Sales Amid Squeeze",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "Consumers in the UK are utilizing post-Christmas discount events to purchase basic necessities rather than luxury goods. Persistent cost-of-living constraints continue to reshape major traditional retail occasions.",
+        "market_impact": "Weighs on retail",
+        "key_facts": [
+            "The ongoing cost-of-living squeeze is actively reshaping one of the year's largest shopping events."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 212,
+        "analysis": "The most decision-relevant fact is the diversion of consumer spending away from expensive goods toward everyday necessities. This trend points to sustained weakness for discretionary retail sectors, although the report does not provide specific sales figures or identify individual company performances.",
+        "what_to_watch": "",
+        "content": "<p>The most decision-relevant fact is the diversion of consumer spending away from expensive goods toward everyday necessities. This trend points to sustained weakness for discretionary retail sectors, although the report does not provide specific sales figures or identify individual company performances.</p>",
+        "slug": "uk-shoppers-focus-on-everyday-essentials-in-boxing-day-1c9424"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
         "source": "CNBC",
         "published": "2026-12-25 12:00",
@@ -531,26 +553,5 @@
         "what_to_watch": "",
         "content": "<p>Stronger consumer spending in November introduces fresh uncertainty into trader expectations for future Federal Reserve rate cuts. Higher borrowing costs typically diminish the appeal of non-yielding assets, but the text does not quantify the spending gain or gold&#x27;s net price move.</p>",
         "slug": "gold-prices-fluctuate-following-november-us-consumer-425e86"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
-        "source": "Bloomberg",
-        "published": "2026-12-23 23:10",
-        "title": "Crude Oil Prices Fluctuate Despite Ongoing Maritime Attacks by Iran",
-        "tag": "COMMODITIES",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Crude oil prices showed choppy trading on December 24 despite persistent aggression against commercial vessels by Iran. Physical deliveries of crude through the Strait of Hormuz have continued largely uninterrupted.",
-        "market_impact": "Crude prices waver",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 131,
-        "analysis": "The key detail is that Iranian strikes on shipping have failed to materially disrupt oil transit through the Strait of Hormuz. Because physical supplies remain stable, immediate geopolitical risk premiums appear constrained, though the snippet does not detail price levels.",
-        "what_to_watch": "",
-        "content": "<p>The key detail is that Iranian strikes on shipping have failed to materially disrupt oil transit through the Strait of Hormuz. Because physical supplies remain stable, immediate geopolitical risk premiums appear constrained, though the snippet does not detail price levels.</p>",
-        "slug": "crude-oil-prices-fluctuate-despite-ongoing-maritime-attacks-c314f3"
     }
 ]

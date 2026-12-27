@@ -1,5 +1,25 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
+        "source": "Bloomberg",
+        "published": "2026-12-26 23:56",
+        "title": "Colombia's President Plans 40% Reduction in Bureaucratic Spending",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "President Abelardo de la Espriella notified ministers of the planned cost reductions. The measure follows the formal approval of his economic rescue package earlier this month.",
+        "market_impact": "Fiscal policy tightening",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 198,
+        "analysis": "The primary fact is the target to cut bureaucratic costs by 40% following the recent economic rescue package approval. This measure could affect government operational spending, but the snippet does not establish a timeline for implementation or specific departmental cuts.",
+        "what_to_watch": "",
+        "content": "<p>The primary fact is the target to cut bureaucratic costs by 40% following the recent economic rescue package approval. This measure could affect government operational spending, but the snippet does not establish a timeline for implementation or specific departmental cuts.</p>",
+        "slug": "colombia-s-president-plans-40-reduction-in-bureaucratic-729776"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
         "source": "CNBC",
         "published": "2026-12-26 13:52",
@@ -25,6 +45,26 @@
         "slug": "warren-buffett-estate-holds-near-30-voting-power-in-2a643b"
     },
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+        "source": "Bloomberg",
+        "published": "2026-12-26 13:49",
+        "title": "Russian LNG Tankers Race to EU Ports Ahead of Seaborne Supply Ban",
+        "tag": "COMMODITIES",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Vessels carrying Russian liquefied natural gas are seeking to reach European Union ports before New Year's Eve. The deliveries come as the bloc prepares to implement a prohibition on maritime shipments from the nation.",
+        "market_impact": "LNG flows accelerate",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 175,
+        "analysis": "The most critical detail is the impending European Union ban on seaborne Russian fuel that tankers are trying to beat before New Year's Eve. This could temporarily alter European gas arrivals, though the report does not establish the volume of fuel at sea or the exact timing of the restriction.",
+        "what_to_watch": "",
+        "content": "<p>The most critical detail is the impending European Union ban on seaborne Russian fuel that tankers are trying to beat before New Year&#x27;s Eve. This could temporarily alter European gas arrivals, though the report does not establish the volume of fuel at sea or the exact timing of the restriction.</p>",
+        "slug": "russian-lng-tankers-race-to-eu-ports-ahead-of-seaborne-524f57"
+    },
+    {
         "original_link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "published": "2026-12-26 13:01",
@@ -48,6 +88,26 @@
             "MU"
         ],
         "slug": "nvidia-and-micron-expected-to-drive-s-p-500-earnings-growth-9b02f2"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
+        "source": "Bloomberg",
+        "published": "2026-12-26 12:50",
+        "title": "Petroecuador Halts Operations at Key Refinery Following El Nino Floods",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "Work at Ecuador's largest oil refinery stopped on Friday following severe flooding linked to El Nino. In a statement posted on X, the company confirmed that emergency protocols have been initiated.",
+        "market_impact": "Refinery operations halted",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 186,
+        "analysis": "The key decision-relevant fact is the full suspension of operations and activation of emergency protocols at Ecuador's top oil refinery. This disruption may reduce domestic fuel processing capacity, though the snippet does not establish the extent of physical damage or an expected restart date.",
+        "what_to_watch": "",
+        "content": "<p>The key decision-relevant fact is the full suspension of operations and activation of emergency protocols at Ecuador&#x27;s top oil refinery. This disruption may reduce domestic fuel processing capacity, though the snippet does not establish the extent of physical damage or an expected restart date.</p>",
+        "slug": "petroecuador-halts-operations-at-key-refinery-following-el-fcf12e"
     },
     {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
@@ -492,71 +552,5 @@
         "what_to_watch": "",
         "content": "<p>The town is leveraging a specific seasonal theme to drive year-round commercial activity. The snippet does not provide data on current tourism revenue or the specific strategies being used to extend the season.</p>",
         "slug": "frankenmuth-michigan-aims-for-year-round-tourism-growth-e83782"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-24/stocks-pare-gains-after-final-inflation-print-of-the-year",
-        "source": "Bloomberg",
-        "published": "2026-12-24 14:38",
-        "title": "Stocks Ease Following Final Inflation Data of the Year",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "Stock market gains moderated following the release of the final inflation report for the year. The report serves as a key data point for investors and market participants.",
-        "market_impact": "Market volatility",
-        "key_facts": [
-            "The report is the last inflation print of the year."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 270,
-        "analysis": "The inflation print is the final economic indicator of its kind for the calendar year. The snippet does not provide the specific figures from the report or their variance from market expectations.",
-        "what_to_watch": "",
-        "content": "<p>The inflation print is the final economic indicator of its kind for the calendar year. The snippet does not provide the specific figures from the report or their variance from market expectations.</p>",
-        "slug": "stocks-ease-following-final-inflation-data-of-the-year-1edbf3"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-24 13:15",
-        "title": "Investor Strategy Amid Market Volatility",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "An investor discusses their approach to buying stocks during periods of high market volatility. The strategy involves monitoring the VIX index for specific threshold triggers.",
-        "market_impact": "Market sentiment",
-        "key_facts": [
-            "The author acknowledges warning signs of further downside."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 102,
-        "analysis": "The strategy relies on the VIX index exceeding 30 as a signal for potential entry. The text does not establish the effectiveness of this strategy or provide a timeline for market recovery.",
-        "what_to_watch": "",
-        "content": "<p>The strategy relies on the VIX index exceeding 30 as a signal for potential entry. The text does not establish the effectiveness of this strategy or provide a timeline for market recovery.</p>",
-        "slug": "investor-strategy-amid-market-volatility-8017b1"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-        "source": "CNBC",
-        "published": "2026-12-24 06:07",
-        "title": "Britain's Rosebank Oil Field Tests Economic and Climate Priorities",
-        "tag": "COMMODITIES",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The Rosebank project located in the North Sea has sparked controversy regarding energy supply. It represents a broader conflict governments face when balancing economic development against climate goals.",
-        "market_impact": "Energy policy uncertainty",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 112,
-        "analysis": "The project serves as a clear benchmark for regulatory compromises between resource extraction and environmental pledges. How authorities resolve these tensions could affect future North Sea offshore permits, though no concrete regulatory actions are specified.",
-        "what_to_watch": "",
-        "content": "<p>The project serves as a clear benchmark for regulatory compromises between resource extraction and environmental pledges. How authorities resolve these tensions could affect future North Sea offshore permits, though no concrete regulatory actions are specified.</p>",
-        "slug": "britain-s-rosebank-oil-field-tests-economic-and-climate-4713f1"
     }
 ]

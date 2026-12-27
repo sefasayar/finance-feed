@@ -1,5 +1,110 @@
 [
     {
+        "original_link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-27 15:25",
+        "title": "Historical Trends Suggest 74.1% Odds of Market Rise in 2027",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Long-term market statistics suggest a 74.1% historical probability of equities advancing in 2027. The analysis notes that traders frequently misapply the gambler's fallacy when evaluating multi-year market probabilities.",
+        "market_impact": "Positive equity tone",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 93,
+        "analysis": "The most notable fact is the 74.1% statistical likelihood of market gains projected for 2027. This probability may support broader equity optimism, but the text does not establish any underlying economic or earnings fundamentals.",
+        "what_to_watch": "",
+        "content": "<p>The most notable fact is the 74.1% statistical likelihood of market gains projected for 2027. This probability may support broader equity optimism, but the text does not establish any underlying economic or earnings fundamentals.</p>",
+        "slug": "historical-trends-suggest-74-1-odds-of-market-rise-in-2027-26e124"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-27/chatgpt-s-memory-feature-raises-privacy-concerns-video",
+        "source": "Bloomberg",
+        "published": "2026-12-27 14:52",
+        "title": "ChatGPT Memory System Sparks Scrutiny Over Personal Data Storage",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "Reporting indicates that ChatGPT's memory functionality stores sensitive personal details including health histories and personal relationships. The retention of this data has sparked questions surrounding user awareness, data security, and privacy safeguards.",
+        "market_impact": "AI privacy scrutiny",
+        "key_facts": [
+            "The stored data carries potential implications for commercial advertising and formal legal proceedings.",
+            "Concerns have been raised regarding the risk of unauthorized disclosure of the retained information."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 574,
+        "analysis": "The core issue is that ChatGPT retains highly sensitive health and relationship information without clear user comprehension of the collection process. This scrutiny could lead to heightened compliance costs or legal risks for generative AI systems, though the snippet does not cite any formal regulatory filings or penalties.",
+        "what_to_watch": "",
+        "content": "<p>The core issue is that ChatGPT retains highly sensitive health and relationship information without clear user comprehension of the collection process. This scrutiny could lead to heightened compliance costs or legal risks for generative AI systems, though the snippet does not cite any formal regulatory filings or penalties.</p>",
+        "slug": "chatgpt-memory-system-sparks-scrutiny-over-personal-data-02de2a"
+    },
+    {
+        "original_link": "https://www.cnbc.com/investingclub/2026/12/27/santa-claus-rally-hopes-collide-with-chip-export-concerns-how-were-positioning-our-portfolio.html",
+        "source": "CNBC",
+        "published": "2026-12-27 14:17",
+        "title": "Export Concerns for Chips Challenge Year-End Market Rally",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Investors are weighing seasonal rally hopes against emerging friction surrounding semiconductor export restrictions. Portfolio managers are responding by seeking investment alternatives outside of the technology sector.",
+        "market_impact": "Tech sector caution",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 107,
+        "analysis": "The critical fact is that semiconductor export concerns are complicating Wall Street's expectations for a seasonal year-end advance. This development may prompt defensive rotation out of chipmakers, but the text does not identify specific companies or trade measures.",
+        "what_to_watch": "",
+        "content": "<p>The critical fact is that semiconductor export concerns are complicating Wall Street&#x27;s expectations for a seasonal year-end advance. This development may prompt defensive rotation out of chipmakers, but the text does not identify specific companies or trade measures.</p>",
+        "slug": "export-concerns-for-chips-challenge-year-end-market-rally-359813"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/wall-streets-big-year-end-worry-will-santa-skip-town-for-the-4th-year-in-a-row-341b81b7?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-27 14:00",
+        "title": "Investors Question Whether Year-End Rally Will Falter Again",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Traders are contemplating whether equities will fail to achieve a seasonal year-end rally for a fourth straight period. The traditional Santa Claus rally has served as a widely followed seasonal phenomenon across financial markets for decades.",
+        "market_impact": "Seasonal sentiment watch",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 126,
+        "analysis": "The central detail is the risk that the market could miss its traditional year-end seasonal gain for the fourth consecutive time. A fourth annual absence could weaken seasonal bullish sentiment, but the snippet does not provide performance metrics or trading drivers.",
+        "what_to_watch": "",
+        "content": "<p>The central detail is the risk that the market could miss its traditional year-end seasonal gain for the fourth consecutive time. A fourth annual absence could weaken seasonal bullish sentiment, but the snippet does not provide performance metrics or trading drivers.</p>",
+        "slug": "investors-question-whether-year-end-rally-will-falter-again-658d7a"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-27 13:15",
+        "title": "Oil and Gold Industries Face Elevated Crash Risks in New Research",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "A new research report identifies the oil and gold sectors as especially vulnerable to a severe decline. Concurrently, the findings indicate that a widespread crash across the general stock market is less of an immediate concern.",
+        "market_impact": "Commodity sector pressure",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 92,
+        "analysis": "The research singles out oil and gold markets as showing elevated downside vulnerability compared with broader equities. This suggests downside risks for commodity-focused funds and producers, but the snippet does not disclose the specific research criteria or metrics used.",
+        "what_to_watch": "",
+        "content": "<p>The research singles out oil and gold markets as showing elevated downside vulnerability compared with broader equities. This suggests downside risks for commodity-focused funds and producers, but the snippet does not disclose the specific research criteria or metrics used.</p>",
+        "slug": "oil-and-gold-industries-face-elevated-crash-risks-in-new-fa68fb"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
         "source": "Bloomberg",
         "published": "2026-12-27 08:19",
@@ -439,112 +544,5 @@
         "what_to_watch": "",
         "content": "<p>The requirement of $332 billion in new mine investment highlights the vast capital needed to avert 2050 shortages. Depressed prices at one-year lows may deter near-term mining investments, but the snippet does not establish which specific producers are affected.</p>",
         "slug": "copper-faces-future-supply-gap-as-recent-prices-weaken-3db8d5"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-        "source": "CNBC",
-        "published": "2026-12-25 00:22",
-        "title": "Trump Family Crypto Venture Faces Emirati Stake Divestment",
-        "tag": "CRYPTO",
-        "sentiment": "BEARISH",
-        "ai_summary": "According to a source, an investor has surrendered their interest in the proposed crypto banking venture. This move coincides with an upcoming Democratic inquiry into ties between UAE capital and subsequent U.S. policy decisions.",
-        "market_impact": "crypto project headwinds",
-        "key_facts": [
-            "The stake being given up constitutes 49% of the crypto bank.",
-            "The targeted entity is named World Liberty Financial."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 150,
-        "analysis": "The pending congressional probe into UAE financial ties prompted the divestment of the 49% stake. This may impede the development of World Liberty Financial, although the snippet does not establish whether other investors will replace the capital.",
-        "what_to_watch": "Democratic investigation into the UAE investment in World Liberty Financial.",
-        "content": "<p>The pending congressional probe into UAE financial ties prompted the divestment of the 49% stake. This may impede the development of World Liberty Financial, although the snippet does not establish whether other investors will replace the capital.</p><p><strong>What to watch:</strong> Democratic investigation into the UAE investment in World Liberty Financial.</p>",
-        "slug": "trump-family-crypto-venture-faces-emirati-stake-divestment-29484b"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-25/japan-to-cut-2-year-sales-boost-retail-bonds-for-fiscal-2027",
-        "source": "Bloomberg",
-        "published": "2026-12-25 00:22",
-        "title": "Japan Plans Debt Issuance Shift for Next Fiscal Year",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The Ministry of Finance has prepared a borrowing strategy that will decrease sales of two-year government debt. Concurrently, the government intends to expand the distribution of discount bills.",
-        "market_impact": "JGB supply shift",
-        "key_facts": [
-            "The finance ministry plans to ramp up bond sales aimed at retail investors."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 179,
-        "analysis": "The finance ministry plan directly reduces two-year bond issuance while boosting discount bills and retail debt from April. This reallocation may alter yield dynamics at the short end of the Japanese curve, but the text does not establish the planned yen volumes.",
-        "what_to_watch": "Implementation of the debt plan in the fiscal year starting in April.",
-        "content": "<p>The finance ministry plan directly reduces two-year bond issuance while boosting discount bills and retail debt from April. This reallocation may alter yield dynamics at the short end of the Japanese curve, but the text does not establish the planned yen volumes.</p><p><strong>What to watch:</strong> Implementation of the debt plan in the fiscal year starting in April.</p>",
-        "slug": "japan-plans-debt-issuance-shift-for-next-fiscal-year-709ba1"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-24/japan-stock-foreign-inflows-set-for-13-year-high-in-2026",
-        "source": "Bloomberg",
-        "published": "2026-12-24 23:31",
-        "title": "Overseas Demand for Japanese Stocks Poised for Multi-Year Peak",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "Non-resident investors are on track to record their strongest Japanese equity purchases in over a decade. Analysts believe this capital influx will carry over into the next annual period.",
-        "market_impact": "Japanese equity inflows",
-        "key_facts": [
-            "Strategists expect inflows to be supported as the global AI rally loses momentum."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 190,
-        "analysis": "Foreign equity purchases are reaching their highest levels since 2013 as appetite shifts amid waning AI enthusiasm. This could support Japanese stock valuations, though the snippet does not establish the total monetary value of these inflows.",
-        "what_to_watch": "",
-        "content": "<p>Foreign equity purchases are reaching their highest levels since 2013 as appetite shifts amid waning AI enthusiasm. This could support Japanese stock valuations, though the snippet does not establish the total monetary value of these inflows.</p>",
-        "slug": "overseas-demand-for-japanese-stocks-poised-for-multi-year-3e3c8a"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
-        "source": "Bloomberg",
-        "published": "2026-12-24 22:48",
-        "title": "Mexico Authorizes Clean Power Projects Under Private Partnerships",
-        "tag": "COMMODITIES",
-        "sentiment": "BULLISH",
-        "ai_summary": "The country's state utility, Comision Federal de Electricidad, authorized a slate of new energy projects to diversify supply. The move is intended to inject additional clean power generation into the national system.",
-        "market_impact": "clean power expansion",
-        "key_facts": [
-            "A total of 46 renewable energy projects received formal approval.",
-            "The clean energy generation is being added to relieve a strained power grid."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 245,
-        "analysis": "Comision Federal de Electricidad approved 46 renewable projects to introduce clean power onto Mexico's strained transmission infrastructure. This could improve grid stability, though the snippet does not establish the construction timelines or costs for the projects.",
-        "what_to_watch": "",
-        "content": "<p>Comision Federal de Electricidad approved 46 renewable projects to introduce clean power onto Mexico&#x27;s strained transmission infrastructure. This could improve grid stability, though the snippet does not establish the construction timelines or costs for the projects.</p>",
-        "slug": "mexico-authorizes-clean-power-projects-under-private-00539f"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video-my1zl6as",
-        "source": "Bloomberg",
-        "published": "2026-12-24 20:00",
-        "title": "Wall Street Gains on Christmas Eve as Chip Export Bill Advances",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "U.S. equity markets finished higher on Christmas Eve while crude oil and diesel prices retreated. Concurrently, the United States signaled plans to enact semiconductor export restrictions amid a trade truce with China.",
-        "market_impact": "Equities up, crude soft",
-        "key_facts": [
-            "Severe rain and high winds triggered flight ground stops on the East Coast.",
-            "Ukraine reported a quiet start to a Christmas ceasefire despite some violations."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 352,
-        "analysis": "The most significant market driver is the advancement of the U.S. chip export bill alongside softening crude and diesel prices. While equities gained, the chip legislation could influence semiconductor trade, but full details of the policy remain unspecified.",
-        "what_to_watch": "",
-        "content": "<p>The most significant market driver is the advancement of the U.S. chip export bill alongside softening crude and diesel prices. While equities gained, the chip legislation could influence semiconductor trade, but full details of the policy remain unspecified.</p>",
-        "slug": "wall-street-gains-on-christmas-eve-as-chip-export-bill-8f266d"
     }
 ]

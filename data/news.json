@@ -1,5 +1,49 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+        "source": "CNBC",
+        "published": "2026-12-27 22:58",
+        "title": "Trump to Let Chip Export Control Legislation Take Effect Unsigned",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "A measure imposing export controls on chips will take effect without an executive signature or presidential veto. The legislation automatically becomes law if the president takes no formal action within 10 days of receiving it.",
+        "market_impact": "Chip sector headwind",
+        "key_facts": [
+            "The bill automatically enacts into law if unsigned or unvetoed within 10 days of receipt.",
+            "The pending legislation focuses on chip export controls."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 138,
+        "analysis": "The central fact is that pending chip export legislation will be allowed to pass into law without a presidential veto. This development could restrict international business for semiconductor firms, although the snippet does not detail the exact measures or specify which companies are affected.",
+        "what_to_watch": "The conclusion of the 10-day window following Trump's receipt of the legislation.",
+        "content": "<p>The central fact is that pending chip export legislation will be allowed to pass into law without a presidential veto. This development could restrict international business for semiconductor firms, although the snippet does not detail the exact measures or specify which companies are affected.</p><p><strong>What to watch:</strong> The conclusion of the 10-day window following Trump&#x27;s receipt of the legislation.</p>",
+        "slug": "trump-to-let-chip-export-control-legislation-take-effect-10510f"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
+        "source": "Bloomberg",
+        "published": "2026-12-27 22:04",
+        "title": "Asian Equities Face Cautious Open as Bitcoin Nears $50,000",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Investors in Asia adopted a cautious stance during a holiday-shortened trading week due to new US chip export curbs against China. At the same time, Bitcoin gained value and approached the $50,000 mark.",
+        "market_impact": "Mixed market sentiment",
+        "key_facts": [
+            "Trading is opening under the constraints of a holiday-shortened week.",
+            "Bitcoin climbed toward the $50,000 price point."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 222,
+        "analysis": "The most critical detail is that regional equities are facing pressure from tighter US restrictions on semiconductor sales to China. These regulatory curbs could weigh on technology equities, though the text does not identify specific firms or measure the extent of the restrictions.",
+        "what_to_watch": "",
+        "content": "<p>The most critical detail is that regional equities are facing pressure from tighter US restrictions on semiconductor sales to China. These regulatory curbs could weigh on technology equities, though the text does not identify specific firms or measure the extent of the restrictions.</p>",
+        "slug": "asian-equities-face-cautious-open-as-bitcoin-nears-50-000-c20741"
+    },
+    {
         "original_link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "published": "2026-12-27 15:25",
@@ -497,52 +541,5 @@
             "MCD"
         ],
         "slug": "danny-meyer-discusses-fast-food-design-principles-b53f80"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-25/danny-meyer-on-how-shake-shack-saved-eleven-madison-park",
-        "source": "Bloomberg",
-        "published": "2026-12-25 10:20",
-        "title": "Danny Meyer Recounts Shake Shack's Role in Supporting Eleven Madison Park",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Danny Meyer explained how the success of Shake Shack provided financial support to Eleven Madison Park during a difficult period. He previously owned the fine dining establishment before it gained international recognition.",
-        "market_impact": "Minimal",
-        "key_facts": [
-            "Eleven Madison Park was previously included in The World's 50 Best Restaurants list.",
-            "Danny Meyer is the former owner of Eleven Madison Park."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 400,
-        "analysis": "The story provides historical context regarding the relationship between the two restaurant entities under Meyer's past ownership. It does not offer information on current business operations or financial health.",
-        "what_to_watch": "",
-        "content": "<p>The story provides historical context regarding the relationship between the two restaurant entities under Meyer&#x27;s past ownership. It does not offer information on current business operations or financial health.</p>",
-        "tickers": [
-            "SHAK"
-        ],
-        "slug": "danny-meyer-recounts-shake-shack-s-role-in-supporting-b014c6"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-        "source": "CNBC",
-        "published": "2026-12-25 02:26",
-        "title": "Copper Faces Future Supply Gap as Recent Prices Weaken",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "Prices for the metal fell to a one-year low in mid-December. Addressing the anticipated production shortage will require extensive development of new extraction operations.",
-        "market_impact": "copper supply deficit",
-        "key_facts": [
-            "A total of $332 billion in new mine investment is required to close the gap.",
-            "The projected supply shortfall is estimated through 2050."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 129,
-        "analysis": "The requirement of $332 billion in new mine investment highlights the vast capital needed to avert 2050 shortages. Depressed prices at one-year lows may deter near-term mining investments, but the snippet does not establish which specific producers are affected.",
-        "what_to_watch": "",
-        "content": "<p>The requirement of $332 billion in new mine investment highlights the vast capital needed to avert 2050 shortages. Depressed prices at one-year lows may deter near-term mining investments, but the snippet does not establish which specific producers are affected.</p>",
-        "slug": "copper-faces-future-supply-gap-as-recent-prices-weaken-3db8d5"
     }
 ]

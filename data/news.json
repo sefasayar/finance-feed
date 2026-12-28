@@ -1,5 +1,140 @@
 [
     {
+        "original_link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-28 18:13",
+        "title": "Export controls on AI chips impact tech and commodities",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "New export restrictions on AI technology have caused shifts in market sentiment for specific sectors. Optical stocks are declining while rare earth stocks are seeing gains.",
+        "market_impact": "Sector rotation",
+        "key_facts": [
+            "Optical stocks are experiencing a decline",
+            "Rare earth stocks are rallying"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 160,
+        "analysis": "The market reaction is driven by concerns over potential Chinese retaliation against U.S. export policies. The snippet does not confirm whether China has officially announced retaliatory measures.",
+        "what_to_watch": "",
+        "content": "<p>The market reaction is driven by concerns over potential Chinese retaliation against U.S. export policies. The snippet does not confirm whether China has officially announced retaliatory measures.</p>",
+        "slug": "export-controls-on-ai-chips-impact-tech-and-commodities-39a1b6"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-28/operational-questions-emerge-on-cuba-strike-video",
+        "source": "Bloomberg",
+        "published": "2026-12-28 17:42",
+        "title": "Operational concerns follow U.S. strike in Cuba",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "The U.S. military targeted a Cuban naval shipyard allegedly producing attack drones. General Wesley Clark noted that while relations are strained, there is no evidence of an imminent threat.",
+        "market_impact": "Geopolitical risk",
+        "key_facts": [
+            "The target was a naval shipyard",
+            "The facility was allegedly producing attack drones"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 402,
+        "analysis": "The strike represents an escalation in U.S. efforts to weaken the Cuban regime. The snippet does not confirm the extent of damage to the shipyard or the impact on regional stability.",
+        "what_to_watch": "",
+        "content": "<p>The strike represents an escalation in U.S. efforts to weaken the Cuban regime. The snippet does not confirm the extent of damage to the shipyard or the impact on regional stability.</p>",
+        "slug": "operational-concerns-follow-u-s-strike-in-cuba-6e3a32"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-28 17:06",
+        "title": "Social Security benefit changes and funding outlook",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "New terminology for age 62 claims includes warnings about potential benefit reductions. The trust fund is projected to cover only 78% of standard benefits by late 2032.",
+        "market_impact": "Long-term fiscal concern",
+        "key_facts": [
+            "Age 62 claims may result in a 45% reduction for life",
+            "The trust fund faces a payout limit in 2032"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 109,
+        "analysis": "The projected funding shortfall in 2032 highlights potential future constraints on retirement income. The snippet does not provide details on legislative plans to address the trust fund status.",
+        "what_to_watch": "",
+        "content": "<p>The projected funding shortfall in 2032 highlights potential future constraints on retirement income. The snippet does not provide details on legislative plans to address the trust fund status.</p>",
+        "slug": "social-security-benefit-changes-and-funding-outlook-f21705"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+        "source": "CNBC",
+        "published": "2026-12-28 16:52",
+        "title": "FAA restricts U.S. flights in Cuban airspace",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Commercial flights are being rerouted following a ban on U.S. aircraft in Cuban airspace. American Airlines maintains the highest volume of flights between the two nations.",
+        "market_impact": "Airline operational disruption",
+        "key_facts": [
+            "American Airlines is the largest U.S. carrier serving Cuba",
+            "Flights are currently being rerouted"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 88,
+        "analysis": "The FAA flight ban directly impacts airline route planning and fuel costs. The snippet does not establish the total financial loss or duration of the restriction.",
+        "what_to_watch": "",
+        "content": "<p>The FAA flight ban directly impacts airline route planning and fuel costs. The snippet does not establish the total financial loss or duration of the restriction.</p>",
+        "tickers": [
+            "AAL"
+        ],
+        "slug": "faa-restricts-u-s-flights-in-cuban-airspace-a3c8aa"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-28/us-natural-gas-plunges-by-most-in-10-months-on-warm-forecasts",
+        "source": "Bloomberg",
+        "published": "2026-12-28 14:58",
+        "title": "Natural gas futures drop on warm weather outlook",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "U.S. natural gas futures experienced a 15% decline, marking the largest drop since February. Forecasts indicating warmer weather are cited as the primary driver for the price shift.",
+        "market_impact": "Energy price decline",
+        "key_facts": [
+            "The decline is the largest since early February",
+            "Warmer weather is expected in the coming weeks"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 158,
+        "analysis": "The price drop is directly attributed to weather forecasts reducing expected demand. The snippet does not establish the long-term impact on energy company earnings.",
+        "what_to_watch": "",
+        "content": "<p>The price drop is directly attributed to weather forecasts reducing expected demand. The snippet does not establish the long-term impact on energy company earnings.</p>",
+        "slug": "natural-gas-futures-drop-on-warm-weather-outlook-617336"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+        "source": "CNBC",
+        "published": "2026-12-28 13:00",
+        "title": "Trump proposes 50% tariff on Canadian auto imports",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "The proposed tariff on Canadian vehicles and parts is set for a January 1 deadline. This announcement follows stalled trade negotiations between the two countries.",
+        "market_impact": "Auto sector volatility",
+        "key_facts": [
+            "The proposal was announced via Truth Social",
+            "The deadline was set in August"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 147,
+        "analysis": "The potential tariff increase is linked to a lack of progress in trade talks. The snippet does not quantify the potential impact on automotive supply chains or consumer prices.",
+        "what_to_watch": "January 1 deadline",
+        "content": "<p>The potential tariff increase is linked to a lack of progress in trade talks. The snippet does not quantify the potential impact on automotive supply chains or consumer prices.</p>",
+        "slug": "trump-proposes-50-tariff-on-canadian-auto-imports-11c3f7"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
         "source": "CNBC",
         "published": "2026-12-28 04:04",
@@ -413,137 +548,5 @@
         "what_to_watch": "",
         "content": "<p>The most critical detail is the impending European Union ban on seaborne Russian fuel that tankers are trying to beat before New Year&#x27;s Eve. This could temporarily alter European gas arrivals, though the report does not establish the volume of fuel at sea or the exact timing of the restriction.</p>",
         "slug": "russian-lng-tankers-race-to-eu-ports-ahead-of-seaborne-524f57"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-26 13:01",
-        "title": "Nvidia and Micron Expected to Drive S&P 500 Earnings Growth for Another Year",
-        "tag": "EARNINGS",
-        "sentiment": "BULLISH",
-        "ai_summary": "S&P 500 profit expansion is currently reliant on the earnings performance of Nvidia and Micron. Projections indicate these two chipmakers will support broad index profit growth for one more year before facing tougher outlooks.",
-        "market_impact": "Bullish for tech",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 108,
-        "analysis": "The core fact is that S&P 500 profit growth remains heavily dependent on earnings contributions from Nvidia and Micron. While this suggests near-term index strength, the text notes that tougher questions will emerge after this one-year window without clarifying the subsequent risks.",
-        "what_to_watch": "",
-        "content": "<p>The core fact is that S&amp;P 500 profit growth remains heavily dependent on earnings contributions from Nvidia and Micron. While this suggests near-term index strength, the text notes that tougher questions will emerge after this one-year window without clarifying the subsequent risks.</p>",
-        "tickers": [
-            "NVDA",
-            "MU"
-        ],
-        "slug": "nvidia-and-micron-expected-to-drive-s-p-500-earnings-growth-9b02f2"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
-        "source": "Bloomberg",
-        "published": "2026-12-26 12:50",
-        "title": "Petroecuador Halts Operations at Key Refinery Following El Nino Floods",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "Work at Ecuador's largest oil refinery stopped on Friday following severe flooding linked to El Nino. In a statement posted on X, the company confirmed that emergency protocols have been initiated.",
-        "market_impact": "Refinery operations halted",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 186,
-        "analysis": "The key decision-relevant fact is the full suspension of operations and activation of emergency protocols at Ecuador's top oil refinery. This disruption may reduce domestic fuel processing capacity, though the snippet does not establish the extent of physical damage or an expected restart date.",
-        "what_to_watch": "",
-        "content": "<p>The key decision-relevant fact is the full suspension of operations and activation of emergency protocols at Ecuador&#x27;s top oil refinery. This disruption may reduce domestic fuel processing capacity, though the snippet does not establish the extent of physical damage or an expected restart date.</p>",
-        "slug": "petroecuador-halts-operations-at-key-refinery-following-el-fcf12e"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-26/eu-s-gas-buffer-depletion-slows-with-stocks-back-at-2021-levels",
-        "source": "Bloomberg",
-        "published": "2026-12-26 08:46",
-        "title": "European Natural Gas Storage Drawdowns Slow as Inventories Match 2021 Levels",
-        "tag": "COMMODITIES",
-        "sentiment": "BULLISH",
-        "ai_summary": "The pace of natural gas depletion across European storage buffers moderated this month. Reserves have recovered to 2021 levels after beginning the winter season at a historic low.",
-        "market_impact": "Easing supply concerns",
-        "key_facts": [
-            "Inventories started the winter season at a historic low.",
-            "The depletion rate of natural gas reserves slowed down during this month."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 149,
-        "analysis": "The critical observation is that the depletion rate of European gas stockpiles has slowed enough to bring levels back in line with 2021. This suggests stabilized winter supply conditions, though the snippet does not provide the exact volume of current storage.",
-        "what_to_watch": "",
-        "content": "<p>The critical observation is that the depletion rate of European gas stockpiles has slowed enough to bring levels back in line with 2021. This suggests stabilized winter supply conditions, though the snippet does not provide the exact volume of current storage.</p>",
-        "slug": "european-natural-gas-storage-drawdowns-slow-as-inventories-3d9127"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-        "source": "CNBC",
-        "published": "2026-12-26 06:00",
-        "title": "Syz Group Outlines Ten Surprising Market Scenarios for 2027",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Syz Group published 10 market scenarios envisioned for the year 2027. The hypothetical situations include an artificial intelligence cyberattack on a central bank, UBS relocating to Miami, and weight-loss drugs decreasing demand for packaged foods.",
-        "market_impact": "Negligible market impact",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 147,
-        "analysis": "The scenarios outlined by Syz Group represent hypothetical forecasting rather than realized fundamental events. Consequently, these projections do not provide concrete evidence of operational changes for entities like UBS or packaged-food producers.",
-        "what_to_watch": "",
-        "content": "<p>The scenarios outlined by Syz Group represent hypothetical forecasting rather than realized fundamental events. Consequently, these projections do not provide concrete evidence of operational changes for entities like UBS or packaged-food producers.</p>",
-        "slug": "syz-group-outlines-ten-surprising-market-scenarios-for-2027-ebabce"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
-        "source": "Bloomberg",
-        "published": "2026-12-26 04:13",
-        "title": "China Intends to Regulate Solar and Lithium Battery Production Capacity",
-        "tag": "COMMODITIES",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Chinese authorities plan to implement capacity controls across the solar and lithium-battery sectors next year. The regulatory measures aim to curb disorderly and irrational competition among domestic manufacturers.",
-        "market_impact": "Capacity curbs ahead",
-        "key_facts": [
-            "The regulations target lithium-battery and solar output capacity.",
-            "The stated purpose of the plan is tackling disorderly and irrational competition."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 167,
-        "analysis": "The main takeaway is China's plan to directly regulate production capacity in solar and battery manufacturing starting next year. This could constrain supply growth in those sectors, though the text leaves specific regulatory mechanisms and production quotas undefined.",
-        "what_to_watch": "",
-        "content": "<p>The main takeaway is China&#x27;s plan to directly regulate production capacity in solar and battery manufacturing starting next year. This could constrain supply growth in those sectors, though the text leaves specific regulatory mechanisms and production quotas undefined.</p>",
-        "slug": "china-intends-to-regulate-solar-and-lithium-battery-11e1f6"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
-        "source": "Bloomberg",
-        "published": "2026-12-26 00:01",
-        "title": "UK Shoppers Focus on Everyday Essentials in Boxing Day Sales Amid Squeeze",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "Consumers in the UK are utilizing post-Christmas discount events to purchase basic necessities rather than luxury goods. Persistent cost-of-living constraints continue to reshape major traditional retail occasions.",
-        "market_impact": "Weighs on retail",
-        "key_facts": [
-            "The ongoing cost-of-living squeeze is actively reshaping one of the year's largest shopping events."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 212,
-        "analysis": "The most decision-relevant fact is the diversion of consumer spending away from expensive goods toward everyday necessities. This trend points to sustained weakness for discretionary retail sectors, although the report does not provide specific sales figures or identify individual company performances.",
-        "what_to_watch": "",
-        "content": "<p>The most decision-relevant fact is the diversion of consumer spending away from expensive goods toward everyday necessities. This trend points to sustained weakness for discretionary retail sectors, although the report does not provide specific sales figures or identify individual company performances.</p>",
-        "slug": "uk-shoppers-focus-on-everyday-essentials-in-boxing-day-1c9424"
     }
 ]

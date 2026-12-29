@@ -1,5 +1,31 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-29/subway-wendy-s-outback-steakhouse-franchisees-file-for-bankruptcy-in-2026",
+        "source": "Bloomberg",
+        "published": "2026-12-29 11:30",
+        "title": "Subway and Wendy's Franchisees File for Bankruptcy in 2026",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Franchise operators of chains including Wendy's and Subway have filed for bankruptcy protection across the US in 2026. Mounting operating expenses, debt service costs, and menu discount promotions pushed the owners into insolvency.",
+        "market_impact": "Restaurant margins pressured",
+        "key_facts": [
+            "Franchise operators for Wendy's and Subway have entered bankruptcy across the US.",
+            "Rising expenses, debt servicing costs, and menu promotions led to the bankruptcy filings."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 148,
+        "analysis": "The most decision-relevant fact is that elevated expenses, debt servicing costs, and menu promotions are driving US restaurant franchise operators into bankruptcy. This suggests sustained financial pressure for franchise-reliant restaurant systems, though the snippet does not establish the total number of bankrupt locations.",
+        "what_to_watch": "",
+        "content": "<p>The most decision-relevant fact is that elevated expenses, debt servicing costs, and menu promotions are driving US restaurant franchise operators into bankruptcy. This suggests sustained financial pressure for franchise-reliant restaurant systems, though the snippet does not establish the total number of bankrupt locations.</p>",
+        "tickers": [
+            "WEN"
+        ],
+        "slug": "subway-and-wendy-s-franchisees-file-for-bankruptcy-in-2026-617367"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
         "source": "Bloomberg",
         "published": "2026-12-29 02:14",
@@ -532,26 +558,5 @@
         "what_to_watch": "",
         "content": "<p>The central detail is the risk that the market could miss its traditional year-end seasonal gain for the fourth consecutive time. A fourth annual absence could weaken seasonal bullish sentiment, but the snippet does not provide performance metrics or trading drivers.</p>",
         "slug": "investors-question-whether-year-end-rally-will-falter-again-658d7a"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-27 13:15",
-        "title": "Oil and Gold Industries Face Elevated Crash Risks in New Research",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "A new research report identifies the oil and gold sectors as especially vulnerable to a severe decline. Concurrently, the findings indicate that a widespread crash across the general stock market is less of an immediate concern.",
-        "market_impact": "Commodity sector pressure",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 92,
-        "analysis": "The research singles out oil and gold markets as showing elevated downside vulnerability compared with broader equities. This suggests downside risks for commodity-focused funds and producers, but the snippet does not disclose the specific research criteria or metrics used.",
-        "what_to_watch": "",
-        "content": "<p>The research singles out oil and gold markets as showing elevated downside vulnerability compared with broader equities. This suggests downside risks for commodity-focused funds and producers, but the snippet does not disclose the specific research criteria or metrics used.</p>",
-        "slug": "oil-and-gold-industries-face-elevated-crash-risks-in-new-fa68fb"
     }
 ]

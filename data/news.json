@@ -1,5 +1,161 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
+        "source": "Bloomberg",
+        "published": "2026-12-29 02:14",
+        "title": "Strategists Expect Japan to Delay Yen Support Despite Recent Losses",
+        "tag": "FOREX",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Market analysts anticipate Japanese policymakers will hold off on currency intervention until the yen experiences deeper depreciation. The Japanese currency recently slid close to the valuation thresholds that triggered coordinated intervention over the summer months.",
+        "market_impact": "Yen volatility capped",
+        "key_facts": [
+            "The yen dropped on Monday near levels that previously sparked joint Japanese and U.S. intervention",
+            "Strategists assess that policymakers will wait for further declines prior to acting"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 254,
+        "analysis": "The prominent fact is the assessment that authorities will tolerate further currency depreciation before utilizing foreign exchange reserves. This suggests near-term leeway for the yen to trade lower, though strategists' views do not confirm the official intervention threshold.",
+        "what_to_watch": "",
+        "content": "<p>The prominent fact is the assessment that authorities will tolerate further currency depreciation before utilizing foreign exchange reserves. This suggests near-term leeway for the yen to trade lower, though strategists&#x27; views do not confirm the official intervention threshold.</p>",
+        "slug": "strategists-expect-japan-to-delay-yen-support-despite-847469"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+        "source": "CNBC",
+        "published": "2026-12-29 00:21",
+        "title": "Dubai Crypto Industry Recovers Post-Iran War as Market Eyes 2027",
+        "tag": "CRYPTO",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Conflict involving Iran previously caused disruption to the crypto sector in Dubai before trading flows rebounded within weeks. Future market conditions through 2027 may be influenced by moves in crude oil prices and United States sanctions.",
+        "market_impact": "Neutral for crypto",
+        "key_facts": [
+            "Exchange flows managed to rebound within a few weeks following initial war disruptions",
+            "Oil prices and U.S. sanctions could influence market outcomes looking out to 2027"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 154,
+        "analysis": "The key detail is the rapid multi-week recovery of exchange flows following conflict-related disruptions. While this shows regional operational resilience, the text does not establish the scale of potential effects from future oil prices and U.S. sanctions.",
+        "what_to_watch": "",
+        "content": "<p>The key detail is the rapid multi-week recovery of exchange flows following conflict-related disruptions. While this shows regional operational resilience, the text does not establish the scale of potential effects from future oil prices and U.S. sanctions.</p>",
+        "slug": "dubai-crypto-industry-recovers-post-iran-war-as-market-eyes-e62858"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
+        "source": "Bloomberg",
+        "published": "2026-12-29 00:07",
+        "title": "Gold Advances on Softer Dollar as Traders Discount Strikes in Cuba",
+        "tag": "COMMODITIES",
+        "sentiment": "BULLISH",
+        "ai_summary": "Gold recorded modest gains as the value of the U.S. dollar softened. Investors generally expect minimal immediate fallout from recent American military strikes targeting locations in Cuba.",
+        "market_impact": "Modest gold gain",
+        "key_facts": [
+            "Market participants are looking past U.S. strikes on Cuba due to expectations of limited fallout",
+            "A weaker dollar provided upward support for gold prices"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 130,
+        "analysis": "The primary driver noted is the retreating U.S. dollar alongside calm sentiment regarding geopolitical developments. This supports short-term price stability for bullion, though the text leaves the future trajectory of the dollar and broader market reactions unaddressed.",
+        "what_to_watch": "",
+        "content": "<p>The primary driver noted is the retreating U.S. dollar alongside calm sentiment regarding geopolitical developments. This supports short-term price stability for bullion, though the text leaves the future trajectory of the dollar and broader market reactions unaddressed.</p>",
+        "slug": "gold-advances-on-softer-dollar-as-traders-discount-strikes-4d4349"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+        "source": "CNBC",
+        "published": "2026-12-28 22:02",
+        "title": "U.S. Investors Shift to Domestic Prediction Markets Following India Gaming Blow",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "American venture backers are redirecting capital into domestic prediction platforms after meeting regulatory headwinds in India. The pivot comes after these investors experienced regulatory pushback regarding Indian online gaming ventures.",
+        "market_impact": "Capital reallocation",
+        "key_facts": [
+            "Investors suffered regulatory setbacks after deploying capital to Indian gaming companies"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 138,
+        "analysis": "The most significant fact is the strategic redirection of U.S. capital into domestic prediction markets following adverse regulatory outcomes abroad. This indicates growing investor interest in U.S. platforms, but the text does not detail the size or specific beneficiaries of these investments.",
+        "what_to_watch": "",
+        "content": "<p>The most significant fact is the strategic redirection of U.S. capital into domestic prediction markets following adverse regulatory outcomes abroad. This indicates growing investor interest in U.S. platforms, but the text does not detail the size or specific beneficiaries of these investments.</p>",
+        "slug": "u-s-investors-shift-to-domestic-prediction-markets-ff5dc5"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-28 20:59",
+        "title": "Trump Attacks Federal Reserve as Markets and Lawmakers Resist Pressure",
+        "tag": "FED",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "President Donald Trump labeled the Federal Reserve as the nation's biggest danger while criticizing its policy moves. Financial markets have disregarded the rhetoric, and congressional Democrats have pledged to block any administrative efforts to intervene.",
+        "market_impact": "Neutral for policy",
+        "key_facts": [
+            "Wall Street investors have largely tuned out presidential verbal attacks against the central bank"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 228,
+        "analysis": "The critical takeaway is Wall Street's lack of reaction to the administration's criticism coupled with legislative resistance to Fed interference. This suggests that central bank independence remains intact regarding rate decisions, though the snippet does not detail any forthcoming policy actions.",
+        "what_to_watch": "",
+        "content": "<p>The critical takeaway is Wall Street&#x27;s lack of reaction to the administration&#x27;s criticism coupled with legislative resistance to Fed interference. This suggests that central bank independence remains intact regarding rate decisions, though the snippet does not detail any forthcoming policy actions.</p>",
+        "slug": "trump-attacks-federal-reserve-as-markets-and-lawmakers-f3b43f"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-28 20:55",
+        "title": "Natural Gas Drops on Mild Weather and Shipping Concerns Near Cuba",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "Prices for natural gas dropped sharply due to mild weather predictions and concerns over shipping routes near Cuba. The vast majority of Gulf Coast energy shipments navigate past Cuban waters, where potential interruptions could trap domestic supplies.",
+        "market_impact": "Gas prices lower",
+        "key_facts": [
+            "A mild weather outlook is diminishing near-term natural-gas demand",
+            "Almost all Gulf Coast energy exports are routed past Cuba to reach international buyers"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 126,
+        "analysis": "The decisive fact is the vulnerability of Gulf Coast energy exports that must pass Cuba, paired with an unseasonably warm weather forecast. This combination threatens to create a localized supply glut, though the snippet does not confirm whether any physical shipping halts have actually occurred.",
+        "what_to_watch": "",
+        "content": "<p>The decisive fact is the vulnerability of Gulf Coast energy exports that must pass Cuba, paired with an unseasonably warm weather forecast. This combination threatens to create a localized supply glut, though the snippet does not confirm whether any physical shipping halts have actually occurred.</p>",
+        "slug": "natural-gas-drops-on-mild-weather-and-shipping-concerns-f96a34"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+        "source": "CNBC",
+        "published": "2026-12-28 19:56",
+        "title": "U.S. Home Prices Continue Rising Despite Dropping Sales and High Mortgage Rates",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "The domestic housing sector faces headwinds as overall home sales drop alongside shrinking mortgage demand. Concurrently, mortgage interest rates continue to climb, contrasting with the sustained upward pressure on home prices.",
+        "market_impact": "Mixed housing outlook",
+        "key_facts": [
+            "Mortgage demand is weakening while mortgage rates are moving higher"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 133,
+        "analysis": "The central observation is the divergence between weakening purchase demand and continuously escalating home prices. This indicates sustained price resilience amid higher borrowing costs, though the text leaves the specific driver of rising prices unexplained.",
+        "what_to_watch": "",
+        "content": "<p>The central observation is the divergence between weakening purchase demand and continuously escalating home prices. This indicates sustained price resilience amid higher borrowing costs, though the text leaves the specific driver of rising prices unexplained.</p>",
+        "slug": "u-s-home-prices-continue-rising-despite-dropping-sales-and-d7b25c"
+    },
+    {
         "original_link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "published": "2026-12-28 18:13",
@@ -397,156 +553,5 @@
         "what_to_watch": "",
         "content": "<p>The research singles out oil and gold markets as showing elevated downside vulnerability compared with broader equities. This suggests downside risks for commodity-focused funds and producers, but the snippet does not disclose the specific research criteria or metrics used.</p>",
         "slug": "oil-and-gold-industries-face-elevated-crash-risks-in-new-fa68fb"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
-        "source": "Bloomberg",
-        "published": "2026-12-27 08:19",
-        "title": "Dudinka Port Faces Prolonged Utility Outages",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "The Arctic port city of Dudinka is experiencing ongoing difficulties in restoring essential heating and water services. These disruptions follow a significant power failure that occurred nearly a week ago.",
-        "market_impact": "Operational disruption",
-        "key_facts": [
-            "The power failure occurred nearly a week ago.",
-            "Freezing temperatures are complicating restoration efforts."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 196,
-        "analysis": "The failure to restore basic infrastructure in a key Arctic port highlights logistical vulnerabilities in the region. The snippet does not establish the specific cause of the power failure or the extent of the economic impact on port operations.",
-        "what_to_watch": "",
-        "content": "<p>The failure to restore basic infrastructure in a key Arctic port highlights logistical vulnerabilities in the region. The snippet does not establish the specific cause of the power failure or the extent of the economic impact on port operations.</p>",
-        "slug": "dudinka-port-faces-prolonged-utility-outages-ff0216"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
-        "source": "CNBC",
-        "published": "2026-12-27 06:00",
-        "title": "Chinese Automakers Challenge Western Design Rights in U.K.",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "BYD is contesting design rights related to the Land Rover Defender in the United Kingdom. Meanwhile, Chery's Jaecoo 7 model has achieved high sales rankings in the British market.",
-        "market_impact": "Increased competition",
-        "key_facts": [
-            "BYD is challenging Land Rover Defender design rights.",
-            "Chery's Jaecoo 7 resembles the Evoque model."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "analysis_not_specific_enough_to_source"
-        ],
-        "source_description_chars": 155,
-        "analysis": "The legal challenges and sales success of Chinese models indicate intensifying competition in the U.K. automotive sector. This development may pressure established Western manufacturers, though the long-term impact on market share remains uncertain.",
-        "what_to_watch": "",
-        "content": "<p>The legal challenges and sales success of Chinese models indicate intensifying competition in the U.K. automotive sector. This development may pressure established Western manufacturers, though the long-term impact on market share remains uncertain.</p>",
-        "slug": "chinese-automakers-challenge-western-design-rights-in-u-k-c1edbd"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
-        "source": "Bloomberg",
-        "published": "2026-12-27 05:00",
-        "title": "Botswana Seeks Larger Stake in De Beers Amid Market Shifts",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The government of Botswana is pursuing an increased ownership stake in De Beers as the diamond industry contends with lab-grown competition. Officials aim to utilize the company's resources to diversify the national economy into manufacturing and technology.",
-        "market_impact": "Strategic realignment",
-        "key_facts": [
-            "Natural diamonds face competition from lab-grown alternatives.",
-            "Botswana plans to leverage De Beers' technology for IT and manufacturing growth."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 798,
-        "analysis": "The move reflects Botswana's response to structural changes and the rise of cheaper synthetic alternatives in the diamond market. Whether this increased stake will successfully facilitate economic diversification remains to be seen.",
-        "what_to_watch": "",
-        "content": "<p>The move reflects Botswana&#x27;s response to structural changes and the rise of cheaper synthetic alternatives in the diamond market. Whether this increased stake will successfully facilitate economic diversification remains to be seen.</p>",
-        "slug": "botswana-seeks-larger-stake-in-de-beers-amid-market-shifts-d526a0"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
-        "source": "Bloomberg",
-        "published": "2026-12-27 04:15",
-        "title": "Chinese Securities Group Proposes Stock Market Stabilization Measures",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "A securities industry report in China suggests better coordination between state-backed funds and central bank liquidity. The proposal aims to mitigate abnormal volatility within the domestic stock market.",
-        "market_impact": "Market stability",
-        "key_facts": [
-            "The report was detailed in the Securities Times on Sunday.",
-            "The plan involves state-backed stabilization funds and central bank liquidity facilities."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 256,
-        "analysis": "The proposal highlights a potential shift toward more integrated state intervention to manage market fluctuations. The snippet does not confirm if these measures will be adopted by regulators or the central bank.",
-        "what_to_watch": "",
-        "content": "<p>The proposal highlights a potential shift toward more integrated state intervention to manage market fluctuations. The snippet does not confirm if these measures will be adopted by regulators or the central bank.</p>",
-        "slug": "chinese-securities-group-proposes-stock-market-37bef4"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
-        "source": "Bloomberg",
-        "published": "2026-12-26 23:56",
-        "title": "Colombia's President Plans 40% Reduction in Bureaucratic Spending",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "President Abelardo de la Espriella notified ministers of the planned cost reductions. The measure follows the formal approval of his economic rescue package earlier this month.",
-        "market_impact": "Fiscal policy tightening",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 198,
-        "analysis": "The primary fact is the target to cut bureaucratic costs by 40% following the recent economic rescue package approval. This measure could affect government operational spending, but the snippet does not establish a timeline for implementation or specific departmental cuts.",
-        "what_to_watch": "",
-        "content": "<p>The primary fact is the target to cut bureaucratic costs by 40% following the recent economic rescue package approval. This measure could affect government operational spending, but the snippet does not establish a timeline for implementation or specific departmental cuts.</p>",
-        "slug": "colombia-s-president-plans-40-reduction-in-bureaucratic-729776"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-        "source": "CNBC",
-        "published": "2026-12-26 13:52",
-        "title": "Warren Buffett Estate Holds Near 30% Voting Power in Berkshire Hathaway",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The Estate of Warren E. Buffett has taken official ownership of Berkshire Hathaway shares. This block represents close to 30% of total shareholder voting power, keeping his children in control for now.",
-        "market_impact": "Neutral for Berkshire",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 145,
-        "analysis": "The central development is the formal transfer of roughly 30% of Berkshire Hathaway's voting power to the Warren E. Buffett Estate. This confirms near-term control by his children, though the snippet does not detail long-term succession structures or asset distribution plans.",
-        "what_to_watch": "",
-        "content": "<p>The central development is the formal transfer of roughly 30% of Berkshire Hathaway&#x27;s voting power to the Warren E. Buffett Estate. This confirms near-term control by his children, though the snippet does not detail long-term succession structures or asset distribution plans.</p>",
-        "tickers": [
-            "BRK.A",
-            "BRK.B"
-        ],
-        "slug": "warren-buffett-estate-holds-near-30-voting-power-in-2a643b"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
-        "source": "Bloomberg",
-        "published": "2026-12-26 13:49",
-        "title": "Russian LNG Tankers Race to EU Ports Ahead of Seaborne Supply Ban",
-        "tag": "COMMODITIES",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Vessels carrying Russian liquefied natural gas are seeking to reach European Union ports before New Year's Eve. The deliveries come as the bloc prepares to implement a prohibition on maritime shipments from the nation.",
-        "market_impact": "LNG flows accelerate",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 175,
-        "analysis": "The most critical detail is the impending European Union ban on seaborne Russian fuel that tankers are trying to beat before New Year's Eve. This could temporarily alter European gas arrivals, though the report does not establish the volume of fuel at sea or the exact timing of the restriction.",
-        "what_to_watch": "",
-        "content": "<p>The most critical detail is the impending European Union ban on seaborne Russian fuel that tankers are trying to beat before New Year&#x27;s Eve. This could temporarily alter European gas arrivals, though the report does not establish the volume of fuel at sea or the exact timing of the restriction.</p>",
-        "slug": "russian-lng-tankers-race-to-eu-ports-ahead-of-seaborne-524f57"
     }
 ]

@@ -1,5 +1,116 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/features/2026-12-30/how-wealthy-investors-protect-their-money-from-calls-to-tax-the-rich",
+        "source": "Bloomberg",
+        "published": "2026-12-30 11:00",
+        "title": "Wall Street industry grows to assist wealthy with tax planning",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "A specialized financial industry is expanding to help wealthy investors navigate increasing political calls for higher taxes. This trend follows growing legislative interest in tax-the-rich policies.",
+        "market_impact": "Asset management growth",
+        "key_facts": [
+            "Tax-the-rich politics are gaining traction in New York and on Capitol Hill.",
+            "The industry is responding to a growing demand for tax protection services."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 183,
+        "analysis": "The rise of this industry is a direct response to political shifts in New York and Washington. The text does not establish the specific tax strategies being employed by these firms.",
+        "what_to_watch": "",
+        "content": "<p>The rise of this industry is a direct response to political shifts in New York and Washington. The text does not establish the specific tax strategies being employed by these firms.</p>",
+        "slug": "wall-street-industry-grows-to-assist-wealthy-with-tax-8aa1c3"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
+        "source": "CNBC",
+        "published": "2026-12-30 10:31",
+        "title": "Anthropic faces privacy concerns over Claude Desktop data collection",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "Anthropic is facing criticism after users discovered its desktop application was collecting device data. The incident has led to questions regarding the company's data access and safety standards.",
+        "market_impact": "Reputational risk",
+        "key_facts": [
+            "The data collection occurred during an undisclosed test.",
+            "Users are questioning the extent of the application's access to device information."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 131,
+        "analysis": "The core issue is the lack of disclosure regarding data collection during the testing phase. This may affect user trust in the company's safety pitch, though the full scope of data access remains unconfirmed.",
+        "what_to_watch": "",
+        "content": "<p>The core issue is the lack of disclosure regarding data collection during the testing phase. This may affect user trust in the company&#x27;s safety pitch, though the full scope of data access remains unconfirmed.</p>",
+        "slug": "anthropic-faces-privacy-concerns-over-claude-desktop-data-e3fba8"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-30/sumitomo-mitsui-to-take-control-of-yes-bank-in-5-7-billion-deal",
+        "source": "Bloomberg",
+        "published": "2026-12-30 10:00",
+        "title": "Sumitomo Mitsui to acquire controlling stake in Yes Bank",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Sumitomo Mitsui Financial Group has reached an agreement to purchase a controlling interest in Yes Bank for $5.7 billion. This transaction represents a significant expansion for the Japanese lender into the Indian market.",
+        "market_impact": "Sector consolidation",
+        "key_facts": [
+            "The deal marks a major expansion for Sumitomo Mitsui in India.",
+            "This is the largest foreign investment in the Indian financial sector."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 254,
+        "analysis": "The deal is described as the largest foreign investment in India's financial sector to date. It suggests a strategic shift for the Japanese firm, though the timeline for integration is not specified.",
+        "what_to_watch": "",
+        "content": "<p>The deal is described as the largest foreign investment in India&#x27;s financial sector to date. It suggests a strategic shift for the Japanese firm, though the timeline for integration is not specified.</p>",
+        "tickers": [
+            "SMFG"
+        ],
+        "slug": "sumitomo-mitsui-to-acquire-controlling-stake-in-yes-bank-582e96"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-30/cupid-stock-plunges-26-as-india-derivatives-debut-spurs-bearish-bets",
+        "source": "Bloomberg",
+        "published": "2026-12-30 07:19",
+        "title": "Cupid shares drop following launch of derivatives trading",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Shares of Cupid Ltd. declined by 26% after the company became available for derivatives trading in India. The new market access allowed investors to initiate bearish positions against the healthcare stock.",
+        "market_impact": "Increased volatility",
+        "key_facts": [
+            "Cupid Ltd. produces condoms and sexual wellness products.",
+            "The stock was previously considered one of the best-performing healthcare stocks."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 236,
+        "analysis": "The introduction of derivatives provided a mechanism for traders to bet against the stock, which had previously been a strong performer. The snippet does not establish the long-term impact of these derivatives on the company's valuation.",
+        "what_to_watch": "",
+        "content": "<p>The introduction of derivatives provided a mechanism for traders to bet against the stock, which had previously been a strong performer. The snippet does not establish the long-term impact of these derivatives on the company&#x27;s valuation.</p>",
+        "slug": "cupid-shares-drop-following-launch-of-derivatives-trading-102656"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/30/bitcoin-price-predictions-2027.html",
+        "source": "CNBC",
+        "published": "2026-12-30 06:44",
+        "title": "Analysts offer varied 2027 price forecasts for Bitcoin",
+        "tag": "CRYPTO",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Market commentators have projected Bitcoin values ranging from $25,000 to $150,000 by 2027. Previous expectations for record highs in 2026 were hindered by security and macroeconomic issues.",
+        "market_impact": "Market volatility",
+        "key_facts": [
+            "Previous price expectations for 2026 did not materialize."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 152,
+        "analysis": "The wide range of price targets highlights significant uncertainty regarding future asset performance. The text does not establish the specific macro factors that previously weighed on the market.",
+        "what_to_watch": "",
+        "content": "<p>The wide range of price targets highlights significant uncertainty regarding future asset performance. The text does not establish the specific macro factors that previously weighed on the market.</p>",
+        "slug": "analysts-offer-varied-2027-price-forecasts-for-bitcoin-007c0b"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
         "source": "CNBC",
         "published": "2026-12-29 23:59",
@@ -445,115 +556,5 @@
         "what_to_watch": "",
         "content": "<p>The most significant fact is the strategic redirection of U.S. capital into domestic prediction markets following adverse regulatory outcomes abroad. This indicates growing investor interest in U.S. platforms, but the text does not detail the size or specific beneficiaries of these investments.</p>",
         "slug": "u-s-investors-shift-to-domestic-prediction-markets-ff5dc5"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-28 20:59",
-        "title": "Trump Attacks Federal Reserve as Markets and Lawmakers Resist Pressure",
-        "tag": "FED",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "President Donald Trump labeled the Federal Reserve as the nation's biggest danger while criticizing its policy moves. Financial markets have disregarded the rhetoric, and congressional Democrats have pledged to block any administrative efforts to intervene.",
-        "market_impact": "Neutral for policy",
-        "key_facts": [
-            "Wall Street investors have largely tuned out presidential verbal attacks against the central bank"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 228,
-        "analysis": "The critical takeaway is Wall Street's lack of reaction to the administration's criticism coupled with legislative resistance to Fed interference. This suggests that central bank independence remains intact regarding rate decisions, though the snippet does not detail any forthcoming policy actions.",
-        "what_to_watch": "",
-        "content": "<p>The critical takeaway is Wall Street&#x27;s lack of reaction to the administration&#x27;s criticism coupled with legislative resistance to Fed interference. This suggests that central bank independence remains intact regarding rate decisions, though the snippet does not detail any forthcoming policy actions.</p>",
-        "slug": "trump-attacks-federal-reserve-as-markets-and-lawmakers-f3b43f"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-28 20:55",
-        "title": "Natural Gas Drops on Mild Weather and Shipping Concerns Near Cuba",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "Prices for natural gas dropped sharply due to mild weather predictions and concerns over shipping routes near Cuba. The vast majority of Gulf Coast energy shipments navigate past Cuban waters, where potential interruptions could trap domestic supplies.",
-        "market_impact": "Gas prices lower",
-        "key_facts": [
-            "A mild weather outlook is diminishing near-term natural-gas demand",
-            "Almost all Gulf Coast energy exports are routed past Cuba to reach international buyers"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 126,
-        "analysis": "The decisive fact is the vulnerability of Gulf Coast energy exports that must pass Cuba, paired with an unseasonably warm weather forecast. This combination threatens to create a localized supply glut, though the snippet does not confirm whether any physical shipping halts have actually occurred.",
-        "what_to_watch": "",
-        "content": "<p>The decisive fact is the vulnerability of Gulf Coast energy exports that must pass Cuba, paired with an unseasonably warm weather forecast. This combination threatens to create a localized supply glut, though the snippet does not confirm whether any physical shipping halts have actually occurred.</p>",
-        "slug": "natural-gas-drops-on-mild-weather-and-shipping-concerns-f96a34"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
-        "source": "CNBC",
-        "published": "2026-12-28 19:56",
-        "title": "U.S. Home Prices Continue Rising Despite Dropping Sales and High Mortgage Rates",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "The domestic housing sector faces headwinds as overall home sales drop alongside shrinking mortgage demand. Concurrently, mortgage interest rates continue to climb, contrasting with the sustained upward pressure on home prices.",
-        "market_impact": "Mixed housing outlook",
-        "key_facts": [
-            "Mortgage demand is weakening while mortgage rates are moving higher"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 133,
-        "analysis": "The central observation is the divergence between weakening purchase demand and continuously escalating home prices. This indicates sustained price resilience amid higher borrowing costs, though the text leaves the specific driver of rising prices unexplained.",
-        "what_to_watch": "",
-        "content": "<p>The central observation is the divergence between weakening purchase demand and continuously escalating home prices. This indicates sustained price resilience amid higher borrowing costs, though the text leaves the specific driver of rising prices unexplained.</p>",
-        "slug": "u-s-home-prices-continue-rising-despite-dropping-sales-and-d7b25c"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-28 18:13",
-        "title": "Export controls on AI chips impact tech and commodities",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "New export restrictions on AI technology have caused shifts in market sentiment for specific sectors. Optical stocks are declining while rare earth stocks are seeing gains.",
-        "market_impact": "Sector rotation",
-        "key_facts": [
-            "Optical stocks are experiencing a decline",
-            "Rare earth stocks are rallying"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 160,
-        "analysis": "The market reaction is driven by concerns over potential Chinese retaliation against U.S. export policies. The snippet does not confirm whether China has officially announced retaliatory measures.",
-        "what_to_watch": "",
-        "content": "<p>The market reaction is driven by concerns over potential Chinese retaliation against U.S. export policies. The snippet does not confirm whether China has officially announced retaliatory measures.</p>",
-        "slug": "export-controls-on-ai-chips-impact-tech-and-commodities-39a1b6"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-28/operational-questions-emerge-on-cuba-strike-video",
-        "source": "Bloomberg",
-        "published": "2026-12-28 17:42",
-        "title": "Operational concerns follow U.S. strike in Cuba",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "The U.S. military targeted a Cuban naval shipyard allegedly producing attack drones. General Wesley Clark noted that while relations are strained, there is no evidence of an imminent threat.",
-        "market_impact": "Geopolitical risk",
-        "key_facts": [
-            "The target was a naval shipyard",
-            "The facility was allegedly producing attack drones"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 402,
-        "analysis": "The strike represents an escalation in U.S. efforts to weaken the Cuban regime. The snippet does not confirm the extent of damage to the shipyard or the impact on regional stability.",
-        "what_to_watch": "",
-        "content": "<p>The strike represents an escalation in U.S. efforts to weaken the Cuban regime. The snippet does not confirm the extent of damage to the shipyard or the impact on regional stability.</p>",
-        "slug": "operational-concerns-follow-u-s-strike-in-cuba-6e3a32"
     }
 ]

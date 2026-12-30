@@ -1,5 +1,128 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+        "source": "CNBC",
+        "published": "2026-12-29 23:59",
+        "title": "Chinese Equities Face Weakest Performance Since 2022 Despite Tech Gains",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Domestic equity markets in China are pacing toward their steepest annual decline in five years. Regional tech-heavy benchmarks have simultaneously received support from the nation's rising prominence in the artificial intelligence sector.",
+        "market_impact": "Negative for China",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 154,
+        "analysis": "The critical point is that Chinese equities are set for their worst year since 2022 despite domestic artificial intelligence strength. This suggests a divergence between broader domestic equities and the AI segment, though the snippet does not establish specific performance figures or projections for 2027.",
+        "what_to_watch": "",
+        "content": "<p>The critical point is that Chinese equities are set for their worst year since 2022 despite domestic artificial intelligence strength. This suggests a divergence between broader domestic equities and the AI segment, though the snippet does not establish specific performance figures or projections for 2027.</p>",
+        "slug": "chinese-equities-face-weakest-performance-since-2022-0be120"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
+        "source": "Bloomberg",
+        "published": "2026-12-29 23:57",
+        "title": "US Dollar Completes Strongest Annual Performance Since 2024",
+        "tag": "FOREX",
+        "sentiment": "BULLISH",
+        "ai_summary": "The greenback is finishing its most positive yearly run in years as traders anticipate further appreciation. Ongoing support is being driven by forecasts of resilient economic expansion and restrictive monetary policy.",
+        "market_impact": "Dollar strength",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 173,
+        "analysis": "The critical factor is that investor positioning for additional dollar gains is supported by expectations of strong economic growth and a hawkish Federal Reserve. This reinforces upward currency momentum, though the text does not establish specific exchange rates or central bank policy actions.",
+        "what_to_watch": "",
+        "content": "<p>The critical factor is that investor positioning for additional dollar gains is supported by expectations of strong economic growth and a hawkish Federal Reserve. This reinforces upward currency momentum, though the text does not establish specific exchange rates or central bank policy actions.</p>",
+        "slug": "us-dollar-completes-strongest-annual-performance-since-2024-9ca0ed"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
+        "source": "Bloomberg",
+        "published": "2026-12-29 23:13",
+        "title": "Oil Prices Stabilize as US Inventory Build Balances Geopolitical Risks",
+        "tag": "COMMODITIES",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Crude oil found stability following data showing a significant increase in domestic fuel reserves. The supply expansion helped counterbalance prevailing market concerns regarding regional tensions in the Middle East.",
+        "market_impact": "Oil prices steady",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 123,
+        "analysis": "The key detail is that a substantial build in US petroleum stockpiles neutralized upward price pressure stemming from Middle East instability. This suggests near-term crude prices are balanced between supply gains and political risks, though the snippet does not supply exact inventory figures.",
+        "what_to_watch": "",
+        "content": "<p>The key detail is that a substantial build in US petroleum stockpiles neutralized upward price pressure stemming from Middle East instability. This suggests near-term crude prices are balanced between supply gains and political risks, though the snippet does not supply exact inventory figures.</p>",
+        "slug": "oil-prices-stabilize-as-us-inventory-build-balances-03ef58"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-29 23:11",
+        "title": "AI Executives Prepare for Hearings Before Democratic-Led Congress",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Leaders of major artificial intelligence firms are set to appear before a new congressional majority. Observers disagree on the impact, with some labeling the sessions political theater and others arguing safety mandates may raise competitors' costs.",
+        "market_impact": "Potential regulatory costs",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 172,
+        "analysis": "The most decision-relevant point is that prospective AI safety rules could raise operational expenses for smaller competitors to the advantage of Big Tech. This implies larger technology firms might consolidate advantages under strict compliance rules, but the snippet does not establish what specific legislation will be pursued.",
+        "what_to_watch": "Congressional hearings involving top artificial intelligence CEOs.",
+        "content": "<p>The most decision-relevant point is that prospective AI safety rules could raise operational expenses for smaller competitors to the advantage of Big Tech. This implies larger technology firms might consolidate advantages under strict compliance rules, but the snippet does not establish what specific legislation will be pursued.</p><p><strong>What to watch:</strong> Congressional hearings involving top artificial intelligence CEOs.</p>",
+        "slug": "ai-executives-prepare-for-hearings-before-democratic-led-349674"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+        "source": "Bloomberg",
+        "published": "2026-12-29 22:20",
+        "title": "Asian Stocks Slide on Threat of US Artificial Intelligence Model Limits",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "Equities across Asia retreated following potential American restrictions targeting artificial intelligence developers to mitigate cybersecurity risks. Meanwhile, US Treasuries sustained earlier declines during the trading session.",
+        "market_impact": "Tech trade pullback",
+        "key_facts": [
+            "US Treasuries held onto their losses during the session.",
+            "The AI trade had driven much of the year's stock market advance."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 209,
+        "analysis": "The primary development is the consideration of US curbs on AI model developers due to cybersecurity concerns. This development may weigh on momentum across regional technology shares, though the snippet does not detail the scope or timing of any official rules.",
+        "what_to_watch": "",
+        "content": "<p>The primary development is the consideration of US curbs on AI model developers due to cybersecurity concerns. This development may weigh on momentum across regional technology shares, though the snippet does not detail the scope or timing of any official rules.</p>",
+        "slug": "asian-stocks-slide-on-threat-of-us-artificial-intelligence-f4f36c"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-29 21:12",
+        "title": "Dow and S&P 500 Form First Death Cross Formations Since April 2025",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Two major US equity benchmarks have registered a technical pattern known as a death cross. While market analysts frequently categorize the pattern as a lagging indicator, it remains closely monitored.",
+        "market_impact": "Technical indicator pressure",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 107,
+        "analysis": "The defining fact is the confirmation of the first death cross technical signals in the Dow and S&P 500 since April 2025. Although analysts consider it a lagging signal, its appearance highlights weakened momentum, though the text does not establish any forward price targets.",
+        "what_to_watch": "",
+        "content": "<p>The defining fact is the confirmation of the first death cross technical signals in the Dow and S&amp;P 500 since April 2025. Although analysts consider it a lagging signal, its appearance highlights weakened momentum, though the text does not establish any forward price targets.</p>",
+        "slug": "dow-and-s-p-500-form-first-death-cross-formations-since-39663d"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
         "source": "CNBC",
         "published": "2026-12-29 19:01",
@@ -115,6 +238,30 @@
             "APTV"
         ],
         "slug": "aptiv-moves-from-s-p-500-to-s-p-smallcap-600-following-8ee65c"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+        "source": "CNBC",
+        "published": "2026-12-29 16:55",
+        "title": "Amazon Options Pricing Diverges From Underlying Stock Volatility",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Derivatives tied to Amazon are trading at elevated levels relative to recent price movements in the underlying shares. Market participants are evaluating this pricing anomaly for potential trading opportunities.",
+        "market_impact": "Elevated option pricing",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 93,
+        "analysis": "The primary fact provided is that Amazon options are expensive compared to the equity's actual share movement. This disparity directly affects pricing for Amazon derivatives, but the text does not supply any fundamental drivers or directional data for the stock.",
+        "what_to_watch": "",
+        "content": "<p>The primary fact provided is that Amazon options are expensive compared to the equity&#x27;s actual share movement. This disparity directly affects pricing for Amazon derivatives, but the text does not supply any fundamental drivers or directional data for the stock.</p>",
+        "tickers": [
+            "AMZN"
+        ],
+        "slug": "amazon-options-pricing-diverges-from-underlying-stock-81c653"
     },
     {
         "original_link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
@@ -408,169 +555,5 @@
         "what_to_watch": "",
         "content": "<p>The strike represents an escalation in U.S. efforts to weaken the Cuban regime. The snippet does not confirm the extent of damage to the shipyard or the impact on regional stability.</p>",
         "slug": "operational-concerns-follow-u-s-strike-in-cuba-6e3a32"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-28 17:06",
-        "title": "Social Security benefit changes and funding outlook",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "New terminology for age 62 claims includes warnings about potential benefit reductions. The trust fund is projected to cover only 78% of standard benefits by late 2032.",
-        "market_impact": "Long-term fiscal concern",
-        "key_facts": [
-            "Age 62 claims may result in a 45% reduction for life",
-            "The trust fund faces a payout limit in 2032"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 109,
-        "analysis": "The projected funding shortfall in 2032 highlights potential future constraints on retirement income. The snippet does not provide details on legislative plans to address the trust fund status.",
-        "what_to_watch": "",
-        "content": "<p>The projected funding shortfall in 2032 highlights potential future constraints on retirement income. The snippet does not provide details on legislative plans to address the trust fund status.</p>",
-        "slug": "social-security-benefit-changes-and-funding-outlook-f21705"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-        "source": "CNBC",
-        "published": "2026-12-28 16:52",
-        "title": "FAA restricts U.S. flights in Cuban airspace",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Commercial flights are being rerouted following a ban on U.S. aircraft in Cuban airspace. American Airlines maintains the highest volume of flights between the two nations.",
-        "market_impact": "Airline operational disruption",
-        "key_facts": [
-            "American Airlines is the largest U.S. carrier serving Cuba",
-            "Flights are currently being rerouted"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 88,
-        "analysis": "The FAA flight ban directly impacts airline route planning and fuel costs. The snippet does not establish the total financial loss or duration of the restriction.",
-        "what_to_watch": "",
-        "content": "<p>The FAA flight ban directly impacts airline route planning and fuel costs. The snippet does not establish the total financial loss or duration of the restriction.</p>",
-        "tickers": [
-            "AAL"
-        ],
-        "slug": "faa-restricts-u-s-flights-in-cuban-airspace-a3c8aa"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-28/us-natural-gas-plunges-by-most-in-10-months-on-warm-forecasts",
-        "source": "Bloomberg",
-        "published": "2026-12-28 14:58",
-        "title": "Natural gas futures drop on warm weather outlook",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "U.S. natural gas futures experienced a 15% decline, marking the largest drop since February. Forecasts indicating warmer weather are cited as the primary driver for the price shift.",
-        "market_impact": "Energy price decline",
-        "key_facts": [
-            "The decline is the largest since early February",
-            "Warmer weather is expected in the coming weeks"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 158,
-        "analysis": "The price drop is directly attributed to weather forecasts reducing expected demand. The snippet does not establish the long-term impact on energy company earnings.",
-        "what_to_watch": "",
-        "content": "<p>The price drop is directly attributed to weather forecasts reducing expected demand. The snippet does not establish the long-term impact on energy company earnings.</p>",
-        "slug": "natural-gas-futures-drop-on-warm-weather-outlook-617336"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
-        "source": "CNBC",
-        "published": "2026-12-28 13:00",
-        "title": "Trump proposes 50% tariff on Canadian auto imports",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "The proposed tariff on Canadian vehicles and parts is set for a January 1 deadline. This announcement follows stalled trade negotiations between the two countries.",
-        "market_impact": "Auto sector volatility",
-        "key_facts": [
-            "The proposal was announced via Truth Social",
-            "The deadline was set in August"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 147,
-        "analysis": "The potential tariff increase is linked to a lack of progress in trade talks. The snippet does not quantify the potential impact on automotive supply chains or consumer prices.",
-        "what_to_watch": "January 1 deadline",
-        "content": "<p>The potential tariff increase is linked to a lack of progress in trade talks. The snippet does not quantify the potential impact on automotive supply chains or consumer prices.</p>",
-        "slug": "trump-proposes-50-tariff-on-canadian-auto-imports-11c3f7"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-        "source": "CNBC",
-        "published": "2026-12-28 04:04",
-        "title": "Singapore Prosecutors Charge Megaspeed Over Nvidia Server Transfers",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Megaspeed faces charges in Singapore for allegedly conspiring to transfer servers powered by Nvidia technology. Prosecutors claim the hardware represents over $161 million in criminal proceeds.",
-        "market_impact": "Regulatory scrutiny",
-        "key_facts": [
-            "The servers involved are valued at $161.84 million.",
-            "The charge involves the transfer of 576 units."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 146,
-        "analysis": "The case involves the movement of high-value hardware linked to a former customer of the chipmaker. The snippet does not establish if Nvidia had any involvement in or knowledge of the alleged criminal activity.",
-        "what_to_watch": "",
-        "content": "<p>The case involves the movement of high-value hardware linked to a former customer of the chipmaker. The snippet does not establish if Nvidia had any involvement in or knowledge of the alleged criminal activity.</p>",
-        "tickers": [
-            "NVDA"
-        ],
-        "slug": "singapore-prosecutors-charge-megaspeed-over-nvidia-server-254497"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-28/trump-signals-he-ll-allow-china-chip-curbs-to-become-law-video",
-        "source": "Bloomberg",
-        "published": "2026-12-28 02:45",
-        "title": "Trump Indicates He Will Permit China Chip Restrictions to Become Law",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "Donald Trump indicated he will allow legislation restricting China's access to AI chips to pass into law. He stated he will not sign the bill, describing it as hostile toward China.",
-        "market_impact": "Sector uncertainty",
-        "key_facts": [
-            "The legislation focuses on artificial intelligence chip access.",
-            "Trump characterized the bill as insulting to China."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 243,
-        "analysis": "The legislation targets the technology supply chain by limiting access to artificial intelligence components. The snippet does not clarify the specific legal mechanism by which the bill becomes law without a signature.",
-        "what_to_watch": "",
-        "content": "<p>The legislation targets the technology supply chain by limiting access to artificial intelligence components. The snippet does not clarify the specific legal mechanism by which the bill becomes law without a signature.</p>",
-        "slug": "trump-indicates-he-will-permit-china-chip-restrictions-to-c8941d"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/newsletters/2026-12-28/india-nifty-seeks-to-defy-history-for-11th-straight-year-of-gains",
-        "source": "Bloomberg",
-        "published": "2026-12-28 02:43",
-        "title": "India's Nifty Index Faces December Decline",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "The Nifty index has dropped more than 3% during the month of December. This decline follows a period of strong performance throughout November.",
-        "market_impact": "Index volatility",
-        "key_facts": [
-            "November was noted as a stellar month for the index."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts",
-            "analysis_not_specific_enough_to_source"
-        ],
-        "source_description_chars": 103,
-        "analysis": "The recent pullback partially offsets the gains recorded in the previous month. The snippet does not identify specific catalysts for the current downward movement in the index.",
-        "what_to_watch": "",
-        "content": "<p>The recent pullback partially offsets the gains recorded in the previous month. The snippet does not identify specific catalysts for the current downward movement in the index.</p>",
-        "slug": "india-s-nifty-index-faces-december-decline-139d93"
     }
 ]

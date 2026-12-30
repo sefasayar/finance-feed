@@ -1,5 +1,158 @@
 [
     {
+        "original_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-30 18:34",
+        "title": "10-Year Treasury Yield Approaches First Year-End Close Above 5% Since 2001",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "The benchmark 10-year US Treasury yield is pacing toward an annual finish above 5% for the first time in over two decades. Both 10-year and 30-year sovereign bonds logged an uncommonly persistent run of yield gains during the month.",
+        "market_impact": "Higher borrowing costs",
+        "key_facts": [
+            "The 10-year Treasury yield is poised to end the year above 5% for the first time since 2001.",
+            "Yields on 30-year Treasurys also recorded an unusually prolonged increase during the month."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 92,
+        "analysis": "The benchmark 10-year yield approaching an annual finish above 5% marks a multi-decade milestone in borrowing benchmarks. Sustained upward pressure across long-dated paper may weigh on equity valuations, though historical stock performance under similar conditions is not detailed in the snippet.",
+        "what_to_watch": "",
+        "content": "<p>The benchmark 10-year yield approaching an annual finish above 5% marks a multi-decade milestone in borrowing benchmarks. Sustained upward pressure across long-dated paper may weigh on equity valuations, though historical stock performance under similar conditions is not detailed in the snippet.</p>",
+        "slug": "10-year-treasury-yield-approaches-first-year-end-close-799235"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-30/rare-annual-loss-caps-volatile-year-for-typically-staid-munis",
+        "source": "Bloomberg",
+        "published": "2026-12-30 18:32",
+        "title": "US Municipal Bond Market Faces Rare Annual Loss Amid Heavy Supply",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "The $4.6 trillion municipal bond sector is on course to end the year with an uncommon annual decline. Performance was hindered by record debt issuance occurring alongside substantial volatility in broader interest rates.",
+        "market_impact": "Muni market weakness",
+        "key_facts": [
+            "The municipal bond market has an estimated total value of $4.6 trillion.",
+            "New bond issuance reached a record level during the year."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 145,
+        "analysis": "The defining factor is that record new issuance coincided with heavy rate volatility to push the $4.6 trillion market into an annual loss. This combination underlines weakened price stability for local government debt, though the snippet does not detail default risks or future issuance schedules.",
+        "what_to_watch": "",
+        "content": "<p>The defining factor is that record new issuance coincided with heavy rate volatility to push the $4.6 trillion market into an annual loss. This combination underlines weakened price stability for local government debt, though the snippet does not detail default risks or future issuance schedules.</p>",
+        "slug": "us-municipal-bond-market-faces-rare-annual-loss-amid-heavy-104382"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+        "source": "CNBC",
+        "published": "2026-12-30 18:24",
+        "title": "Alphabet Discloses Material Gemini Cyber Incident via SEC",
+        "tag": "TECH",
+        "sentiment": "BEARISH",
+        "ai_summary": "Alphabet formally informed the Securities and Exchange Commission regarding a hack involving its Gemini artificial intelligence models. The company classified the breach as material while omitting specific details explaining that assessment.",
+        "market_impact": "Uncertain tech impact",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 86,
+        "analysis": "Alphabet's decision to treat the Gemini security incident as material through an SEC filing represents the critical development. This disclosure may raise scrutiny over the company's AI infrastructure, though the snippet does not establish the extent of the damage or the specific systems affected.",
+        "what_to_watch": "",
+        "content": "<p>Alphabet&#x27;s decision to treat the Gemini security incident as material through an SEC filing represents the critical development. This disclosure may raise scrutiny over the company&#x27;s AI infrastructure, though the snippet does not establish the extent of the damage or the specific systems affected.</p>",
+        "tickers": [
+            "GOOGL"
+        ],
+        "slug": "alphabet-discloses-material-gemini-cyber-incident-via-sec-579d15"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-30/aclara-delays-rare-earth-production-in-chile-us-pending-funding",
+        "source": "Bloomberg",
+        "published": "2026-12-30 18:24",
+        "title": "Aclara Postpones Chile and US Rare Earth Projects Pending Funding",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "Aclara Resources Inc. has pushed back the launch schedules for its planned rare earth mining sites in the United States and Chile. The company continues efforts to line up necessary project capital and finalized customer offtake contracts.",
+        "market_impact": "Project timeline delayed",
+        "key_facts": [
+            "The firm is seeking binding supply agreements as part of its strategy to counter Chinese production."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 204,
+        "analysis": "The central development is Aclara's operational postponement in Chile and the US due to missing financing and firm supply commitments. While aimed at providing an alternative to Chinese supply, the delay leaves the timing and commercial viability of these projects unestablished.",
+        "what_to_watch": "",
+        "content": "<p>The central development is Aclara&#x27;s operational postponement in Chile and the US due to missing financing and firm supply commitments. While aimed at providing an alternative to Chinese supply, the delay leaves the timing and commercial viability of these projects unestablished.</p>",
+        "slug": "aclara-postpones-chile-and-us-rare-earth-projects-pending-5ee40a"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+        "source": "CNBC",
+        "published": "2026-12-30 17:39",
+        "title": "US Restaurant Bankruptcies Set New Record in 2026",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "Bankruptcy filings among dining establishments reached an all-time peak during 2026. Data shows the sector recorded no fewer than 790 such filings across the year.",
+        "market_impact": "Dining sector pressure",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 99,
+        "analysis": "The central data point is the confirmation of at least 790 restaurant bankruptcies tracked by BankruptcyData. This high volume of failures suggests distress within the foodservice industry, though the figures do not disclose specific operating costs or revenue drivers behind the trend.",
+        "what_to_watch": "",
+        "content": "<p>The central data point is the confirmation of at least 790 restaurant bankruptcies tracked by BankruptcyData. This high volume of failures suggests distress within the foodservice industry, though the figures do not disclose specific operating costs or revenue drivers behind the trend.</p>",
+        "slug": "us-restaurant-bankruptcies-set-new-record-in-2026-a1adda"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-30 16:41",
+        "title": "Federal Reserve Minutes to Provide Insight on December Stance",
+        "tag": "FED",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Upcoming policy meeting minutes will shed light on the Federal Reserve's December decision-making and future rate path. Central bankers took a more assertive approach at their year-end gathering regarding how far interest rates must climb.",
+        "market_impact": "Rate path scrutiny",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 196,
+        "analysis": "The key detail is that Federal Reserve officials stiffened their stance in December regarding the peak level of interest rates needed to control inflation. Upcoming minutes could clarify the depth of policymaker concerns, though the provided text does not establish the outcome of any future vote.",
+        "what_to_watch": "Release of the Federal Reserve meeting minutes.",
+        "content": "<p>The key detail is that Federal Reserve officials stiffened their stance in December regarding the peak level of interest rates needed to control inflation. Upcoming minutes could clarify the depth of policymaker concerns, though the provided text does not establish the outcome of any future vote.</p><p><strong>What to watch:</strong> Release of the Federal Reserve meeting minutes.</p>",
+        "slug": "federal-reserve-minutes-to-provide-insight-on-december-528fcd"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+        "source": "CNBC",
+        "published": "2026-12-30 16:35",
+        "title": "Crude Oil Shipments to Cuba Collapse in 2026",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "Havana has seen its crude petroleum imports decline sharply throughout the current year. Kpler tracking data indicates that inward flows were largely absent aside from limited Russian deliveries received in March.",
+        "market_impact": "Supply disruption",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 156,
+        "analysis": "Kpler tracking confirms a severe slump in Havana's crude receipts outside of a batch of Russian shipments in March. This reduction highlights tighter energy availability for Cuba, but the brief text does not verify the exact political mechanisms or market-wide export volumes involved.",
+        "what_to_watch": "",
+        "content": "<p>Kpler tracking confirms a severe slump in Havana&#x27;s crude receipts outside of a batch of Russian shipments in March. This reduction highlights tighter energy availability for Cuba, but the brief text does not verify the exact political mechanisms or market-wide export volumes involved.</p>",
+        "slug": "crude-oil-shipments-to-cuba-collapse-in-2026-516b5f"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/features/2026-12-30/how-wealthy-investors-protect-their-money-from-calls-to-tax-the-rich",
         "source": "Bloomberg",
         "published": "2026-12-30 11:00",
@@ -109,6 +262,27 @@
         "what_to_watch": "",
         "content": "<p>The wide range of price targets highlights significant uncertainty regarding future asset performance. The text does not establish the specific macro factors that previously weighed on the market.</p>",
         "slug": "analysts-offer-varied-2027-price-forecasts-for-bitcoin-007c0b"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-30/aluminum-slumps-to-18-month-low-on-glut-forecast-and-ai-jitters",
+        "source": "Bloomberg",
+        "published": "2026-12-30 04:32",
+        "title": "Aluminum Hits 18-Month Low as Supply Conditions Ease",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "Aluminum prices declined to their lowest level in 18 months on expectations of expanding market supply. Market participants project that growing availability will conclude an intense squeeze on the London Metal Exchange.",
+        "market_impact": "Metal prices lower",
+        "key_facts": [
+            "The London Metal Exchange experienced a historic short squeeze over recent weeks.",
+            "Analysts and investors anticipate that rising supply will transition the aluminum market out of a shortage."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 192,
+        "analysis": "Aluminum falling to an 18-month low on expectations of an emerging market surplus is the key pricing signal. The supply expansion could alleviate weeks of exchange-level stress, but the text does not quantify the projected surplus or specific producer output figures.",
+        "what_to_watch": "",
+        "content": "<p>Aluminum falling to an 18-month low on expectations of an emerging market surplus is the key pricing signal. The supply expansion could alleviate weeks of exchange-level stress, but the text does not quantify the projected surplus or specific producer output figures.</p>",
+        "slug": "aluminum-hits-18-month-low-as-supply-conditions-ease-0dc3b2"
     },
     {
         "original_link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
@@ -373,188 +547,5 @@
             "AMZN"
         ],
         "slug": "amazon-options-pricing-diverges-from-underlying-stock-81c653"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/29/starbucks-2027-food-menu-tests.html",
-        "source": "CNBC",
-        "published": "2026-12-29 14:03",
-        "title": "Starbucks Plans 2027 Food Menu Testing for Turnaround Effort",
-        "tag": "STOCKS",
-        "sentiment": "BULLISH",
-        "ai_summary": "The coffee chain is aiming to roll out tests for a range of new food offerings in 2027. Planned options include pizza-inspired bites, updated breakfast sandwiches, and assorted bakery goods.",
-        "market_impact": "Long-term product evolution",
-        "key_facts": [
-            "The planned items include bakery goods and breakfast sandwich updates."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 125,
-        "analysis": "The primary operational detail is Starbucks' schedule to test new food items in 2027 as part of its ongoing turnaround strategy. Broadening food options may support future customer traffic, though the snippet provides no financial targets or testing locations.",
-        "what_to_watch": "",
-        "content": "<p>The primary operational detail is Starbucks&#x27; schedule to test new food items in 2027 as part of its ongoing turnaround strategy. Broadening food options may support future customer traffic, though the snippet provides no financial targets or testing locations.</p>",
-        "tickers": [
-            "SBUX"
-        ],
-        "slug": "starbucks-plans-2027-food-menu-testing-for-turnaround-effort-868ea7"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-29/subway-wendy-s-outback-steakhouse-franchisees-file-for-bankruptcy-in-2026",
-        "source": "Bloomberg",
-        "published": "2026-12-29 11:30",
-        "title": "Subway and Wendy's Franchisees File for Bankruptcy in 2026",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Franchise operators of chains including Wendy's and Subway have filed for bankruptcy protection across the US in 2026. Mounting operating expenses, debt service costs, and menu discount promotions pushed the owners into insolvency.",
-        "market_impact": "Restaurant margins pressured",
-        "key_facts": [
-            "Franchise operators for Wendy's and Subway have entered bankruptcy across the US.",
-            "Rising expenses, debt servicing costs, and menu promotions led to the bankruptcy filings."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 148,
-        "analysis": "The most decision-relevant fact is that elevated expenses, debt servicing costs, and menu promotions are driving US restaurant franchise operators into bankruptcy. This suggests sustained financial pressure for franchise-reliant restaurant systems, though the snippet does not establish the total number of bankrupt locations.",
-        "what_to_watch": "",
-        "content": "<p>The most decision-relevant fact is that elevated expenses, debt servicing costs, and menu promotions are driving US restaurant franchise operators into bankruptcy. This suggests sustained financial pressure for franchise-reliant restaurant systems, though the snippet does not establish the total number of bankrupt locations.</p>",
-        "tickers": [
-            "WEN"
-        ],
-        "slug": "subway-and-wendy-s-franchisees-file-for-bankruptcy-in-2026-617367"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-29/treasuries-fall-as-attack-on-cuba-fuels-fiscal-inflation-fears",
-        "source": "Bloomberg",
-        "published": "2026-12-29 03:58",
-        "title": "Treasuries Drop Amid Inflation and Spending Worries Following Cuba Attack",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "U.S. sovereign bonds and other sovereign debt markets declined following military action against Cuba ordered by President Donald Trump. Traders worried that an extended conflict could elevate government expenditure and accelerate inflation.",
-        "market_impact": "Bond yields rise",
-        "key_facts": [
-            "The decline extended across other major global bond markets alongside Treasuries.",
-            "Market concerns center on the risk of prolonged conflict fanning inflation."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 213,
-        "analysis": "The primary driver is the selloff in U.S. Treasuries triggered by geopolitical developments surrounding a U.S. attack on Cuba. Market participants are reacting to potential increases in federal spending and consumer price pressures, but the snippet does not indicate the scale or duration of the military action.",
-        "what_to_watch": "",
-        "content": "<p>The primary driver is the selloff in U.S. Treasuries triggered by geopolitical developments surrounding a U.S. attack on Cuba. Market participants are reacting to potential increases in federal spending and consumer price pressures, but the snippet does not indicate the scale or duration of the military action.</p>",
-        "slug": "treasuries-drop-amid-inflation-and-spending-worries-77438f"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-29/aluminum-falls-in-metals-selloff-as-us-strikes-on-cuba-weigh",
-        "source": "Bloomberg",
-        "published": "2026-12-29 02:46",
-        "title": "Aluminum Prices Drop in London as Historic Market Squeeze Eases",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "Aluminum contract values fell as the London market resumed trading following the Christmas holiday. The retreat follows regulatory interventions by the London Metal Exchange aimed at cooling a multi-decade supply squeeze.",
-        "market_impact": "Aluminum prices fall",
-        "key_facts": [
-            "Trading resumed in London after the scheduled Christmas holiday break."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 166,
-        "analysis": "The key development is the easing of a decades-high aluminum squeeze following direct interventions by the London Metal Exchange. This suggests immediate pressure on physical availability may be normalizing, though the snippet does not describe the specific measures implemented by the exchange.",
-        "what_to_watch": "",
-        "content": "<p>The key development is the easing of a decades-high aluminum squeeze following direct interventions by the London Metal Exchange. This suggests immediate pressure on physical availability may be normalizing, though the snippet does not describe the specific measures implemented by the exchange.</p>",
-        "slug": "aluminum-prices-drop-in-london-as-historic-market-squeeze-d4f30d"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness",
-        "source": "Bloomberg",
-        "published": "2026-12-29 02:14",
-        "title": "Strategists Expect Japan to Delay Yen Support Despite Recent Losses",
-        "tag": "FOREX",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Market analysts anticipate Japanese policymakers will hold off on currency intervention until the yen experiences deeper depreciation. The Japanese currency recently slid close to the valuation thresholds that triggered coordinated intervention over the summer months.",
-        "market_impact": "Yen volatility capped",
-        "key_facts": [
-            "The yen dropped on Monday near levels that previously sparked joint Japanese and U.S. intervention",
-            "Strategists assess that policymakers will wait for further declines prior to acting"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 254,
-        "analysis": "The prominent fact is the assessment that authorities will tolerate further currency depreciation before utilizing foreign exchange reserves. This suggests near-term leeway for the yen to trade lower, though strategists' views do not confirm the official intervention threshold.",
-        "what_to_watch": "",
-        "content": "<p>The prominent fact is the assessment that authorities will tolerate further currency depreciation before utilizing foreign exchange reserves. This suggests near-term leeway for the yen to trade lower, though strategists&#x27; views do not confirm the official intervention threshold.</p>",
-        "slug": "strategists-expect-japan-to-delay-yen-support-despite-847469"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
-        "source": "CNBC",
-        "published": "2026-12-29 00:21",
-        "title": "Dubai Crypto Industry Recovers Post-Iran War as Market Eyes 2027",
-        "tag": "CRYPTO",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Conflict involving Iran previously caused disruption to the crypto sector in Dubai before trading flows rebounded within weeks. Future market conditions through 2027 may be influenced by moves in crude oil prices and United States sanctions.",
-        "market_impact": "Neutral for crypto",
-        "key_facts": [
-            "Exchange flows managed to rebound within a few weeks following initial war disruptions",
-            "Oil prices and U.S. sanctions could influence market outcomes looking out to 2027"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 154,
-        "analysis": "The key detail is the rapid multi-week recovery of exchange flows following conflict-related disruptions. While this shows regional operational resilience, the text does not establish the scale of potential effects from future oil prices and U.S. sanctions.",
-        "what_to_watch": "",
-        "content": "<p>The key detail is the rapid multi-week recovery of exchange flows following conflict-related disruptions. While this shows regional operational resilience, the text does not establish the scale of potential effects from future oil prices and U.S. sanctions.</p>",
-        "slug": "dubai-crypto-industry-recovers-post-iran-war-as-market-eyes-e62858"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-edges-higher-as-traders-look-beyond-us-airstrikes-on-cuba",
-        "source": "Bloomberg",
-        "published": "2026-12-29 00:07",
-        "title": "Gold Advances on Softer Dollar as Traders Discount Strikes in Cuba",
-        "tag": "COMMODITIES",
-        "sentiment": "BULLISH",
-        "ai_summary": "Gold recorded modest gains as the value of the U.S. dollar softened. Investors generally expect minimal immediate fallout from recent American military strikes targeting locations in Cuba.",
-        "market_impact": "Modest gold gain",
-        "key_facts": [
-            "Market participants are looking past U.S. strikes on Cuba due to expectations of limited fallout",
-            "A weaker dollar provided upward support for gold prices"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 130,
-        "analysis": "The primary driver noted is the retreating U.S. dollar alongside calm sentiment regarding geopolitical developments. This supports short-term price stability for bullion, though the text leaves the future trajectory of the dollar and broader market reactions unaddressed.",
-        "what_to_watch": "",
-        "content": "<p>The primary driver noted is the retreating U.S. dollar alongside calm sentiment regarding geopolitical developments. This supports short-term price stability for bullion, though the text leaves the future trajectory of the dollar and broader market reactions unaddressed.</p>",
-        "slug": "gold-advances-on-softer-dollar-as-traders-discount-strikes-4d4349"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
-        "source": "CNBC",
-        "published": "2026-12-28 22:02",
-        "title": "U.S. Investors Shift to Domestic Prediction Markets Following India Gaming Blow",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "American venture backers are redirecting capital into domestic prediction platforms after meeting regulatory headwinds in India. The pivot comes after these investors experienced regulatory pushback regarding Indian online gaming ventures.",
-        "market_impact": "Capital reallocation",
-        "key_facts": [
-            "Investors suffered regulatory setbacks after deploying capital to Indian gaming companies"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 138,
-        "analysis": "The most significant fact is the strategic redirection of U.S. capital into domestic prediction markets following adverse regulatory outcomes abroad. This indicates growing investor interest in U.S. platforms, but the text does not detail the size or specific beneficiaries of these investments.",
-        "what_to_watch": "",
-        "content": "<p>The most significant fact is the strategic redirection of U.S. capital into domestic prediction markets following adverse regulatory outcomes abroad. This indicates growing investor interest in U.S. platforms, but the text does not detail the size or specific beneficiaries of these investments.</p>",
-        "slug": "u-s-investors-shift-to-domestic-prediction-markets-ff5dc5"
     }
 ]

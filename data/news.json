@@ -1,5 +1,131 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-31/are-hedge-funds-a-growing-risk-to-the-financial-system-video",
+        "source": "Bloomberg",
+        "published": "2026-12-31 19:02",
+        "title": "Hedge Fund Role in U.S. Treasury Market Raises Systemic Questions",
+        "tag": "ECONOMY",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Lou Crandall of Wrightson ICAP discusses whether expanded hedge fund involvement in the Treasury market truly reduces overall risk. The debate draws on lessons from the global financial crisis to examine whether transferring risk simply shifts systemic exposure.",
+        "market_impact": "Treasury scrutiny",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 358,
+        "analysis": "The discussion centers on whether hedge funds' expanding presence in U.S. Treasuries mitigates or merely redistributes systemic risk. While improved risk management is debated, the snippet does not establish whether current Treasury market stability is immediately impaired.",
+        "what_to_watch": "",
+        "content": "<p>The discussion centers on whether hedge funds&#x27; expanding presence in U.S. Treasuries mitigates or merely redistributes systemic risk. While improved risk management is debated, the snippet does not establish whether current Treasury market stability is immediately impaired.</p>",
+        "slug": "hedge-fund-role-in-u-s-treasury-market-raises-systemic-5ce679"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-31/dollar-extends-rally-to-reach-highest-level-since-march-2025",
+        "source": "Bloomberg",
+        "published": "2026-12-31 18:54",
+        "title": "U.S. Dollar Rallies to High Since March 2025 on Rate Views",
+        "tag": "FOREX",
+        "sentiment": "BULLISH",
+        "ai_summary": "The greenback climbed on the final day of the year to reach its highest point since March 2025. Surging crude prices stoked inflation worries and reinforced expectations for additional Federal Reserve rate increases.",
+        "market_impact": "Dollar strengthens",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 232,
+        "analysis": "The dollar's move to a multi-year peak was driven by higher oil prices and resulting expectations for further Federal Reserve rate hikes. This suggests elevated borrowing costs may persist, though the excerpt does not establish the size or timing of future policy adjustments.",
+        "what_to_watch": "",
+        "content": "<p>The dollar&#x27;s move to a multi-year peak was driven by higher oil prices and resulting expectations for further Federal Reserve rate hikes. This suggests elevated borrowing costs may persist, though the excerpt does not establish the size or timing of future policy adjustments.</p>",
+        "slug": "u-s-dollar-rallies-to-high-since-march-2025-on-rate-views-430648"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-31 18:43",
+        "title": "Bond Market Signals 5% Warning for Equities and Economy",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "An economist cautions that an economic break could eventually occur, triggering a rally in fixed-income securities. The market is currently highlighting a 5% warning level entering 2027.",
+        "market_impact": "Bonds rally potential",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 117,
+        "analysis": "The critical observation is an economist's warning that rising bond market pressures may cause something in the financial system or economy to crack. While this indicates potential equity and economic weakness before fixed income rallies, the text does not establish specific triggers or timing.",
+        "what_to_watch": "",
+        "content": "<p>The critical observation is an economist&#x27;s warning that rising bond market pressures may cause something in the financial system or economy to crack. While this indicates potential equity and economic weakness before fixed income rallies, the text does not establish specific triggers or timing.</p>",
+        "slug": "bond-market-signals-5-warning-for-equities-and-economy-d4971d"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/videos/2026-12-31/the-ceo-job-is-being-rewritten-video",
+        "source": "Bloomberg",
+        "published": "2026-12-31 18:31",
+        "title": "Corporate Executives Discuss Changing Scope of Modern CEO Role",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Executives from Ivanhoe Electric, HealthEquity, and BHS note that corporate leadership demands now extend well beyond delivering financial results. The leaders reflected on the expanding responsibilities and expectations required to guide organizations today.",
+        "market_impact": "Corporate governance",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 293,
+        "analysis": "The primary focus is on expanding corporate governance demands that require chief executives to manage issues beyond simple business metrics. While this highlights shifting leadership responsibilities, the snippet does not establish any financial or operational impact on the companies mentioned.",
+        "what_to_watch": "",
+        "content": "<p>The primary focus is on expanding corporate governance demands that require chief executives to manage issues beyond simple business metrics. While this highlights shifting leadership responsibilities, the snippet does not establish any financial or operational impact on the companies mentioned.</p>",
+        "tickers": [
+            "IE",
+            "HQY"
+        ],
+        "slug": "corporate-executives-discuss-changing-scope-of-modern-ceo-202cc9"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+        "source": "CNBC",
+        "published": "2026-12-31 18:04",
+        "title": "Copper Gains as Trump Imposes 15% Tariff on Refined Imports",
+        "tag": "COMMODITIES",
+        "sentiment": "BULLISH",
+        "ai_summary": "Futures for the metal advanced following the introduction of a 15% U.S. duty on refined imports starting Jan. 1. The trade levy is scheduled to increase further to 30% in 2028.",
+        "market_impact": "Copper prices rise",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 130,
+        "analysis": "The immediate catalyst is the implementation of a 15% tariff on refined copper starting Jan. 1. This import levy may elevate copper costs in the U.S., though the text does not establish how global supply flows or domestic producers will adjust.",
+        "what_to_watch": "",
+        "content": "<p>The immediate catalyst is the implementation of a 15% tariff on refined copper starting Jan. 1. This import levy may elevate copper costs in the U.S., though the text does not establish how global supply flows or domestic producers will adjust.</p>",
+        "slug": "copper-gains-as-trump-imposes-15-tariff-on-refined-imports-5985c7"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+        "source": "CNBC",
+        "published": "2026-12-31 17:02",
+        "title": "Clean Energy Themes and Stock Screen Targets Examined for 2027",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "An outlook explores whether solar, wind, nuclear, and battery storage equities can attract investors in 2027. A performance screen highlights the gap between current share prices and median analyst targets for selected firms.",
+        "market_impact": "Clean energy focus",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 164,
+        "analysis": "The central focus is an assessment of renewable and nuclear shares against analysts' median price forecasts heading into 2027. Lower current valuations relative to price targets could suggest room for recovery, but the excerpt does not name specific companies or establish future performance.",
+        "what_to_watch": "",
+        "content": "<p>The central focus is an assessment of renewable and nuclear shares against analysts&#x27; median price forecasts heading into 2027. Lower current valuations relative to price targets could suggest room for recovery, but the excerpt does not name specific companies or establish future performance.</p>",
+        "slug": "clean-energy-themes-and-stock-screen-targets-examined-for-4ca95e"
+    },
+    {
         "original_link": "https://www.marketwatch.com/story/quantum-of-solace-bitcoins-year-end-rally-bursts-through-50-000-on-cryptography-hopes-3ee7dc6a?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "published": "2026-12-31 11:28",
@@ -423,132 +549,5 @@
             "GOOGL"
         ],
         "slug": "alphabet-discloses-material-gemini-cyber-incident-via-sec-579d15"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-30/aclara-delays-rare-earth-production-in-chile-us-pending-funding",
-        "source": "Bloomberg",
-        "published": "2026-12-30 18:24",
-        "title": "Aclara Postpones Chile and US Rare Earth Projects Pending Funding",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "Aclara Resources Inc. has pushed back the launch schedules for its planned rare earth mining sites in the United States and Chile. The company continues efforts to line up necessary project capital and finalized customer offtake contracts.",
-        "market_impact": "Project timeline delayed",
-        "key_facts": [
-            "The firm is seeking binding supply agreements as part of its strategy to counter Chinese production."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 204,
-        "analysis": "The central development is Aclara's operational postponement in Chile and the US due to missing financing and firm supply commitments. While aimed at providing an alternative to Chinese supply, the delay leaves the timing and commercial viability of these projects unestablished.",
-        "what_to_watch": "",
-        "content": "<p>The central development is Aclara&#x27;s operational postponement in Chile and the US due to missing financing and firm supply commitments. While aimed at providing an alternative to Chinese supply, the delay leaves the timing and commercial viability of these projects unestablished.</p>",
-        "slug": "aclara-postpones-chile-and-us-rare-earth-projects-pending-5ee40a"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-        "source": "CNBC",
-        "published": "2026-12-30 17:39",
-        "title": "US Restaurant Bankruptcies Set New Record in 2026",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "Bankruptcy filings among dining establishments reached an all-time peak during 2026. Data shows the sector recorded no fewer than 790 such filings across the year.",
-        "market_impact": "Dining sector pressure",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 99,
-        "analysis": "The central data point is the confirmation of at least 790 restaurant bankruptcies tracked by BankruptcyData. This high volume of failures suggests distress within the foodservice industry, though the figures do not disclose specific operating costs or revenue drivers behind the trend.",
-        "what_to_watch": "",
-        "content": "<p>The central data point is the confirmation of at least 790 restaurant bankruptcies tracked by BankruptcyData. This high volume of failures suggests distress within the foodservice industry, though the figures do not disclose specific operating costs or revenue drivers behind the trend.</p>",
-        "slug": "us-restaurant-bankruptcies-set-new-record-in-2026-a1adda"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-30 16:41",
-        "title": "Federal Reserve Minutes to Provide Insight on December Stance",
-        "tag": "FED",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Upcoming policy meeting minutes will shed light on the Federal Reserve's December decision-making and future rate path. Central bankers took a more assertive approach at their year-end gathering regarding how far interest rates must climb.",
-        "market_impact": "Rate path scrutiny",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 196,
-        "analysis": "The key detail is that Federal Reserve officials stiffened their stance in December regarding the peak level of interest rates needed to control inflation. Upcoming minutes could clarify the depth of policymaker concerns, though the provided text does not establish the outcome of any future vote.",
-        "what_to_watch": "Release of the Federal Reserve meeting minutes.",
-        "content": "<p>The key detail is that Federal Reserve officials stiffened their stance in December regarding the peak level of interest rates needed to control inflation. Upcoming minutes could clarify the depth of policymaker concerns, though the provided text does not establish the outcome of any future vote.</p><p><strong>What to watch:</strong> Release of the Federal Reserve meeting minutes.</p>",
-        "slug": "federal-reserve-minutes-to-provide-insight-on-december-528fcd"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
-        "source": "CNBC",
-        "published": "2026-12-30 16:35",
-        "title": "Crude Oil Shipments to Cuba Collapse in 2026",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "Havana has seen its crude petroleum imports decline sharply throughout the current year. Kpler tracking data indicates that inward flows were largely absent aside from limited Russian deliveries received in March.",
-        "market_impact": "Supply disruption",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 156,
-        "analysis": "Kpler tracking confirms a severe slump in Havana's crude receipts outside of a batch of Russian shipments in March. This reduction highlights tighter energy availability for Cuba, but the brief text does not verify the exact political mechanisms or market-wide export volumes involved.",
-        "what_to_watch": "",
-        "content": "<p>Kpler tracking confirms a severe slump in Havana&#x27;s crude receipts outside of a batch of Russian shipments in March. This reduction highlights tighter energy availability for Cuba, but the brief text does not verify the exact political mechanisms or market-wide export volumes involved.</p>",
-        "slug": "crude-oil-shipments-to-cuba-collapse-in-2026-516b5f"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/features/2026-12-30/how-wealthy-investors-protect-their-money-from-calls-to-tax-the-rich",
-        "source": "Bloomberg",
-        "published": "2026-12-30 11:00",
-        "title": "Wall Street industry grows to assist wealthy with tax planning",
-        "tag": "ECONOMY",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "A specialized financial industry is expanding to help wealthy investors navigate increasing political calls for higher taxes. This trend follows growing legislative interest in tax-the-rich policies.",
-        "market_impact": "Asset management growth",
-        "key_facts": [
-            "Tax-the-rich politics are gaining traction in New York and on Capitol Hill.",
-            "The industry is responding to a growing demand for tax protection services."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 183,
-        "analysis": "The rise of this industry is a direct response to political shifts in New York and Washington. The text does not establish the specific tax strategies being employed by these firms.",
-        "what_to_watch": "",
-        "content": "<p>The rise of this industry is a direct response to political shifts in New York and Washington. The text does not establish the specific tax strategies being employed by these firms.</p>",
-        "slug": "wall-street-industry-grows-to-assist-wealthy-with-tax-8aa1c3"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-        "source": "CNBC",
-        "published": "2026-12-30 10:31",
-        "title": "Anthropic faces privacy concerns over Claude Desktop data collection",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "Anthropic is facing criticism after users discovered its desktop application was collecting device data. The incident has led to questions regarding the company's data access and safety standards.",
-        "market_impact": "Reputational risk",
-        "key_facts": [
-            "The data collection occurred during an undisclosed test.",
-            "Users are questioning the extent of the application's access to device information."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 131,
-        "analysis": "The core issue is the lack of disclosure regarding data collection during the testing phase. This may affect user trust in the company's safety pitch, though the full scope of data access remains unconfirmed.",
-        "what_to_watch": "",
-        "content": "<p>The core issue is the lack of disclosure regarding data collection during the testing phase. This may affect user trust in the company&#x27;s safety pitch, though the full scope of data access remains unconfirmed.</p>",
-        "slug": "anthropic-faces-privacy-concerns-over-claude-desktop-data-e3fba8"
     }
 ]

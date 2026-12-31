@@ -1,5 +1,205 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
+        "source": "CNBC",
+        "published": "2026-12-31 00:24",
+        "title": "Drop in Gold Prices Poses Threat to India's Gold Loan Industry",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "Gold experienced its sharpest decline since 2013, creating risks for the expanding loan sector in India. Major global firms including Bain Capital, Blackstone, and MUFG had earlier injected capital into Indian shadow lenders to capture gold loan demand.",
+        "market_impact": "Pressures shadow lenders",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 166,
+        "analysis": "The central issue is gold's worst fall since 2013 threatening the collateral base of Indian shadow lenders. These lending businesses could face stress, but the snippet does not specify the scale of potential loan defaults or asset losses.",
+        "what_to_watch": "",
+        "content": "<p>The central issue is gold&#x27;s worst fall since 2013 threatening the collateral base of Indian shadow lenders. These lending businesses could face stress, but the snippet does not specify the scale of potential loan defaults or asset losses.</p>",
+        "tickers": [
+            "BX",
+            "MUFG"
+        ],
+        "slug": "drop-in-gold-prices-poses-threat-to-india-s-gold-loan-668d99"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
+        "source": "Bloomberg",
+        "published": "2026-12-31 00:23",
+        "title": "US Benchmark Treasury Yield Set to Finish Year Above 5%",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "The US benchmark bond yield is on track to conclude the year exceeding 5%, reaching a level unseen since 2001. The upward movement culminated a yearly rise fueled by inflation concerns and elevated interest rates.",
+        "market_impact": "Tightens borrowing costs",
+        "key_facts": [
+            "The benchmark yield is ending the year at its highest point since 2001",
+            "The annual increase was driven by inflationary angst and higher interest rates"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 185,
+        "analysis": "The primary development is the benchmark Treasury yield closing the year above 5% for the first time in over two decades. Sustained high yields may maintain pressure on debt financing, but the snippet does not detail the future path of monetary policy.",
+        "what_to_watch": "",
+        "content": "<p>The primary development is the benchmark Treasury yield closing the year above 5% for the first time in over two decades. Sustained high yields may maintain pressure on debt financing, but the snippet does not detail the future path of monetary policy.</p>",
+        "slug": "us-benchmark-treasury-yield-set-to-finish-year-above-5-03e74b"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-31 00:22",
+        "title": "Kering Leadership Under Scrutiny Following Consumer Remarks",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Remarks made by Gucci owner Kering's CEO Luca de Meo characterized consumers as crazy. The commentary was framed as showing that the broader luxury sector is neglecting its wealthiest clientele.",
+        "market_impact": "Reputational scrutiny",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 141,
+        "analysis": "The primary focus is executive commentary suggesting luxury firms may be alienated from affluent customers. This sentiment could weigh on brand perception for Kering, but the snippet provides no financial data or sales impact.",
+        "what_to_watch": "",
+        "content": "<p>The primary focus is executive commentary suggesting luxury firms may be alienated from affluent customers. This sentiment could weigh on brand perception for Kering, but the snippet provides no financial data or sales impact.</p>",
+        "slug": "kering-leadership-under-scrutiny-following-consumer-remarks-67d904"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
+        "source": "Bloomberg",
+        "published": "2026-12-31 00:22",
+        "title": "Gold On Track for Largest Annual Decline Since 2013",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "Bullion prices are poised to finish their worst year in over a decade amid rising rates and conflict. A US-Iran conflict, unwinding artificial intelligence bets, and global policy tightening contributed to the sharp downturn.",
+        "market_impact": "Depresses precious metals",
+        "key_facts": [
+            "The annual decline coincides with a US-Iran war and the unraveling of AI bets",
+            "Global central banks shifted toward tighter monetary policy during the year"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 264,
+        "analysis": "The defining fact is gold's worst annual retreat since 2013 driven by higher interest rates and geopolitical disruptions. This underscores headwinds for precious metal assets, though the snippet does not provide the precise percentage drop.",
+        "what_to_watch": "",
+        "content": "<p>The defining fact is gold&#x27;s worst annual retreat since 2013 driven by higher interest rates and geopolitical disruptions. This underscores headwinds for precious metal assets, though the snippet does not provide the precise percentage drop.</p>",
+        "slug": "gold-on-track-for-largest-annual-decline-since-2013-b88795"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
+        "source": "CNBC",
+        "published": "2026-12-30 23:13",
+        "title": "Ehang Secures Air Operator Certificate in Sri Lanka to Fly Tourists",
+        "tag": "TECH",
+        "sentiment": "BULLISH",
+        "ai_summary": "The Chinese air taxi firm secured approval from Sri Lankan authorities on Wednesday. This marks the company's first air operator certificate granted outside of China.",
+        "market_impact": "Expands overseas reach",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 124,
+        "analysis": "The critical development is Ehang gaining regulatory clearance to fly tourists in an overseas market. This approval may aid its international commercial expansion, though the text does not detail when tourist flights will begin.",
+        "what_to_watch": "",
+        "content": "<p>The critical development is Ehang gaining regulatory clearance to fly tourists in an overseas market. This approval may aid its international commercial expansion, though the text does not detail when tourist flights will begin.</p>",
+        "tickers": [
+            "EH"
+        ],
+        "slug": "ehang-secures-air-operator-certificate-in-sri-lanka-to-fly-343a9d"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-30 22:42",
+        "title": "Cybersecurity Stocks Positioned for Potential Gains Following AI Breaches",
+        "tag": "TECH",
+        "sentiment": "BULLISH",
+        "ai_summary": "Recent artificial intelligence-related security breaches may indicate further industry upside in 2027. Shares of Palo Alto, CrowdStrike, and Okta recorded massive run-ups during 2026 as digital threats expanded faster than projected.",
+        "market_impact": "Boosts cybersecurity sector",
+        "key_facts": [
+            "Palo Alto and CrowdStrike recorded triple-digit percentage share gains in 2026",
+            "Okta shares nearly tripled over the course of 2026"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 175,
+        "analysis": "The standout fact is the accelerated growth of cyber threats exceeding market expectations. While this trend has fueled large stock surges across the group, the excerpt does not show whether earnings or revenues kept pace with share gains.",
+        "what_to_watch": "",
+        "content": "<p>The standout fact is the accelerated growth of cyber threats exceeding market expectations. While this trend has fueled large stock surges across the group, the excerpt does not show whether earnings or revenues kept pace with share gains.</p>",
+        "tickers": [
+            "PANW",
+            "CRWD",
+            "OKTA"
+        ],
+        "slug": "cybersecurity-stocks-positioned-for-potential-gains-a6770e"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
+        "source": "Bloomberg",
+        "published": "2026-12-30 22:16",
+        "title": "Asian Equities Ease on Fed Rate Hike Signals as Dollar Holds Gains",
+        "tag": "STOCKS",
+        "sentiment": "BEARISH",
+        "ai_summary": "Asian shares retreated in light end-of-year trading following the release of Federal Reserve meeting minutes. The central bank records revealed broad backing for additional policy tightening, while the greenback sustained its three-day advance.",
+        "market_impact": "Pressures global equities",
+        "key_facts": [
+            "Market participation was subdued due to holiday-thinned trading on the year's last day",
+            "The US dollar maintained a three-day gain following the minutes release"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 241,
+        "analysis": "The most critical development is the Fed minutes showing widespread internal consensus for further interest rate hikes. This stance dampens investor sentiment toward risk assets, though the text does not detail the timing of future increases.",
+        "what_to_watch": "",
+        "content": "<p>The most critical development is the Fed minutes showing widespread internal consensus for further interest rate hikes. This stance dampens investor sentiment toward risk assets, though the text does not detail the timing of future increases.</p>",
+        "slug": "asian-equities-ease-on-fed-rate-hike-signals-as-dollar-f92707"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2026-12-30 20:21",
+        "title": "Stock Market Valuation Stretches Higher in 2026 Despite Solid Gains",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Equities managed to post decent advances across 2026. However, the overall market saw its valuation metrics become more overextended over the course of the year.",
+        "market_impact": "Elevated valuation concerns",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 93,
+        "analysis": "The most notable fact is that the stock market became more overvalued while still achieving positive annual performance. This suggests equity pricing outpaced fundamentals, though the text leaves out which valuation measures were examined.",
+        "what_to_watch": "",
+        "content": "<p>The most notable fact is that the stock market became more overvalued while still achieving positive annual performance. This suggests equity pricing outpaced fundamentals, though the text leaves out which valuation measures were examined.</p>",
+        "slug": "stock-market-valuation-stretches-higher-in-2026-despite-4aec91"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+        "source": "CNBC",
+        "published": "2026-12-30 19:47",
+        "title": "Prediction Markets Divided Over 2027 Central Bank Rate Trajectory",
+        "tag": "FED",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Traders on prediction markets are expressing divided expectations regarding interest rate movements for 2027. Market participants assign comparable probabilities to the central bank hiking rates by 25, 50, or 75 basis points next year.",
+        "market_impact": "Uncertain rate outlook",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 99,
+        "analysis": "The key takeaway is that prediction market odds are evenly dispersed across three distinct rate-hike sizes. This reflects significant uncertainty around future borrowing costs, though the text does not specify which central bank is being referenced.",
+        "what_to_watch": "",
+        "content": "<p>The key takeaway is that prediction market odds are evenly dispersed across three distinct rate-hike sizes. This reflects significant uncertainty around future borrowing costs, though the text does not specify which central bank is being referenced.</p>",
+        "slug": "prediction-markets-divided-over-2027-central-bank-rate-ba768e"
+    },
+    {
         "original_link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
         "source": "MarketWatch",
         "published": "2026-12-30 18:34",
@@ -344,208 +544,5 @@
         "what_to_watch": "",
         "content": "<p>The key detail is that a substantial build in US petroleum stockpiles neutralized upward price pressure stemming from Middle East instability. This suggests near-term crude prices are balanced between supply gains and political risks, though the snippet does not supply exact inventory figures.</p>",
         "slug": "oil-prices-stabilize-as-us-inventory-build-balances-03ef58"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-29 23:11",
-        "title": "AI Executives Prepare for Hearings Before Democratic-Led Congress",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Leaders of major artificial intelligence firms are set to appear before a new congressional majority. Observers disagree on the impact, with some labeling the sessions political theater and others arguing safety mandates may raise competitors' costs.",
-        "market_impact": "Potential regulatory costs",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 172,
-        "analysis": "The most decision-relevant point is that prospective AI safety rules could raise operational expenses for smaller competitors to the advantage of Big Tech. This implies larger technology firms might consolidate advantages under strict compliance rules, but the snippet does not establish what specific legislation will be pursued.",
-        "what_to_watch": "Congressional hearings involving top artificial intelligence CEOs.",
-        "content": "<p>The most decision-relevant point is that prospective AI safety rules could raise operational expenses for smaller competitors to the advantage of Big Tech. This implies larger technology firms might consolidate advantages under strict compliance rules, but the snippet does not establish what specific legislation will be pursued.</p><p><strong>What to watch:</strong> Congressional hearings involving top artificial intelligence CEOs.</p>",
-        "slug": "ai-executives-prepare-for-hearings-before-democratic-led-349674"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
-        "source": "Bloomberg",
-        "published": "2026-12-29 22:20",
-        "title": "Asian Stocks Slide on Threat of US Artificial Intelligence Model Limits",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "Equities across Asia retreated following potential American restrictions targeting artificial intelligence developers to mitigate cybersecurity risks. Meanwhile, US Treasuries sustained earlier declines during the trading session.",
-        "market_impact": "Tech trade pullback",
-        "key_facts": [
-            "US Treasuries held onto their losses during the session.",
-            "The AI trade had driven much of the year's stock market advance."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 209,
-        "analysis": "The primary development is the consideration of US curbs on AI model developers due to cybersecurity concerns. This development may weigh on momentum across regional technology shares, though the snippet does not detail the scope or timing of any official rules.",
-        "what_to_watch": "",
-        "content": "<p>The primary development is the consideration of US curbs on AI model developers due to cybersecurity concerns. This development may weigh on momentum across regional technology shares, though the snippet does not detail the scope or timing of any official rules.</p>",
-        "slug": "asian-stocks-slide-on-threat-of-us-artificial-intelligence-f4f36c"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-29 21:12",
-        "title": "Dow and S&P 500 Form First Death Cross Formations Since April 2025",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Two major US equity benchmarks have registered a technical pattern known as a death cross. While market analysts frequently categorize the pattern as a lagging indicator, it remains closely monitored.",
-        "market_impact": "Technical indicator pressure",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 107,
-        "analysis": "The defining fact is the confirmation of the first death cross technical signals in the Dow and S&P 500 since April 2025. Although analysts consider it a lagging signal, its appearance highlights weakened momentum, though the text does not establish any forward price targets.",
-        "what_to_watch": "",
-        "content": "<p>The defining fact is the confirmation of the first death cross technical signals in the Dow and S&amp;P 500 since April 2025. Although analysts consider it a lagging signal, its appearance highlights weakened momentum, though the text does not establish any forward price targets.</p>",
-        "slug": "dow-and-s-p-500-form-first-death-cross-formations-since-39663d"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-        "source": "CNBC",
-        "published": "2026-12-29 19:01",
-        "title": "House Panel Calls Musk, Altman, Zuckerberg and Amodei to Testify in February",
-        "tag": "TECH",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Leading frontier artificial intelligence chief executives have been asked to appear before a congressional committee. Incoming House Energy and Commerce Chair Frank Pallone announced the planned appearances on Tuesday.",
-        "market_impact": "Increased regulatory scrutiny",
-        "key_facts": [
-            "The announcement was made by incoming House Energy and Commerce Chair Frank Pallone, D-N.J."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 159,
-        "analysis": "The critical detail is that top executives from major artificial intelligence developers are scheduled to testify before the House Energy and Commerce Committee. This appearance could heighten regulatory focus on frontier AI companies, though the snippet does not detail the specific topics or legislative measures under consideration.",
-        "what_to_watch": "Watch for the House Energy and Commerce Committee testimony scheduled for February.",
-        "content": "<p>The critical detail is that top executives from major artificial intelligence developers are scheduled to testify before the House Energy and Commerce Committee. This appearance could heighten regulatory focus on frontier AI companies, though the snippet does not detail the specific topics or legislative measures under consideration.</p><p><strong>What to watch:</strong> Watch for the House Energy and Commerce Committee testimony scheduled for February.</p>",
-        "slug": "house-panel-calls-musk-altman-zuckerberg-and-amodei-to-dc7033"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-        "source": "CNBC",
-        "published": "2026-12-29 18:51",
-        "title": "Google Reports Intruder Stole Code for Two Gemini AI Models",
-        "tag": "TECH",
-        "sentiment": "BEARISH",
-        "ai_summary": "An unauthorized party gained access to a testing environment last week by using an employee credential. A regulatory filing revealed that the intruder managed to steal code associated with two of the company's popular artificial intelligence models.",
-        "market_impact": "Cybersecurity risks highlighted",
-        "key_facts": [
-            "The attacker accessed a testing environment using a valid employee credential.",
-            "The incident took place last week and affected two popular AI models."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 154,
-        "analysis": "The central fact is that proprietary code for two Gemini AI models was stolen from a testing environment via compromised employee credentials. This breach highlights vulnerability in development systems, but the snippet does not establish whether consumer data was affected or if model operations were disrupted.",
-        "what_to_watch": "",
-        "content": "<p>The central fact is that proprietary code for two Gemini AI models was stolen from a testing environment via compromised employee credentials. This breach highlights vulnerability in development systems, but the snippet does not establish whether consumer data was affected or if model operations were disrupted.</p>",
-        "tickers": [
-            "GOOGL"
-        ],
-        "slug": "google-reports-intruder-stole-code-for-two-gemini-ai-models-e39d2f"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-29 18:43",
-        "title": "U.S. GDP May Slow to Zero Growth in Late 2026 Following Peak",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "The domestic economy may experience zero growth toward the end of 2026. This potential stagnation follows a recent span of growth that marked the fastest three-year expansion.",
-        "market_impact": "Economic slowdown concerns",
-        "key_facts": [
-            "The prospective slowdown follows the fastest pace of growth in three years.",
-            "The flatline is projected for the final months of 2026."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 167,
-        "analysis": "The central point is that U.S. GDP growth may stall completely in the final months of 2026 after a multi-year high. A sharp deceleration could alter economic expectations, though the text does not name the specific drivers behind the projected decline.",
-        "what_to_watch": "",
-        "content": "<p>The central point is that U.S. GDP growth may stall completely in the final months of 2026 after a multi-year high. A sharp deceleration could alter economic expectations, though the text does not name the specific drivers behind the projected decline.</p>",
-        "slug": "u-s-gdp-may-slow-to-zero-growth-in-late-2026-following-peak-c897bc"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-29/court-halts-single-stock-perp-trading-on-kalshi-coinbase",
-        "source": "Bloomberg",
-        "published": "2026-12-29 17:58",
-        "title": "Court Temporarily Halts Single-Stock Perpetual Futures on Multiple Platforms",
-        "tag": "CRYPTO",
-        "sentiment": "BEARISH",
-        "ai_summary": "A federal judge in New York issued an order blocking the trading of single-stock perpetual contracts across several platforms. The decision affects Kalshi, Coinbase Global, and Kraken-owned Bitnomial.",
-        "market_impact": "Derivatives trading halted",
-        "key_facts": [
-            "The decision was issued by a federal judge based in New York.",
-            "The injunction specifically targets Kalshi, Coinbase Global, and Kraken-owned Bitnomial."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 153,
-        "analysis": "The key fact is the judicial temporary restraining order on single-stock perpetual futures across major trading venues. This action restricts the platforms from offering these derivative contracts, though the snippet does not detail the legal grounds for the injunction or the duration of the order.",
-        "what_to_watch": "",
-        "content": "<p>The key fact is the judicial temporary restraining order on single-stock perpetual futures across major trading venues. This action restricts the platforms from offering these derivative contracts, though the snippet does not detail the legal grounds for the injunction or the duration of the order.</p>",
-        "tickers": [
-            "COIN"
-        ],
-        "slug": "court-temporarily-halts-single-stock-perpetual-futures-on-5f90de"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/aptiv-investors-get-more-bad-news-wall-street-still-thinks-the-stock-can-take-off-99089c4d?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-29 17:26",
-        "title": "Aptiv Moves from S&P 500 to S&P SmallCap 600 Following Stock Drop",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "An ongoing equity decline throughout the year has resulted in Aptiv being removed from the S&P 500. The company is set to be transferred directly to the S&P SmallCap 600 index.",
-        "market_impact": "Index selling pressure",
-        "key_facts": [
-            "Aptiv's index removal follows an extended stock selloff throughout the year.",
-            "The company is shifting straight into the S&P SmallCap 600."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 123,
-        "analysis": "The crucial development is Aptiv's demotion from the benchmark S&P 500 to the S&P SmallCap 600 due to its poor annual performance. Such index reclassifications frequently lead to portfolio rebalancing outflows, though Wall Street analysts reportedly maintain optimistic outlooks according to the headline.",
-        "what_to_watch": "",
-        "content": "<p>The crucial development is Aptiv&#x27;s demotion from the benchmark S&amp;P 500 to the S&amp;P SmallCap 600 due to its poor annual performance. Such index reclassifications frequently lead to portfolio rebalancing outflows, though Wall Street analysts reportedly maintain optimistic outlooks according to the headline.</p>",
-        "tickers": [
-            "APTV"
-        ],
-        "slug": "aptiv-moves-from-s-p-500-to-s-p-smallcap-600-following-8ee65c"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
-        "source": "CNBC",
-        "published": "2026-12-29 16:55",
-        "title": "Amazon Options Pricing Diverges From Underlying Stock Volatility",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Derivatives tied to Amazon are trading at elevated levels relative to recent price movements in the underlying shares. Market participants are evaluating this pricing anomaly for potential trading opportunities.",
-        "market_impact": "Elevated option pricing",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 93,
-        "analysis": "The primary fact provided is that Amazon options are expensive compared to the equity's actual share movement. This disparity directly affects pricing for Amazon derivatives, but the text does not supply any fundamental drivers or directional data for the stock.",
-        "what_to_watch": "",
-        "content": "<p>The primary fact provided is that Amazon options are expensive compared to the equity&#x27;s actual share movement. This disparity directly affects pricing for Amazon derivatives, but the text does not supply any fundamental drivers or directional data for the stock.</p>",
-        "tickers": [
-            "AMZN"
-        ],
-        "slug": "amazon-options-pricing-diverges-from-underlying-stock-81c653"
     }
 ]

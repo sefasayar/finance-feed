@@ -1,5 +1,51 @@
 [
     {
+        "original_link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+        "source": "CNBC",
+        "published": "2027-01-01 17:22",
+        "title": "New York's RAISE Act Imposes Stricter Rules on Major AI Labs",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "New York's RAISE Act took effect on Friday following its passage in 2025. The legislation subjects six major artificial intelligence laboratories to heightened safety incident reporting standards.",
+        "market_impact": "Increased regulatory compliance",
+        "key_facts": [
+            "The RAISE Act is an artificial intelligence safety measure passed in 2025.",
+            "The law specifically subjects six major AI labs to stricter safety incident reporting."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 152,
+        "analysis": "The statute targets six major artificial intelligence labs with mandatory reporting requirements for safety incidents. This could increase compliance burdens for companies like Google and Meta, though the snippet does not establish specific financial penalties or operational restrictions.",
+        "what_to_watch": "",
+        "content": "<p>The statute targets six major artificial intelligence labs with mandatory reporting requirements for safety incidents. This could increase compliance burdens for companies like Google and Meta, though the snippet does not establish specific financial penalties or operational restrictions.</p>",
+        "tickers": [
+            "GOOGL",
+            "META"
+        ],
+        "slug": "new-york-s-raise-act-imposes-stricter-rules-on-major-ai-labs-2a4c0f"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+        "source": "Bloomberg",
+        "published": "2027-01-01 15:16",
+        "title": "D.E. Shaw Multistrategy Hedge Funds Advance Up to 35.5%",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "D.E. Shaw & Co. achieved annual returns of up to 35.5% in its multistrategy funds, marking one of its strongest years. The performance diverged from peers that struggled with bond volatility and AI equity concerns.",
+        "market_impact": "Hedge fund outperformance",
+        "key_facts": [
+            "Peer hedge funds were negatively impacted by volatile bond markets.",
+            "Competitors faced challenges from mounting doubts concerning artificial intelligence stocks."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 225,
+        "analysis": "D.E. Shaw posted up to a 35.5% annual gain while navigating bond market volatility and skepticism in artificial intelligence stocks. This suggests effective risk management in its multistrategy portfolio, though the text does not outline the firm's specific asset allocations.",
+        "what_to_watch": "",
+        "content": "<p>D.E. Shaw posted up to a 35.5% annual gain while navigating bond market volatility and skepticism in artificial intelligence stocks. This suggests effective risk management in its multistrategy portfolio, though the text does not outline the firm&#x27;s specific asset allocations.</p>",
+        "slug": "d-e-shaw-multistrategy-hedge-funds-advance-up-to-35-5-18bd54"
+    },
+    {
         "original_link": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
         "source": "Bloomberg",
         "published": "2027-01-01 10:06",
@@ -503,47 +549,5 @@
         "what_to_watch": "",
         "content": "<p>The primary development is the benchmark Treasury yield closing the year above 5% for the first time in over two decades. Sustained high yields may maintain pressure on debt financing, but the snippet does not detail the future path of monetary policy.</p>",
         "slug": "us-benchmark-treasury-yield-set-to-finish-year-above-5-03e74b"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/kering-ceos-remarks-about-crazy-consumers-show-the-luxury-industry-is-losing-its-way-2a858124?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-31 00:22",
-        "title": "Kering Leadership Under Scrutiny Following Consumer Remarks",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Remarks made by Gucci owner Kering's CEO Luca de Meo characterized consumers as crazy. The commentary was framed as showing that the broader luxury sector is neglecting its wealthiest clientele.",
-        "market_impact": "Reputational scrutiny",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 141,
-        "analysis": "The primary focus is executive commentary suggesting luxury firms may be alienated from affluent customers. This sentiment could weigh on brand perception for Kering, but the snippet provides no financial data or sales impact.",
-        "what_to_watch": "",
-        "content": "<p>The primary focus is executive commentary suggesting luxury firms may be alienated from affluent customers. This sentiment could weigh on brand perception for Kering, but the snippet provides no financial data or sales impact.</p>",
-        "slug": "kering-leadership-under-scrutiny-following-consumer-remarks-67d904"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
-        "source": "Bloomberg",
-        "published": "2026-12-31 00:22",
-        "title": "Gold On Track for Largest Annual Decline Since 2013",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "Bullion prices are poised to finish their worst year in over a decade amid rising rates and conflict. A US-Iran conflict, unwinding artificial intelligence bets, and global policy tightening contributed to the sharp downturn.",
-        "market_impact": "Depresses precious metals",
-        "key_facts": [
-            "The annual decline coincides with a US-Iran war and the unraveling of AI bets",
-            "Global central banks shifted toward tighter monetary policy during the year"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 264,
-        "analysis": "The defining fact is gold's worst annual retreat since 2013 driven by higher interest rates and geopolitical disruptions. This underscores headwinds for precious metal assets, though the snippet does not provide the precise percentage drop.",
-        "what_to_watch": "",
-        "content": "<p>The defining fact is gold&#x27;s worst annual retreat since 2013 driven by higher interest rates and geopolitical disruptions. This underscores headwinds for precious metal assets, though the snippet does not provide the precise percentage drop.</p>",
-        "slug": "gold-on-track-for-largest-annual-decline-since-2013-b88795"
     }
 ]

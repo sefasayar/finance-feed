@@ -1,5 +1,69 @@
 [
     {
+        "original_link": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
+        "source": "Bloomberg",
+        "published": "2027-01-01 10:06",
+        "title": "Indonesia Unveils Monitoring System for Key Commodity Exports",
+        "tag": "COMMODITIES",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Indonesia introduced a tracking mechanism on Friday targeting shipments of coal, palm oil, and ferroalloys. The government hopes the measure will improve trade oversight and help collect additional state revenue.",
+        "market_impact": "Commodity trade regulation",
+        "key_facts": [
+            "The tracking program directly covers shipments of ferroalloys, coal, and palm oil"
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 187,
+        "analysis": "The most significant fact is the immediate launch of export oversight targeting three major raw materials. This may lead to tighter compliance or higher administrative costs for exporters of those resources, though the snippet does not detail the revenue targets or technical rules.",
+        "what_to_watch": "",
+        "content": "<p>The most significant fact is the immediate launch of export oversight targeting three major raw materials. This may lead to tighter compliance or higher administrative costs for exporters of those resources, though the snippet does not detail the revenue targets or technical rules.</p>",
+        "slug": "indonesia-unveils-monitoring-system-for-key-commodity-7b0458"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
+        "source": "Bloomberg",
+        "published": "2027-01-01 06:15",
+        "title": "Wall Street Looks Ahead to Potential Risks for 2027",
+        "tag": "STOCKS",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Financial analysts are preparing forecasts for 2027 that encompass topics ranging from debt issues to artificial intelligence. Observers warn that omitted contingencies may end up creating the largest consequences for investors.",
+        "market_impact": "Broad market scrutiny",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 134,
+        "analysis": "The primary point is that consensus forecasts may be missing crucial risk scenarios such as artificial intelligence instability or debt strains. No specific financial assets, timelines, or quantitative effects are supported by the text.",
+        "what_to_watch": "",
+        "content": "<p>The primary point is that consensus forecasts may be missing crucial risk scenarios such as artificial intelligence instability or debt strains. No specific financial assets, timelines, or quantitative effects are supported by the text.</p>",
+        "slug": "wall-street-looks-ahead-to-potential-risks-for-2027-edb6b5"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
+        "source": "CNBC",
+        "published": "2027-01-01 05:01",
+        "title": "Severe El Niño May Increase Food and Shipping Costs in 2027",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "Weather disruptions from an intense climate pattern could harm crop production across regions. In addition, changing conditions are poised to complicate established freight routes.",
+        "market_impact": "Higher commodity prices",
+        "key_facts": [
+            "The projected weather event is described as the strongest recorded since 1950",
+            "Disruptions to weather are anticipated to directly impact crop production and complicate transit routes"
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 151,
+        "analysis": "The central detail is the potential for the most intense climate pattern since 1950 to impact agricultural output and transit lanes. This suggests potential cost pressures for global food and transport sectors, though specific price targets or impacted crops are not established in the text.",
+        "what_to_watch": "",
+        "content": "<p>The central detail is the potential for the most intense climate pattern since 1950 to impact agricultural output and transit lanes. This suggests potential cost pressures for global food and transport sectors, though specific price targets or impacted crops are not established in the text.</p>",
+        "slug": "severe-el-nino-may-increase-food-and-shipping-costs-in-2027-73112b"
+    },
+    {
         "original_link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
         "source": "CNBC",
         "published": "2026-12-31 23:22",
@@ -481,76 +545,5 @@
         "what_to_watch": "",
         "content": "<p>The defining fact is gold&#x27;s worst annual retreat since 2013 driven by higher interest rates and geopolitical disruptions. This underscores headwinds for precious metal assets, though the snippet does not provide the precise percentage drop.</p>",
         "slug": "gold-on-track-for-largest-annual-decline-since-2013-b88795"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-        "source": "CNBC",
-        "published": "2026-12-30 23:13",
-        "title": "Ehang Secures Air Operator Certificate in Sri Lanka to Fly Tourists",
-        "tag": "TECH",
-        "sentiment": "BULLISH",
-        "ai_summary": "The Chinese air taxi firm secured approval from Sri Lankan authorities on Wednesday. This marks the company's first air operator certificate granted outside of China.",
-        "market_impact": "Expands overseas reach",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 124,
-        "analysis": "The critical development is Ehang gaining regulatory clearance to fly tourists in an overseas market. This approval may aid its international commercial expansion, though the text does not detail when tourist flights will begin.",
-        "what_to_watch": "",
-        "content": "<p>The critical development is Ehang gaining regulatory clearance to fly tourists in an overseas market. This approval may aid its international commercial expansion, though the text does not detail when tourist flights will begin.</p>",
-        "tickers": [
-            "EH"
-        ],
-        "slug": "ehang-secures-air-operator-certificate-in-sri-lanka-to-fly-343a9d"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
-        "source": "Bloomberg",
-        "published": "2026-12-30 23:01",
-        "title": "Oil markets anticipate surplus and geopolitical risk entering 2027",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "Oil prices saw a late-year increase due to reports of potential U.S. military action against Iran. The market is now preparing for a 2027 outlook characterized by both supply surpluses and geopolitical instability.",
-        "market_impact": "Market uncertainty",
-        "key_facts": [
-            "Prices rose on the final day of 2026 trading",
-            "The market faces a dual outlook of tumult and oversupply"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 222,
-        "analysis": "The potential for renewed conflict with Iran is the immediate cause of the price volatility. The snippet does not provide specific data on the expected scale of the supply surplus for the coming year.",
-        "what_to_watch": "",
-        "content": "<p>The potential for renewed conflict with Iran is the immediate cause of the price volatility. The snippet does not provide specific data on the expected scale of the supply surplus for the coming year.</p>",
-        "slug": "oil-markets-anticipate-surplus-and-geopolitical-risk-939d73"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-30 22:42",
-        "title": "Cybersecurity Stocks Positioned for Potential Gains Following AI Breaches",
-        "tag": "TECH",
-        "sentiment": "BULLISH",
-        "ai_summary": "Recent artificial intelligence-related security breaches may indicate further industry upside in 2027. Shares of Palo Alto, CrowdStrike, and Okta recorded massive run-ups during 2026 as digital threats expanded faster than projected.",
-        "market_impact": "Boosts cybersecurity sector",
-        "key_facts": [
-            "Palo Alto and CrowdStrike recorded triple-digit percentage share gains in 2026",
-            "Okta shares nearly tripled over the course of 2026"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 175,
-        "analysis": "The standout fact is the accelerated growth of cyber threats exceeding market expectations. While this trend has fueled large stock surges across the group, the excerpt does not show whether earnings or revenues kept pace with share gains.",
-        "what_to_watch": "",
-        "content": "<p>The standout fact is the accelerated growth of cyber threats exceeding market expectations. While this trend has fueled large stock surges across the group, the excerpt does not show whether earnings or revenues kept pace with share gains.</p>",
-        "tickers": [
-            "PANW",
-            "CRWD",
-            "OKTA"
-        ],
-        "slug": "cybersecurity-stocks-positioned-for-potential-gains-a6770e"
     }
 ]

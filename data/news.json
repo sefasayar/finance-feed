@@ -1,5 +1,51 @@
 [
     {
+        "original_link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2027-01-02 02:26",
+        "title": "Oil Surges and Bitcoin Drops in Offshore Trading Following Iran Strikes",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "Crude oil valuations rose on offshore venues while bitcoin experienced price drops following fresh strikes on Iran by U.S. and Israeli forces. The price adjustments took place during the New Year's Day holiday while U.S. domestic exchanges remained closed.",
+        "market_impact": "Oil price volatility",
+        "key_facts": [
+            "Crude prices spiked on offshore platforms such as Hyperliquid.",
+            "Trading occurred while domestic U.S. exchanges were closed for the New Year's Day holiday."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 128,
+        "analysis": "Offshore markets experienced immediate commodity price gains on venues such as Hyperliquid in response to the military actions. The snippet confirms trading occurred during a U.S. holiday closure, but does not provide exact prices or percentage changes.",
+        "what_to_watch": "",
+        "content": "<p>Offshore markets experienced immediate commodity price gains on venues such as Hyperliquid in response to the military actions. The snippet confirms trading occurred during a U.S. holiday closure, but does not provide exact prices or percentage changes.</p>",
+        "slug": "oil-surges-and-bitcoin-drops-in-offshore-trading-following-5178ac"
+    },
+    {
+        "original_link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+        "source": "CNBC",
+        "published": "2027-01-02 01:47",
+        "title": "Trump Announces US Airstrikes on Iran and Warns Against Energy Retaliation",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "President Donald Trump confirmed that the U.S. initiated airstrikes against Iran. He warned Tehran that its infrastructure would face destruction if it retaliated against regional energy facilities.",
+        "market_impact": "Energy supply concerns",
+        "key_facts": [
+            "The U.S. warning explicitly centers on potential Iranian strikes against regional energy assets."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 143,
+        "analysis": "The statement combines direct military strikes with a specific threat to Iranian infrastructure if energy assets are attacked. This highlights potential supply risks in regional energy markets, though the snippet does not confirm any damage to existing facilities.",
+        "what_to_watch": "",
+        "content": "<p>The statement combines direct military strikes with a specific threat to Iranian infrastructure if energy assets are attacked. This highlights potential supply risks in regional energy markets, though the snippet does not confirm any damage to existing facilities.</p>",
+        "slug": "trump-announces-us-airstrikes-on-iran-and-warns-against-710fba"
+    },
+    {
         "original_link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
         "source": "CNBC",
         "published": "2027-01-01 17:22",
@@ -44,6 +90,48 @@
         "what_to_watch": "",
         "content": "<p>D.E. Shaw posted up to a 35.5% annual gain while navigating bond market volatility and skepticism in artificial intelligence stocks. This suggests effective risk management in its multistrategy portfolio, though the text does not outline the firm&#x27;s specific asset allocations.</p>",
         "slug": "d-e-shaw-multistrategy-hedge-funds-advance-up-to-35-5-18bd54"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
+        "source": "Bloomberg",
+        "published": "2027-01-01 13:44",
+        "title": "Ghana Awards $3 Billion Expressway Contract to China Railway Unit",
+        "tag": "ECONOMY",
+        "sentiment": "BULLISH",
+        "ai_summary": "Ghana selected China Railway No. 5 Engineering Group Co. to construct an expressway valued at $3 billion. The corridor will connect the nation's two largest cities as part of an effort to bolster infrastructure-driven growth.",
+        "market_impact": "Infrastructure investment boost",
+        "key_facts": [
+            "The expressway is designed to link Ghana's two largest cities.",
+            "The West African country is expanding infrastructure outlays to stimulate economic expansion."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 223,
+        "analysis": "The government granted a $3 billion contract to link its two main urban centers as part of an infrastructure spending drive. The snippet does not outline the project's financing terms or construction timeline.",
+        "what_to_watch": "",
+        "content": "<p>The government granted a $3 billion contract to link its two main urban centers as part of an infrastructure spending drive. The snippet does not outline the project&#x27;s financing terms or construction timeline.</p>",
+        "slug": "ghana-awards-3-billion-expressway-contract-to-china-railway-fcd3ba"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+        "source": "Bloomberg",
+        "published": "2027-01-01 12:04",
+        "title": "Indian State Entities Raise $33.9 Billion via RBI Hedging Facility",
+        "tag": "ECONOMY",
+        "sentiment": "BULLISH",
+        "ai_summary": "Indian state-backed corporations and banks secured $33.9 billion over seven months utilizing a dedicated central bank window. The Reserve Bank of India facility reduced foreign-exchange hedging expenses and encouraged record foreign debt issuance.",
+        "market_impact": "Lower borrowing costs",
+        "key_facts": [
+            "The $33.9 billion was raised across a seven-month timeframe.",
+            "The central bank mechanism helped drive a record volume of offshore debt sales."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 229,
+        "analysis": "The RBI swap mechanism facilitated $33.9 billion in overseas capital access by decreasing foreign borrowing hedging expenses. The snippet does not specify interest rate levels or state whether the facility will be extended.",
+        "what_to_watch": "",
+        "content": "<p>The RBI swap mechanism facilitated $33.9 billion in overseas capital access by decreasing foreign borrowing hedging expenses. The snippet does not specify interest rate levels or state whether the facility will be extended.</p>",
+        "slug": "indian-state-entities-raise-33-9-billion-via-rbi-hedging-1d420d"
     },
     {
         "original_link": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
@@ -462,92 +550,5 @@
         "what_to_watch": "",
         "content": "<p>The tariff announcement is the primary factor influencing these divergent market movements. The snippet does not detail the specific nature or duration of the tariffs.</p>",
         "slug": "copper-miners-rise-while-homebuilders-dip-following-new-de9682"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-        "source": "CNBC",
-        "published": "2026-12-31 06:00",
-        "title": "Pharmaceutical sector faces challenges from patent expirations and new competition",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "High valuations in the pharmaceutical industry are being challenged by the arrival of lower-cost obesity drugs. Companies must also navigate upcoming patent cliffs and the results of new cancer treatment trials.",
-        "market_impact": "Sector volatility",
-        "key_facts": [
-            "Pharma stocks enter 2027 with high valuations",
-            "New cancer treatments are currently in trials"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 158,
-        "analysis": "The combination of patent expirations and pricing pressure from new drug classes is the key risk factor for the sector. This may affect future earnings growth, though the snippet does not specify which companies are most exposed.",
-        "what_to_watch": "",
-        "content": "<p>The combination of patent expirations and pricing pressure from new drug classes is the key risk factor for the sector. This may affect future earnings growth, though the snippet does not specify which companies are most exposed.</p>",
-        "slug": "pharmaceutical-sector-faces-challenges-from-patent-660aa0"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-31/india-stocks-head-for-first-annual-loss-since-2015-after-decade-of-gains",
-        "source": "Bloomberg",
-        "published": "2026-12-31 05:30",
-        "title": "Indian stocks end decade-long winning streak with annual decline",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "Indian equities recorded their first annual loss since 2015, ending a ten-year period of growth. The decline was attributed to foreign capital outflows, trade tensions, and high oil prices.",
-        "market_impact": "Negative sentiment",
-        "key_facts": [
-            "A late-year recovery failed to offset losses",
-            "The streak began in 2015"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 185,
-        "analysis": "The end of a decade-long winning streak is the most relevant fact regarding the market's performance. The snippet does not provide specific figures on the extent of the foreign capital flight.",
-        "what_to_watch": "",
-        "content": "<p>The end of a decade-long winning streak is the most relevant fact regarding the market&#x27;s performance. The snippet does not provide specific figures on the extent of the foreign capital flight.</p>",
-        "slug": "indian-stocks-end-decade-long-winning-streak-with-annual-6707d5"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html",
-        "source": "CNBC",
-        "published": "2026-12-31 00:24",
-        "title": "Drop in Gold Prices Poses Threat to India's Gold Loan Industry",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "Gold experienced its sharpest decline since 2013, creating risks for the expanding loan sector in India. Major global firms including Bain Capital, Blackstone, and MUFG had earlier injected capital into Indian shadow lenders to capture gold loan demand.",
-        "market_impact": "Pressures shadow lenders",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 166,
-        "analysis": "The central issue is gold's worst fall since 2013 threatening the collateral base of Indian shadow lenders. These lending businesses could face stress, but the snippet does not specify the scale of potential loan defaults or asset losses.",
-        "what_to_watch": "",
-        "content": "<p>The central issue is gold&#x27;s worst fall since 2013 threatening the collateral base of Indian shadow lenders. These lending businesses could face stress, but the snippet does not specify the scale of potential loan defaults or asset losses.</p>",
-        "tickers": [
-            "BX",
-            "MUFG"
-        ],
-        "slug": "drop-in-gold-prices-poses-threat-to-india-s-gold-loan-668d99"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
-        "source": "Bloomberg",
-        "published": "2026-12-31 00:23",
-        "title": "US Benchmark Treasury Yield Set to Finish Year Above 5%",
-        "tag": "ECONOMY",
-        "sentiment": "BEARISH",
-        "ai_summary": "The US benchmark bond yield is on track to conclude the year exceeding 5%, reaching a level unseen since 2001. The upward movement culminated a yearly rise fueled by inflation concerns and elevated interest rates.",
-        "market_impact": "Tightens borrowing costs",
-        "key_facts": [
-            "The benchmark yield is ending the year at its highest point since 2001",
-            "The annual increase was driven by inflationary angst and higher interest rates"
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 185,
-        "analysis": "The primary development is the benchmark Treasury yield closing the year above 5% for the first time in over two decades. Sustained high yields may maintain pressure on debt financing, but the snippet does not detail the future path of monetary policy.",
-        "what_to_watch": "",
-        "content": "<p>The primary development is the benchmark Treasury yield closing the year above 5% for the first time in over two decades. Sustained high yields may maintain pressure on debt financing, but the snippet does not detail the future path of monetary policy.</p>",
-        "slug": "us-benchmark-treasury-yield-set-to-finish-year-above-5-03e74b"
     }
 ]

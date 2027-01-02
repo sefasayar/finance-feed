@@ -1,5 +1,118 @@
 [
     {
+        "original_link": "https://www.marketwatch.com/story/tesla-sets-new-records-for-vehicle-deliveries-while-overcoming-a-big-constraint-3382802e?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2027-01-02 20:06",
+        "title": "Tesla Delivers Record Vehicle Volume Despite Battery Headwinds",
+        "tag": "STOCKS",
+        "sentiment": "BULLISH",
+        "ai_summary": "Customer interest in the company's electric vehicles remains robust as delivery figures achieved fresh records. An analyst highlighted that leadership views the supply of batteries as a primary bottleneck for manufacturing output.",
+        "market_impact": "Tesla Shares Gain",
+        "key_facts": [
+            "Customer demand for vehicles remains strong according to an analyst.",
+            "Company leadership identified battery availability as a limiting factor on output."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short"
+        ],
+        "source_description_chars": 146,
+        "analysis": "The central update indicates that vehicle deliveries reached all-time highs despite ongoing supply limitations. This suggests operational resilience for Tesla, though the snippet does not provide exact delivery numbers or specify the full extent of the battery bottleneck.",
+        "what_to_watch": "",
+        "content": "<p>The central update indicates that vehicle deliveries reached all-time highs despite ongoing supply limitations. This suggests operational resilience for Tesla, though the snippet does not provide exact delivery numbers or specify the full extent of the battery bottleneck.</p>",
+        "tickers": [
+            "TSLA"
+        ],
+        "slug": "tesla-delivers-record-vehicle-volume-despite-battery-875cb0"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2027-01-02/hungary-has-months-of-gas-reserves-oil-is-flowing-magyar-says",
+        "source": "Bloomberg",
+        "published": "2027-01-02 19:03",
+        "title": "Hungary Holds Months of Gas Reserves as Oil Inflows Continue",
+        "tag": "COMMODITIES",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Prime Minister Peter Magyar declared that Hungarian oil deliveries remain unimpeded following a security cabinet session. He confirmed the country possesses natural gas inventories capable of covering several months of consumption.",
+        "market_impact": "Energy Supply Stability",
+        "key_facts": [
+            "Prime Minister Peter Magyar convened his security cabinet on Saturday.",
+            "The security review was prompted by an escalation in Middle East hostilities."
+        ],
+        "seo_indexable": true,
+        "seo_indexability_reasons": [],
+        "source_description_chars": 212,
+        "analysis": "The primary fact is that Hungary has secured multiple months of natural gas reserves and ongoing crude flows. This indicates near-term energy security for the nation, though the report does not provide exact reserve statistics or identify the specific supply routes.",
+        "what_to_watch": "",
+        "content": "<p>The primary fact is that Hungary has secured multiple months of natural gas reserves and ongoing crude flows. This indicates near-term energy security for the nation, though the report does not provide exact reserve statistics or identify the specific supply routes.</p>",
+        "slug": "hungary-holds-months-of-gas-reserves-as-oil-inflows-continue-386824"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/america-already-had-an-inflation-problem-the-new-strikes-on-iran-make-it-harder-for-the-fed-to-solve-ec7c0b78?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2027-01-02 19:01",
+        "title": "Fresh Strikes on Iran Threaten to Complicate Fed Inflation Fight",
+        "tag": "ECONOMY",
+        "sentiment": "BEARISH",
+        "ai_summary": "Military strikes against Iran threaten to exacerbate existing inflationary pressures within the United States. Evercore analysts projected that worldwide energy prices would surge when annual trading commences.",
+        "market_impact": "Higher Energy Costs",
+        "key_facts": [
+            "Evercore analysts anticipate a sharp jump in energy prices on the first trading day of the year."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 106,
+        "analysis": "The critical point is Evercore's assessment that international energy markets face sharp price gains on the first trading session. Higher fuel expenses may add to inflation risks, though the snippet does not detail the Fed's planned policy response.",
+        "what_to_watch": "",
+        "content": "<p>The critical point is Evercore&#x27;s assessment that international energy markets face sharp price gains on the first trading session. Higher fuel expenses may add to inflation risks, though the snippet does not detail the Fed&#x27;s planned policy response.</p>",
+        "slug": "fresh-strikes-on-iran-threaten-to-complicate-fed-inflation-550414"
+    },
+    {
+        "original_link": "https://www.marketwatch.com/story/medicare-says-its-crushing-waste-fraud-and-abuse-with-ai-backed-prior-authorizations-2d4da186?mod=mw_rss_topstories",
+        "source": "MarketWatch",
+        "published": "2027-01-02 18:59",
+        "title": "Medicare Deploys AI for Prior Authorizations Amid Care Concerns",
+        "tag": "TECH",
+        "sentiment": "NEUTRAL",
+        "ai_summary": "Medicare reported using artificial intelligence in prior authorization workflows to curb fraudulent practices and reduce wasteful spending. Opponents have warned that the initiative is leading to rejected medical services and insufficient appeal information.",
+        "market_impact": "Regulatory Scrutiny",
+        "key_facts": [],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "source_description_too_short",
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 89,
+        "analysis": "The decision-relevant fact is the official adoption of AI tools to curtail fraud and waste in Medicare approvals. This move indicates potential administrative cost savings, though the provided text does not quantify the volume of care denials or name the AI providers.",
+        "what_to_watch": "",
+        "content": "<p>The decision-relevant fact is the official adoption of AI tools to curtail fraud and waste in Medicare approvals. This move indicates potential administrative cost savings, though the provided text does not quantify the volume of care denials or name the AI providers.</p>",
+        "slug": "medicare-deploys-ai-for-prior-authorizations-amid-care-1facc8"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2027-01-02/saudi-arabia-s-ras-tanura-refinery-targeted-in-iran-attack",
+        "source": "Bloomberg",
+        "published": "2027-01-02 15:13",
+        "title": "Iran Attacks Major Saudi Refineries in Energy Escalation",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "A pair of prominent Saudi Arabian refining facilities were struck by Iran in an expanding regional conflict. The strike represents a broadening of Middle Eastern hostilities into critical petroleum processing infrastructure.",
+        "market_impact": "Oil Price Spike",
+        "key_facts": [
+            "The assault targeted two major oil refining facilities in Saudi Arabia."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 150,
+        "analysis": "The most significant fact is the direct targeting of two major refining facilities in Saudi Arabia by Iranian forces. This threatens regional fuel supply stability, although the text does not detail the operational damage or any resulting production outages.",
+        "what_to_watch": "",
+        "content": "<p>The most significant fact is the direct targeting of two major refining facilities in Saudi Arabia by Iranian forces. This threatens regional fuel supply stability, although the text does not detail the operational damage or any resulting production outages.</p>",
+        "slug": "iran-attacks-major-saudi-refineries-in-energy-escalation-246bbe"
+    },
+    {
         "original_link": "https://www.cnbc.com/2027/01/02/tesla-tsla-q4-2026-vehicle-deliveries.html",
         "source": "CNBC",
         "published": "2027-01-02 14:44",
@@ -67,6 +180,28 @@
         "what_to_watch": "",
         "content": "<p>The critical figure is the 160% surge in AI-driven layoffs in 2026 alongside projections of major entry-level job cuts. This suggests potential structural reduction in corporate labor demand, though the snippet does not establish total layoff numbers or the exact sectors impacted.</p>",
         "slug": "ai-related-layoffs-jump-160-in-2026-as-white-collar-hiring-e47527"
+    },
+    {
+        "original_link": "https://www.bloomberg.com/news/articles/2027-01-02/oil-perpetual-futures-soar-on-crypto-platform-after-iran-strikes",
+        "source": "Bloomberg",
+        "published": "2027-01-02 09:28",
+        "title": "Oil Derivatives Top $100 on Hyperliquid Post Iran Strikes",
+        "tag": "COMMODITIES",
+        "sentiment": "BEARISH",
+        "ai_summary": "Crude-tracking contracts exceeded $100 on the crypto trading venue Hyperliquid following military actions by the United States and Israel in Iran. The surge provided an early weekend gauge of potential market volatility ahead of regular trading hours.",
+        "market_impact": "Higher Energy Prices",
+        "key_facts": [
+            "The contracts traded on Hyperliquid, a crypto derivatives platform."
+        ],
+        "seo_indexable": false,
+        "seo_indexability_reasons": [
+            "fewer_than_two_supported_facts"
+        ],
+        "source_description_chars": 236,
+        "analysis": "The decisive fact is that oil derivative contracts crossed the $100 threshold on a weekend crypto platform. This price action suggests strong upward pressure on energy commodities, though the snippet does not verify if traditional exchange pricing will match this weekend level.",
+        "what_to_watch": "",
+        "content": "<p>The decisive fact is that oil derivative contracts crossed the $100 threshold on a weekend crypto platform. This price action suggests strong upward pressure on energy commodities, though the snippet does not verify if traditional exchange pricing will match this weekend level.</p>",
+        "slug": "oil-derivatives-top-100-on-hyperliquid-post-iran-strikes-0d97ff"
     },
     {
         "original_link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
@@ -418,137 +553,5 @@
         "what_to_watch": "",
         "content": "<p>The critical observation is an economist&#x27;s warning that rising bond market pressures may cause something in the financial system or economy to crack. While this indicates potential equity and economic weakness before fixed income rallies, the text does not establish specific triggers or timing.</p>",
         "slug": "bond-market-signals-5-warning-for-equities-and-economy-d4971d"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/videos/2026-12-31/the-ceo-job-is-being-rewritten-video",
-        "source": "Bloomberg",
-        "published": "2026-12-31 18:31",
-        "title": "Corporate Executives Discuss Changing Scope of Modern CEO Role",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "Executives from Ivanhoe Electric, HealthEquity, and BHS note that corporate leadership demands now extend well beyond delivering financial results. The leaders reflected on the expanding responsibilities and expectations required to guide organizations today.",
-        "market_impact": "Corporate governance",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 293,
-        "analysis": "The primary focus is on expanding corporate governance demands that require chief executives to manage issues beyond simple business metrics. While this highlights shifting leadership responsibilities, the snippet does not establish any financial or operational impact on the companies mentioned.",
-        "what_to_watch": "",
-        "content": "<p>The primary focus is on expanding corporate governance demands that require chief executives to manage issues beyond simple business metrics. While this highlights shifting leadership responsibilities, the snippet does not establish any financial or operational impact on the companies mentioned.</p>",
-        "tickers": [
-            "IE",
-            "HQY"
-        ],
-        "slug": "corporate-executives-discuss-changing-scope-of-modern-ceo-202cc9"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-        "source": "CNBC",
-        "published": "2026-12-31 18:04",
-        "title": "Copper Gains as Trump Imposes 15% Tariff on Refined Imports",
-        "tag": "COMMODITIES",
-        "sentiment": "BULLISH",
-        "ai_summary": "Futures for the metal advanced following the introduction of a 15% U.S. duty on refined imports starting Jan. 1. The trade levy is scheduled to increase further to 30% in 2028.",
-        "market_impact": "Copper prices rise",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short",
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 130,
-        "analysis": "The immediate catalyst is the implementation of a 15% tariff on refined copper starting Jan. 1. This import levy may elevate copper costs in the U.S., though the text does not establish how global supply flows or domestic producers will adjust.",
-        "what_to_watch": "",
-        "content": "<p>The immediate catalyst is the implementation of a 15% tariff on refined copper starting Jan. 1. This import levy may elevate copper costs in the U.S., though the text does not establish how global supply flows or domestic producers will adjust.</p>",
-        "slug": "copper-gains-as-trump-imposes-15-tariff-on-refined-imports-5985c7"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
-        "source": "CNBC",
-        "published": "2026-12-31 17:45",
-        "title": "Saudi Military Reports Houthi Naval Mines in Red Sea",
-        "tag": "COMMODITIES",
-        "sentiment": "BEARISH",
-        "ai_summary": "The Saudi-led coalition identified and removed 26 naval mines deployed by Houthis in the southern Red Sea. These devices were placed near a critical oil transit chokepoint.",
-        "market_impact": "Supply chain risk",
-        "key_facts": [
-            "The Saudi-led coalition is currently fighting the Houthis.",
-            "A total of 26 mines have been removed by the coalition so far."
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 145,
-        "analysis": "The presence of mines at a key oil transit point poses a direct threat to maritime energy logistics. The snippet does not indicate the current status of shipping traffic in the affected area.",
-        "what_to_watch": "",
-        "content": "<p>The presence of mines at a key oil transit point poses a direct threat to maritime energy logistics. The snippet does not indicate the current status of shipping traffic in the affected area.</p>",
-        "slug": "saudi-military-reports-houthi-naval-mines-in-red-sea-8fbbe7"
-    },
-    {
-        "original_link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
-        "source": "CNBC",
-        "published": "2026-12-31 17:02",
-        "title": "Clean Energy Themes and Stock Screen Targets Examined for 2027",
-        "tag": "STOCKS",
-        "sentiment": "NEUTRAL",
-        "ai_summary": "An outlook explores whether solar, wind, nuclear, and battery storage equities can attract investors in 2027. A performance screen highlights the gap between current share prices and median analyst targets for selected firms.",
-        "market_impact": "Clean energy focus",
-        "key_facts": [],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "fewer_than_two_supported_facts"
-        ],
-        "source_description_chars": 164,
-        "analysis": "The central focus is an assessment of renewable and nuclear shares against analysts' median price forecasts heading into 2027. Lower current valuations relative to price targets could suggest room for recovery, but the excerpt does not name specific companies or establish future performance.",
-        "what_to_watch": "",
-        "content": "<p>The central focus is an assessment of renewable and nuclear shares against analysts&#x27; median price forecasts heading into 2027. Lower current valuations relative to price targets could suggest room for recovery, but the excerpt does not name specific companies or establish future performance.</p>",
-        "slug": "clean-energy-themes-and-stock-screen-targets-examined-for-4ca95e"
-    },
-    {
-        "original_link": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
-        "source": "Bloomberg",
-        "published": "2026-12-31 12:44",
-        "title": "US Markets End Year with Significant Losses",
-        "tag": "STOCKS",
-        "sentiment": "BEARISH",
-        "ai_summary": "U.S. stocks concluded the year with their worst final trading day in over a decade. Investors reacted to rising copper prices, new tariffs, and reports of military strikes on Iran.",
-        "market_impact": "Market decline",
-        "key_facts": [
-            "Treasury yields spiked, adding pressure to the market.",
-            "This was the worst final trading day since 2015."
-        ],
-        "seo_indexable": true,
-        "seo_indexability_reasons": [],
-        "source_description_chars": 299,
-        "analysis": "The combination of rising commodity prices and geopolitical conflict contributed to the market drop. The snippet does not provide specific data on the scale of the copper price increase.",
-        "what_to_watch": "",
-        "content": "<p>The combination of rising commodity prices and geopolitical conflict contributed to the market drop. The snippet does not provide specific data on the scale of the copper price increase.</p>",
-        "slug": "us-markets-end-year-with-significant-losses-aab218"
-    },
-    {
-        "original_link": "https://www.marketwatch.com/story/quantum-of-solace-bitcoins-year-end-rally-bursts-through-50-000-on-cryptography-hopes-3ee7dc6a?mod=mw_rss_topstories",
-        "source": "MarketWatch",
-        "published": "2026-12-31 11:28",
-        "title": "Bitcoin surpasses $50,000 following developer agreement on cryptography",
-        "tag": "CRYPTO",
-        "sentiment": "BULLISH",
-        "ai_summary": "Bitcoin prices rallied past the $50,000 mark on Thursday. The move followed a consensus among developers regarding a strategy to address security concerns related to the currency's cryptography.",
-        "market_impact": "Increased crypto volatility",
-        "key_facts": [
-            "The rally occurred on Thursday",
-            "Developers agreed on a combined approach to security"
-        ],
-        "seo_indexable": false,
-        "seo_indexability_reasons": [
-            "source_description_too_short"
-        ],
-        "source_description_chars": 145,
-        "analysis": "The developer agreement appears to be the catalyst for the price increase by addressing security fears. The snippet does not confirm if this agreement will be sufficient to maintain long-term price stability.",
-        "what_to_watch": "",
-        "content": "<p>The developer agreement appears to be the catalyst for the price increase by addressing security fears. The snippet does not confirm if this agreement will be sufficient to maintain long-term price stability.</p>",
-        "slug": "bitcoin-surpasses-50-000-following-developer-agreement-on-0e73fa"
     }
 ]
